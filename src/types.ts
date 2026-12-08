@@ -1,3 +1,31 @@
+export interface QuestChoice {
+  label: string;
+  result: string;
+}
+
+export interface RouteDetour {
+  title: string;
+  when: string;
+  why: string;
+  returnWhen: string;
+  optionalSection?: {
+    id: string;
+    number: number;
+    label: string;
+  };
+}
+
+export interface SideQuestWalkthrough {
+  name: string;
+  start: string;
+  finish: string;
+  reward?: string;
+  timed?: boolean;
+  steps: string[];
+  choices?: QuestChoice[];
+  tips?: string[];
+}
+
 export type GuideBlock =
   | {
       type: "prose";
@@ -48,14 +76,12 @@ export type GuideBlock =
       id: string;
       title: string;
       questType?: "main" | "side";
+      timed?: boolean;
       start: string;
       timing: string;
       reward?: string;
       steps: string[];
-      choices?: Array<{
-        label: string;
-        result: string;
-      }>;
+      choices?: QuestChoice[];
       tips?: string[];
     }
   | {
@@ -85,13 +111,8 @@ export type GuideBlock =
         summary?: string;
         objectives: string[];
         timed?: string[];
-        sideQuests?: Array<{
-          name: string;
-          start: string;
-          finish: string;
-          reward?: string;
-          timed?: boolean;
-        }>;
+        detour: RouteDetour;
+        sideQuests?: SideQuestWalkthrough[];
         power?: string;
       }>;
     };

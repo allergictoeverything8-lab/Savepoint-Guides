@@ -1,7 +1,9 @@
 import {
+  ArrowRight,
   Check,
   ChevronDown,
   Clock3,
+  Compass,
   ExternalLink,
   Gift,
   Hourglass,
@@ -16,9 +18,10 @@ import {
   Zap,
 } from "lucide-react";
 import type { GuideBlock } from "../types";
+import { Link } from "react-router-dom";
 import { getSectionChecklists, percentage } from "../guide-utils";
 import { useProgress } from "../progress";
-import type { GuideSection } from "../types";
+import type { GuideSection, SideQuestWalkthrough } from "../types";
 import { classifyQuest, questTypeLabel } from "../quest-classification";
 
 function ProseBlock({
@@ -190,17 +193,33 @@ function LinksBlock({
     <div className="links-block">
       <h3>{block.title}</h3>
       <div className="source-links">
-        {block.items.map((item) => (
-          <a
-            href={item.url}
-            target="_blank"
-            rel="noreferrer"
-            key={item.url}
-          >
-            <span>{item.label}</span>
-            <ExternalLink size={16} />
-          </a>
-        ))}
+        {block.items.map((item) => {
+          const content = (
+            <>
+              <span>{item.label}</span>
+              {item.url.startsWith("/") ? (
+                <ArrowRight size={16} />
+              ) : (
+                <ExternalLink size={16} />
+              )}
+            </>
+          );
+
+          return item.url.startsWith("/") ? (
+            <Link to={item.url} key={item.url}>
+              {content}
+            </Link>
+          ) : (
+            <a
+              href={item.url}
+              target="_blank"
+              rel="noreferrer"
+              key={item.url}
+            >
+              {content}
+            </a>
+          );
+        })}
       </div>
     </div>
   );
@@ -224,6 +243,12 @@ function QuestBlock({
           <span className={`quest-type quest-type--${questType}`}>
             {questTypeLabel(questType)}
           </span>
+          {block.timed && (
+            <span className="timed-badge">
+              <Hourglass size={11} />
+              Hourglass / timed
+            </span>
+          )}
         </div>
         <h3>{block.title}</h3>
       </header>
@@ -298,10 +323,101 @@ function QuestBlock({
   );
 }
 
+function SideQuestCard({ sideQuest }: { sideQuest: SideQuestWalkthrough }) {
+  return (
+    <article className="sidequest-walkthrough">
+      <header className="sidequest-walkthrough__header">
+        <div className="quest-type-stack">
+          <span className="quest-type quest-type--side">Side / optional</span>
+          {sideQuest.timed && (
+            <span className="timed-badge">
+              <Hourglass size={11} />
+              Hourglass / timed
+            </span>
+          )}
+          <span className="sidequest-walkthrough__eyebrow">
+            Step-by-step walkthrough
+          </span>
+        </div>
+        <h6>{sideQuest.name}</h6>
+      </header>
+
+      <dl className="quest-meta">
+        <div>
+          <dt>
+            <MapPin size={14} /> Start / trigger
+          </dt>
+          <dd>{sideQuest.start}</dd>
+        </div>
+        <div>
+          <dt>
+            <Clock3 size={14} /> Finish / deadline
+          </dt>
+          <dd>{sideQuest.finish}</dd>
+        </div>
+        {sideQuest.reward && (
+          <div>
+            <dt>
+              <Gift size={14} /> Reward / unlock
+            </dt>
+            <dd>{sideQuest.reward}</dd>
+          </div>
+        )}
+      </dl>
+
+      <ol className="quest-steps">
+        {sideQuest.steps.map((step, index) => (
+          <li key={`${sideQuest.name}-step-${index}`}>
+            <span>{index + 1}</span>
+            <p>{step}</p>
+          </li>
+        ))}
+      </ol>
+
+      {sideQuest.choices && sideQuest.choices.length > 0 && (
+        <div className="quest-choices">
+          <h4>Choices and consequences</h4>
+          <div className="table-scroll">
+            <table>
+              <thead>
+                <tr>
+                  <th scope="col">Choice</th>
+                  <th scope="col">Result</th>
+                </tr>
+              </thead>
+              <tbody>
+                {sideQuest.choices.map((choice) => (
+                  <tr key={choice.label}>
+                    <td>{choice.label}</td>
+                    <td>{choice.result}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      )}
+
+      {sideQuest.tips && sideQuest.tips.length > 0 && (
+        <div className="quest-tips">
+          <h4>Failure points and practical advice</h4>
+          <ul>
+            {sideQuest.tips.map((tip) => (
+              <li key={tip}>{tip}</li>
+            ))}
+          </ul>
+        </div>
+      )}
+    </article>
+  );
+}
+
 function ItineraryBlock({
   block,
+  gameId,
 }: {
   block: Extract<GuideBlock, { type: "itinerary" }>;
+  gameId: string;
 }) {
   return (
     <section className="itinerary-block" id={`itinerary-${block.id}`}>
@@ -344,54 +460,73 @@ function ItineraryBlock({
               ))}
             </ol>
 
+            <aside className="itinerary-detour">
+              <span className="itinerary-detour__eyebrow">
+                <Compass size={14} />
+                Take a break from the story
+              </span>
+              <h5>{stage.detour.title}</h5>
+              <div className="itinerary-detour__brief">
+                <p>
+                  <strong>Leave the story here</strong>
+                  {stage.detour.when}
+                </p>
+                <p>
+                  <strong>Why this detour is worth it</strong>
+                  {stage.detour.why}
+                </p>
+              </div>
+              {stage.detour.optionalSection && (
+                <Link
+                  className="itinerary-detour__link"
+                  to={`/game/${gameId}/${stage.detour.optionalSection.id}`}
+                >
+                  <span>
+                    <strong>
+                      Go to Optional Content {stage.detour.optionalSection.number}
+                    </strong>
+                    <small>
+                      {stage.detour.optionalSection.label}
+                      {stage.sideQuests?.length
+                        ? ` · ${stage.sideQuests.length} full ${
+                            stage.sideQuests.length === 1
+                              ? "walkthrough"
+                              : "walkthroughs"
+                          }`
+                        : ""}
+                    </small>
+                  </span>
+                  <ArrowRight size={18} />
+                </Link>
+              )}
+            </aside>
+
             {stage.sideQuests && stage.sideQuests.length > 0 && (
               <div className="itinerary-sidequests">
-                <h5>Optional side quests & power — before the next story step</h5>
-                <div className="table-scroll">
-                  <table>
-                    <thead>
-                      <tr>
-                        <th scope="col">Side quest / unlock</th>
-                        <th scope="col">Type</th>
-                        <th scope="col">How and when to start</th>
-                        <th scope="col">Finish / no longer available</th>
-                        <th scope="col">Power / reward</th>
-                      </tr>
-                    </thead>
-                    <tbody>
-                      {stage.sideQuests.map((sideQuest) => (
-                        <tr key={`${stage.story}-${sideQuest.name}`}>
-                          <td>{sideQuest.name}</td>
-                          <td>
-                            <div className="quest-type-stack">
-                              <span className="quest-type quest-type--side">
-                                Side / optional
-                              </span>
-                              {sideQuest.timed && (
-                                <span className="timed-badge">
-                                  <Hourglass size={11} />
-                                  Timed
-                                </span>
-                              )}
-                            </div>
-                          </td>
-                          <td>{sideQuest.start}</td>
-                          <td>{sideQuest.finish}</td>
-                          <td>{sideQuest.reward ?? "—"}</td>
-                        </tr>
-                      ))}
-                    </tbody>
-                  </table>
-                </div>
+                <h5>
+                  At this stop — full steps in Optional Content{" "}
+                  {stage.detour.optionalSection?.number ?? "the directory"}
+                </h5>
+                <ul className="itinerary-sidequest-list">
+                  {stage.sideQuests.map((sideQuest) => (
+                    <li key={`${stage.story}-${sideQuest.name}`}>
+                      <strong>{sideQuest.name}</strong>
+                      <span>{sideQuest.reward ?? sideQuest.finish}</span>
+                    </li>
+                  ))}
+                </ul>
               </div>
             )}
 
             {stage.power && (
               <div className="itinerary-stage__power">
-                <Trophy size={15} />
+                <Undo2 size={15} />
                 <span>
-                  <strong>Power checkpoint</strong>
-                  <p>{stage.power}</p>
+                  <strong>Return to the story</strong>
+                  <p>{stage.detour.returnWhen}</p>
+                  <p className="itinerary-stage__payoff">
+                    <b>Power gained:</b> {stage.power}
+                  </p>
                 </span>
               </div>
             )}
@@ -526,7 +661,7 @@ export function GuideBlocks({
           case "detour":
             return <DetourBlock block={block} key={key} />;
           case "itinerary":
-            return <ItineraryBlock block={block} key={key} />;
+            return <ItineraryBlock block={block} gameId={gameId} key={key} />;
         }
       })}
     </div>
