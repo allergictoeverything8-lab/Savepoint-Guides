@@ -1731,10 +1731,6 @@ tbody tr:hover {
   display: inline-flex;
 }
 
-.itinerary-sidequests table {
-  min-width: 900px;
-}
-
 .chapter-toc {
   margin-top: 22px;
   border: 1px solid var(--line-soft);
@@ -2072,24 +2068,186 @@ tbody tr:hover {
   text-transform: uppercase;
 }
 
-.itinerary-sidequests table {
-  min-width: 760px;
-  font-size: 9px;
+.itinerary-detour {
+  border-top: 1px solid rgba(137, 185, 232, 0.2);
+  background: rgba(137, 185, 232, 0.035);
+  padding: 20px;
 }
 
-.itinerary-sidequests th {
-  padding: 9px 10px;
+.itinerary-detour__eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--info);
   font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
 }
 
-.itinerary-sidequests td {
-  padding: 10px;
+.itinerary-detour h5 {
+  margin: 8px 0 0;
+  font-family: var(--serif);
+  font-size: 22px;
+  font-weight: 500;
+  letter-spacing: -0.3px;
+  line-height: 1.25;
+}
+
+.itinerary-detour__brief {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.itinerary-detour__brief p {
+  margin: 0;
+  border: 1px solid var(--line-soft);
+  border-radius: 10px;
+  background: var(--panel);
+  color: var(--muted);
+  padding: 12px 13px;
+  font-size: 10px;
+  line-height: 1.7;
+}
+
+.itinerary-detour__brief strong {
+  display: block;
+  margin-bottom: 4px;
+  color: var(--text-soft);
+  font-size: 8px;
+  letter-spacing: 0.7px;
+  text-transform: uppercase;
+}
+
+.itinerary-detour__link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  margin-top: 14px;
+  border: 1px solid rgba(137, 185, 232, 0.3);
+  border-radius: 11px;
+  background: rgba(137, 185, 232, 0.08);
+  color: var(--text-soft);
+  padding: 13px 14px;
+  transition: 150ms ease;
+}
+
+.itinerary-detour__link:hover {
+  border-color: var(--info);
+  background: rgba(137, 185, 232, 0.13);
+  color: var(--info);
+}
+
+.itinerary-detour__link strong,
+.itinerary-detour__link small {
+  display: block;
+}
+
+.itinerary-detour__link strong {
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.itinerary-detour__link small {
+  margin-top: 3px;
+  color: var(--muted);
   font-size: 9px;
-  line-height: 1.55;
 }
 
-.itinerary-sidequests td:first-child {
-  min-width: 150px;
+.itinerary-detour__link svg {
+  flex: 0 0 auto;
+}
+
+.itinerary-sidequest-list {
+  display: grid;
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.itinerary-sidequest-list li {
+  display: grid;
+  grid-template-columns: minmax(160px, 0.8fr) minmax(0, 1.2fr);
+  gap: 14px;
+  border-top: 1px solid var(--line-soft);
+  padding: 10px 0;
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+.itinerary-sidequest-list li:first-child {
+  border-top: 0;
+  padding-top: 0;
+}
+
+.itinerary-sidequest-list strong {
+  color: var(--text-soft);
+  font-weight: 500;
+}
+
+.itinerary-sidequest-list span {
+  color: var(--muted);
+}
+.sidequest-walkthroughs {
+  display: grid;
+  gap: 16px;
+}
+
+.sidequest-walkthrough {
+  scroll-margin-top: 96px;
+  border: 1px solid var(--line);
+  border-radius: 13px;
+  background: var(--panel);
+  padding: 20px;
+}
+
+.sidequest-walkthrough__header {
+  border-bottom: 1px solid var(--line-soft);
+  padding-bottom: 14px;
+}
+
+.sidequest-walkthrough__header h6 {
+  margin: 10px 0 0;
+  font-family: var(--serif);
+  font-size: 22px;
+  font-weight: 500;
+  letter-spacing: -0.3px;
+  line-height: 1.25;
+}
+
+.sidequest-walkthrough__eyebrow {
+  color: var(--muted);
+  font-size: 8px;
+  font-weight: 600;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+}
+
+.sidequest-walkthrough .quest-meta {
+  margin: 15px 0;
+}
+
+.sidequest-walkthrough .quest-steps p {
+  font-size: 11px;
+}
+
+.sidequest-walkthrough .quest-choices,
+.sidequest-walkthrough .quest-tips {
+  margin-top: 18px;
+}
+
+.itinerary-stage__payoff {
+  border-top: 1px solid rgba(210, 247, 120, 0.1);
+  padding-top: 8px;
+}
+
+.itinerary-stage__payoff b {
+  color: var(--accent);
+  font-weight: 600;
 }
 
 .itinerary-stage__power {
@@ -2137,6 +2295,23 @@ tbody tr:hover {
 
   .itinerary-sidequests {
     padding: 15px;
+  }
+
+  .itinerary-detour {
+    padding: 16px;
+  }
+
+  .itinerary-detour__brief {
+    grid-template-columns: 1fr;
+  }
+
+  .sidequest-walkthrough {
+    padding: 16px;
+  }
+
+  .itinerary-sidequest-list li {
+    grid-template-columns: 1fr;
+    gap: 3px;
   }
 
   .itinerary-stage__power {

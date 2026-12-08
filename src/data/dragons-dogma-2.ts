@@ -1,6 +1,6 @@
 import type { Guide } from "../types";
 import { dd2IntegratedSections } from "./dd2-integrated-route";
-import { dd2DarkArisenIntegratedSection } from "./dd2-dark-arisen-integrated";
+import { dd2DarkArisenIntegratedSection, dd2DarkArisenOptionalSection } from "./dd2-dark-arisen-integrated";
 import { faqWalkthroughSections } from "./walkthrough-faq";
 
 export const dragonsDogmaGuide: Guide = {
@@ -12,6 +12,7 @@ export const dragonsDogmaGuide: Guide = {
   sections: [
     ...dd2IntegratedSections,
     dd2DarkArisenIntegratedSection,
+    dd2DarkArisenOptionalSection,
     ...faqWalkthroughSections,
   ],
 };

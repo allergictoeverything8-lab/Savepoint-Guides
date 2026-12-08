@@ -125,20 +125,6 @@ function buildSearchEntries(): SearchEntry[] {
                 .filter(Boolean)
                 .join(" "),
             });
-
-            for (const sideQuest of stage.sideQuests ?? []) {
-              entries.push({
-                id: `itinerary-side-${game.id}-${block.id}-${index}-${sideQuest.name}`,
-                gameId: game.id,
-                sectionId: section.id,
-                title: sideQuest.name,
-                subtitle: `${game.shortTitle} · ${stage.story} · Side / optional`,
-                kind: "checkpoint",
-                keywords: `${sideQuest.start} ${sideQuest.finish} ${
-                  sideQuest.reward ?? ""
-                }`,
-              });
-            }
           }
         }
       }

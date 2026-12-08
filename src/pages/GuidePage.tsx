@@ -1,4 +1,5 @@
 import type { CSSProperties } from "react";
+import { useEffect } from "react";
 import {
   ArrowLeft,
   ArrowRight,
@@ -110,6 +111,17 @@ export function GuidePage() {
   const navigate = useNavigate();
   const game = getGame(gameId);
   const { countCompleted, resetGame } = useProgress();
+
+  useEffect(() => {
+    if (!sectionId) return;
+    const frame = window.requestAnimationFrame(() => {
+      document.getElementById("guide-chapter")?.scrollIntoView({
+        behavior: "smooth",
+        block: "start",
+      });
+    });
+    return () => window.cancelAnimationFrame(frame);
+  }, [sectionId]);
 
   if (!game) return <NotFoundPage />;
   if (!game.guide) return <PlannedGuide gameId={game.id} />;
