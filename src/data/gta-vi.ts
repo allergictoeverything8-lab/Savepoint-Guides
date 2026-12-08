@@ -2,6 +2,7 @@ import type { Guide } from "../types";
 import { gtaStorySections } from "./gta-vi-story";
 import { gtaSystemsSections } from "./gta-vi-systems";
 import { gtaPowerSections } from "./gta-power-route";
+import { gtaIntegratedSections } from "./gta-integrated-route";
 
 const gtaBasicsSection = gtaStorySections.find(
   (section) => section.id === "gta-start",
@@ -16,11 +17,12 @@ if (!gtaBasicsSection) {
 
 export const gtaViGuide: Guide = {
   gameId: "gta-vi",
-  edition: "PS5 / Xbox Series · Map & unlock route",
-  spoilerLevel: "Full story, secret, and ending spoilers",
+  edition: "PS5 / Xbox Series · Integrated map route",
+  spoilerLevel: "Full story, side-content, and ending spoilers",
   introduction:
-    "A map-and-unlock companion, not a leveling guide: when bank jobs, Illegal Operations, yellow unique weapons, UFO/Satan/Hyde Island/Mushroom Trip/1010 secrets, vaults, and best-ending conditions become available—and how to do them efficiently. Story missions are reference material.",
+    "A chronological Leonida route that combines every core story chapter with newly available side missions, bank jobs, Illegal Operations, yellow weapons, easter eggs, and the power/cash/unlocks gained at each checkpoint. No XP-level framing.",
   sections: [
+    ...gtaIntegratedSections,
     ...gtaPowerSections,
     gtaBasicsSection,
     ...gtaSystemsSections,

@@ -6,6 +6,7 @@ import { endgameWalkthroughSections } from "./walkthrough-endgame";
 import { faqWalkthroughSections } from "./walkthrough-faq";
 import { darkArisenWalkthroughSections } from "./walkthrough-dark-arisen";
 import { dd2PowerSections } from "./dd2-power-route";
+import { dd2IntegratedSections } from "./dd2-integrated-route";
 
 const checklistGuide: Guide = {
   gameId: "dragons-dogma-2",
@@ -870,11 +871,12 @@ if (!questIndexSection || !sourceSection) {
 
 export const dragonsDogmaGuide: Guide = {
   ...checklistGuide,
-  edition: "Base game + Dark Arisen · Power route",
-  spoilerLevel: "Detailed quest and build spoilers",
+  edition: "Base game + Dark Arisen · Integrated route",
+  spoilerLevel: "Full story, side-quest, and build spoilers",
   introduction:
-    "A power-first companion: explicit story detours for vocations, maisters, rings, treasure, Sphinx rewards, Lost Rites, Norgan Relics, and endgame builds. Story chapters and the quest index remain as reference, not the primary route.",
+    "One chronological route from Borderwatch to the Unmoored World. Each story checkpoint includes newly available side quests, how to start and finish them, and the power/build gained before moving on. Dark Arisen is integrated as its own level-appropriate track.",
   sections: [
+    ...dd2IntegratedSections,
     ...dd2PowerSections,
     ...earlyWalkthroughSections,
     ...vernworthWalkthroughSections,

@@ -1,13 +1,14 @@
 import type { Guide } from "../types";
 
 import { fireEmblemPowerSections } from "./fire-emblem-power-route";
+import { fireEmblemIntegratedSections } from "./fire-emblem-integrated-route";
 
 const fortuneWeaveGuideBase: Guide = {
   gameId: "fire-emblem-fortunes-weave",
-  edition: "Base game + Wave 1 · Power route",
+  edition: "Base game + Wave 1 · Integrated power route",
   spoilerLevel: "Full campaign and build spoilers",
   introduction:
-    "A powergaming companion for Fortune’s Weave: Leda-first routing, explicit Renown/class/Paralogue detours, efficient Free Time use, and return conditions. The chapter routes and campaign tables are reference material behind the power route.",
+    "A Leda-first chronological campaign that integrates story battles, fixed Paralogues, recruit requests, class/Renown breakpoints, and build power at each checkpoint. Includes safe finish windows and the War/Salvation carryover route.",
   sections: [
     {
       id: "fe-start",
@@ -775,5 +776,9 @@ const orderedSections = powergamingSectionOrder.map((sectionId) => {
 
 export const fireEmblemFortunesWeaveGuide: Guide = {
   ...fortuneWeaveGuideBase,
-  sections: [...fireEmblemPowerSections, ...orderedSections],
+  sections: [
+    ...fireEmblemIntegratedSections,
+    ...fireEmblemPowerSections,
+    ...orderedSections,
+  ],
 };

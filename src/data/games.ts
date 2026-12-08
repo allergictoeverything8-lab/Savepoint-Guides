@@ -10,12 +10,12 @@ export const games: Game[] = [
     title: "Dragon’s Dogma 2",
     shortTitle: "Dragon’s Dogma 2",
     meta: "Action RPG · Base game + Dark Arisen",
-    tagline: "Leave the story stronger.",
+    tagline: "Story and power, one route.",
     description:
-      "A power-first route with explicit detours for vocations, maisters, treasure, Sphinx rewards, Lost Rites, Norgan Relics, and endgame builds, plus full story and quest references.",
+      "A chronological walkthrough with every side quest’s start and deadline, integrated vocation/build power, Dark Arisen, missable timelines, and full quest references.",
     monogram: "DD",
     accent: "lime",
-    tags: ["Power route", "Dark Arisen", "Builds", "Quest index"],
+    tags: ["Integrated route", "Missables", "Dark Arisen", "Builds"],
     guide: dragonsDogmaGuide,
   },
   {
@@ -23,12 +23,12 @@ export const games: Game[] = [
     title: "Fire Emblem: Fortune’s Weave",
     shortTitle: "Fortune’s Weave",
     meta: "Tactical RPG · Base game + Wave 1",
-    tagline: "Leda first. Every detour has a payoff.",
+    tagline: "Leda first, story and power together.",
     description:
-      "A powergaming route with Leda-first ordering, Renown and class breakpoints, Paralogue deadlines, efficient Free Time detours, and full campaign reference tables.",
+      "A Leda-first integrated campaign with every fixed Paralogue, recruit request, class/Renown breakpoint, safe finish window, and War/Salvation carryover step.",
     monogram: "FW",
     accent: "violet",
-    tags: ["Power route", "Leda first", "Class builds", "Paralogues"],
+    tags: ["Integrated route", "Leda first", "Paralogues", "Missables"],
     guide: fireEmblemFortunesWeaveGuide,
   },
   {
@@ -36,12 +36,12 @@ export const games: Game[] = [
     title: "Grand Theft Auto VI",
     shortTitle: "GTA VI",
     meta: "Open world · PS5 / Xbox Series",
-    tagline: "Cash, weapons, secrets—on your schedule.",
+    tagline: "Story, cash, weapons, and secrets in one route.",
     description:
-      "A map-and-unlock route for cash, yellow unique weapons, gang hideouts, bank jobs, UFO/Satan/Hyde Island/Mushroom Trip/1010 secrets, and best-ending preparation, with story reference.",
+      "A chronological Leonida route combining every core story chapter with side missions, bank jobs, Illegal Operations, yellow weapons, easter eggs, 100% requirements, and missable deadlines.",
     monogram: "VI",
     accent: "orange",
-    tags: ["Map unlocks", "Yellow weapons", "Easter eggs", "100%"],
+    tags: ["Integrated route", "Side missions", "Easter eggs", "Missables"],
     guide: gtaViGuide,
   },
   {
@@ -49,12 +49,12 @@ export const games: Game[] = [
     title: "Yu-Gi-Oh! Legacy of the Duelist: Link Evolution",
     shortTitle: "Legacy of the Duelist",
     meta: "Dueling · Link Evolution",
-    tagline: "Build the deck. Farm the right cards.",
+    tagline: "Campaign, packs, and deck power together.",
     description:
-      "A collection-first power route with Demise/Blue-Eyes/Chaos MAX breakpoints, targeted staple farming, The Gore DP loop, all 33 card-pack unlocks, and all 183 scenarios as reference.",
+      "An integrated campaign/collection route with all 183 scenarios, every pack unlock, Reverse Duel and Challenge timing, deck upgrades, and the DP farming stops that matter.",
     monogram: "YGO",
     accent: "blue",
-    tags: ["Power route", "Deck builds", "Card packs", "DP farming"],
+    tags: ["Integrated route", "183 scenarios", "Card packs", "Deck builds"],
     guide: yuGiOhLinkEvolutionGuide,
   },
 ];

@@ -6,6 +6,7 @@ import {
   Gift,
   Info,
   Lightbulb,
+  ListChecks,
   MapPin,
   ScrollText,
   TriangleAlert,
@@ -288,6 +289,86 @@ function QuestBlock({
   );
 }
 
+function ItineraryBlock({
+  block,
+}: {
+  block: Extract<GuideBlock, { type: "itinerary" }>;
+}) {
+  return (
+    <section className="itinerary-block" id={`itinerary-${block.id}`}>
+      <header className="itinerary-block__header">
+        <span>
+          <ListChecks size={13} /> Integrated story + power route
+        </span>
+        <h3>{block.title}</h3>
+      </header>
+
+      <div className="itinerary-stages">
+        {block.stages.map((stage, index) => (
+          <article className="itinerary-stage" key={`${block.id}-${index}`}>
+            <header className="itinerary-stage__header">
+              <span className="itinerary-stage__number">
+                {String(index + 1).padStart(2, "0")}
+              </span>
+              <div>
+                <span className="itinerary-stage__label">Story checkpoint</span>
+                <h4>{stage.story}</h4>
+                {stage.summary && <p>{stage.summary}</p>}
+              </div>
+            </header>
+
+            <ol className="itinerary-stage__objectives">
+              {stage.objectives.map((objective, objectiveIndex) => (
+                <li key={`${block.id}-${index}-${objectiveIndex}`}>
+                  {objective}
+                </li>
+              ))}
+            </ol>
+
+            {stage.sideQuests && stage.sideQuests.length > 0 && (
+              <div className="itinerary-sidequests">
+                <h5>Side quests and power available here</h5>
+                <div className="table-scroll">
+                  <table>
+                    <thead>
+                      <tr>
+                        <th scope="col">Side quest / unlock</th>
+                        <th scope="col">How and when to start</th>
+                        <th scope="col">Finish / no longer available</th>
+                        <th scope="col">Power / reward</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {stage.sideQuests.map((sideQuest) => (
+                        <tr key={`${stage.story}-${sideQuest.name}`}>
+                          <td>{sideQuest.name}</td>
+                          <td>{sideQuest.start}</td>
+                          <td>{sideQuest.finish}</td>
+                          <td>{sideQuest.reward ?? "—"}</td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            )}
+
+            {stage.power && (
+              <div className="itinerary-stage__power">
+                <Trophy size={15} />
+                <span>
+                  <strong>Power checkpoint</strong>
+                  <p>{stage.power}</p>
+                </span>
+              </div>
+            )}
+          </article>
+        ))}
+      </div>
+    </section>
+  );
+}
+
 function DetourBlock({
   block,
 }: {
@@ -406,6 +487,8 @@ export function GuideBlocks({
             return <FaqBlock block={block} key={key} />;
           case "detour":
             return <DetourBlock block={block} key={key} />;
+          case "itinerary":
+            return <ItineraryBlock block={block} key={key} />;
         }
       })}
     </div>

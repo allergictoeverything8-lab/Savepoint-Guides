@@ -74,6 +74,23 @@ export type GuideBlock =
       steps: string[];
       payoff: string[];
       returnWhen: string;
+    }
+  | {
+      type: "itinerary";
+      id: string;
+      title: string;
+      stages: Array<{
+        story: string;
+        summary?: string;
+        objectives: string[];
+        sideQuests?: Array<{
+          name: string;
+          start: string;
+          finish: string;
+          reward?: string;
+        }>;
+        power?: string;
+      }>;
     };
 
 export type SectionIcon =
