@@ -1666,6 +1666,306 @@ tbody tr:hover {
   text-align: right;
 }
 
+/* Detailed quest walkthroughs */
+.chapter-toc {
+  margin-top: 22px;
+  border: 1px solid var(--line-soft);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.012);
+  padding: 14px 16px;
+}
+
+.chapter-toc__label {
+  display: block;
+  margin-bottom: 10px;
+  color: var(--muted);
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+
+.chapter-toc__items {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.chapter-toc__items button {
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--panel-raised);
+  color: var(--text-soft);
+  padding: 5px 10px;
+  cursor: pointer;
+  font-size: 9px;
+  transition: 150ms ease;
+}
+
+.chapter-toc__items button:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.quest-block {
+  scroll-margin-top: 96px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background:
+    linear-gradient(135deg, rgba(210, 247, 120, 0.025), transparent 38%),
+    var(--panel-raised);
+  padding: 25px;
+}
+
+.quest-block__header {
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 18px;
+}
+
+.quest-block__eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--accent);
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 1.1px;
+  text-transform: uppercase;
+}
+
+.quest-block__header h3 {
+  margin: 8px 0 0;
+  font-family: var(--serif);
+  font-size: 29px;
+  font-weight: 500;
+  letter-spacing: -0.55px;
+  line-height: 1.15;
+}
+
+.quest-meta {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 1px;
+  overflow: hidden;
+  margin: 18px 0;
+  border: 1px solid var(--line-soft);
+  border-radius: 11px;
+  background: var(--line-soft);
+}
+
+.quest-meta > div {
+  background: var(--panel);
+  padding: 13px;
+}
+
+.quest-meta dt {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--text-soft);
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 0.7px;
+  text-transform: uppercase;
+}
+
+.quest-meta dt svg {
+  color: var(--accent);
+}
+
+.quest-meta dd {
+  margin: 7px 0 0;
+  color: var(--muted);
+  font-size: 10px;
+  line-height: 1.65;
+}
+
+.quest-steps {
+  display: grid;
+  gap: 0;
+  margin: 20px 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: quest-step;
+}
+
+.quest-steps > li {
+  position: relative;
+  display: grid;
+  grid-template-columns: 28px minmax(0, 1fr);
+  gap: 12px;
+  padding-bottom: 17px;
+  counter-increment: quest-step;
+}
+
+.quest-steps > li:last-child {
+  padding-bottom: 0;
+}
+
+.quest-steps > li:not(:last-child)::before {
+  position: absolute;
+  top: 27px;
+  bottom: 0;
+  left: 13px;
+  width: 1px;
+  background: var(--line);
+  content: "";
+}
+
+.quest-steps > li > span {
+  display: grid;
+  width: 27px;
+  height: 27px;
+  place-items: center;
+  border: 1px solid #3b4437;
+  border-radius: 50%;
+  background: var(--panel);
+  color: var(--accent);
+  font-size: 9px;
+  font-weight: 700;
+}
+
+.quest-steps > li > span::before {
+  content: counter(quest-step);
+}
+
+.quest-steps p {
+  margin: 2px 0 0;
+  color: var(--text-soft);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.quest-choices,
+.quest-tips {
+  margin-top: 22px;
+  border-top: 1px solid var(--line);
+  padding-top: 19px;
+}
+
+.quest-choices h4,
+.quest-tips h4 {
+  margin: 0;
+  color: var(--text-soft);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+}
+
+.quest-tips ul {
+  display: grid;
+  gap: 8px;
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.quest-tips li {
+  position: relative;
+  color: var(--muted);
+  padding-left: 16px;
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+.quest-tips li::before {
+  position: absolute;
+  top: 9px;
+  left: 1px;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--accent);
+  content: "";
+}
+
+.faq-block > h3 {
+  margin: 0 0 17px;
+  font-family: var(--serif);
+  font-size: 25px;
+  font-weight: 500;
+}
+
+.faq-list {
+  display: grid;
+  gap: 8px;
+}
+
+.faq-list details {
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  background: var(--panel-raised);
+  padding: 0 15px;
+}
+
+.faq-list details[open] {
+  border-color: #414b3c;
+  background: var(--panel-hover);
+}
+
+.faq-list summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 15px 0;
+  color: var(--text-soft);
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.5;
+  list-style: none;
+}
+
+.faq-list summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-list summary svg {
+  flex: 0 0 auto;
+  color: var(--muted);
+  transition: transform 160ms ease;
+}
+
+.faq-list details[open] summary svg {
+  transform: rotate(180deg);
+  color: var(--accent);
+}
+
+.faq-list details p {
+  margin: 0;
+  border-top: 1px solid var(--line-soft);
+  color: var(--muted);
+  padding: 14px 0 17px;
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+@media (max-width: 720px) {
+  .quest-block {
+    padding: 19px 16px;
+  }
+
+  .quest-block__header h3 {
+    font-size: 25px;
+  }
+
+  .quest-steps > li {
+    grid-template-columns: 25px minmax(0, 1fr);
+    gap: 10px;
+  }
+
+  .quest-steps > li > span {
+    width: 25px;
+    height: 25px;
+  }
+
+  .quest-steps > li:not(:last-child)::before {
+    left: 12px;
+  }
+}
+
 /* Planned and empty pages */
 .back-link {
   display: inline-flex;

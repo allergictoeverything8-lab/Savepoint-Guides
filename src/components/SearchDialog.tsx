@@ -38,17 +38,51 @@ function buildSearchEntries(): SearchEntry[] {
       });
 
       for (const block of section.blocks) {
-        if (block.type !== "checklist") continue;
-        for (const item of block.items) {
+        if (block.type === "checklist") {
+          for (const item of block.items) {
+            entries.push({
+              id: `checkpoint-${game.id}-${item.id}`,
+              gameId: game.id,
+              sectionId: section.id,
+              title: item.label,
+              subtitle: `${game.shortTitle} · ${block.title}`,
+              kind: "checkpoint",
+              keywords: item.detail,
+            });
+          }
+        } else if (block.type === "quest") {
           entries.push({
-            id: `checkpoint-${game.id}-${item.id}`,
+            id: `quest-${game.id}-${block.id}`,
             gameId: game.id,
             sectionId: section.id,
-            title: item.label,
-            subtitle: `${game.shortTitle} · ${block.title}`,
-            kind: "checkpoint",
-            keywords: item.detail,
+            title: block.title,
+            subtitle: `${game.shortTitle} · ${section.navLabel} · Quest walkthrough`,
+            kind: "section",
+            keywords: [
+              block.start,
+              block.timing,
+              block.reward,
+              ...block.steps,
+              ...(block.choices?.map(
+                (choice) => `${choice.label} ${choice.result}`,
+              ) ?? []),
+              ...(block.tips ?? []),
+            ]
+              .filter(Boolean)
+              .join(" "),
           });
+        } else if (block.type === "faq") {
+          for (const [index, item] of block.items.entries()) {
+            entries.push({
+              id: `faq-${game.id}-${section.id}-${index}`,
+              gameId: game.id,
+              sectionId: section.id,
+              title: item.question,
+              subtitle: `${game.shortTitle} · FAQ`,
+              kind: "section",
+              keywords: item.answer,
+            });
+          }
         }
       }
     }

@@ -22,14 +22,15 @@ import {
 } from "react-router-dom";
 import { getGame } from "../data/games";
 import {
-  getFirstIncompleteSection,
   getGuideItemIds,
+  getGuideQuestCount,
   getSectionItemIds,
   percentage,
 } from "../guide-utils";
 import { useProgress } from "../progress";
 import { GameCover } from "../components/GameCover";
 import { GuideBlocks } from "../components/GuideBlocks";
+import type { GuideBlock } from "../types";
 
 const sectionIcons = {
   compass: Compass,
@@ -108,7 +109,7 @@ export function GuidePage() {
   const { gameId, sectionId } = useParams();
   const navigate = useNavigate();
   const game = getGame(gameId);
-  const { countCompleted, isItemComplete, resetGame } = useProgress();
+  const { countCompleted, resetGame } = useProgress();
 
   if (!game) return <NotFoundPage />;
   if (!game.guide) return <PlannedGuide gameId={game.id} />;
@@ -131,9 +132,8 @@ export function GuidePage() {
   const itemIds = getGuideItemIds(guide);
   const completed = countCompleted(game.id, itemIds);
   const percent = percentage(completed, itemIds.length);
-  const nextSection = getFirstIncompleteSection(guide, (itemId) =>
-    isItemComplete(game.id, itemId),
-  );
+  const questCount = getGuideQuestCount(guide);
+  const nextSection = guide.sections[0];
 
   const goToSection = (id: string) => {
     navigate(`/game/${game.id}/${id}`);
@@ -164,6 +164,7 @@ export function GuidePage() {
           <div className="guide-hero__tags">
             <span>{guide.spoilerLevel}</span>
             <span>{guide.sections.length} chapters</span>
+            <span>{questCount} detailed quests</span>
             <span>{itemIds.length} checkpoints</span>
           </div>
           <div className="guide-hero__actions">
@@ -175,7 +176,7 @@ export function GuidePage() {
               {percent === 100
                 ? "Review guide"
                 : completed > 0
-                  ? "Continue where you left off"
+                  ? "Open walkthrough"
                   : "Begin the walkthrough"}
               <ArrowRight size={17} />
             </button>
@@ -280,6 +281,34 @@ export function GuidePage() {
             <h2>{activeSection.title}</h2>
             <p>{activeSection.summary}</p>
           </header>
+
+          {(() => {
+            const topics = activeSection.blocks.filter(
+              (block): block is Extract<GuideBlock, { type: "quest" }> =>
+                block.type === "quest",
+            );
+            if (topics.length < 2) return null;
+            return (
+              <nav className="chapter-toc" aria-label="Quests in this chapter">
+                <span className="chapter-toc__label">On this page</span>
+                <div className="chapter-toc__items">
+                  {topics.map((topic) => (
+                    <button
+                      type="button"
+                      key={topic.id}
+                      onClick={() => {
+                        document
+                          .getElementById(`quest-${topic.id}`)
+                          ?.scrollIntoView({ behavior: "smooth", block: "start" });
+                      }}
+                    >
+                      {topic.title}
+                    </button>
+                  ))}
+                </div>
+              </nav>
+            );
+          })()}
 
           <GuideBlocks section={activeSection} gameId={game.id} />
 

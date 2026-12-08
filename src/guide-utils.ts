@@ -25,10 +25,24 @@ export function getFirstIncompleteSection(
   guide: Guide,
   isComplete: (itemId: string) => boolean,
 ): GuideSection {
+  const sectionsWithChecklists = guide.sections.filter(
+    (section) => getSectionItemIds(section).length > 0,
+  );
   return (
-    guide.sections.find((section) =>
+    sectionsWithChecklists.find((section) =>
       getSectionItemIds(section).some((itemId) => !isComplete(itemId)),
-    ) ?? guide.sections[0]
+    ) ??
+    sectionsWithChecklists[0] ??
+    guide.sections[0]
+  );
+}
+
+export function getGuideQuestCount(guide: Guide): number {
+  return guide.sections.reduce(
+    (count, section) =>
+      count +
+      section.blocks.filter((block) => block.type === "quest").length,
+    0,
   );
 }
 

@@ -42,6 +42,28 @@ export type GuideBlock =
         label: string;
         url: string;
       }>;
+    }
+  | {
+      type: "quest";
+      id: string;
+      title: string;
+      start: string;
+      timing: string;
+      reward?: string;
+      steps: string[];
+      choices?: Array<{
+        label: string;
+        result: string;
+      }>;
+      tips?: string[];
+    }
+  | {
+      type: "faq";
+      title?: string;
+      items: Array<{
+        question: string;
+        answer: string;
+      }>;
     };
 
 export type SectionIcon =
