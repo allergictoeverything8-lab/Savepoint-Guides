@@ -1,13 +1,13 @@
 # Savepoint
 
-A personal, multi-game walkthrough library built with React, TypeScript, and Vite.
+A personal, multi-game **power-route library** built with React, TypeScript, and Vite. Each guide tells you when to leave the main story, what optional power or unlocks to get, how to do it efficiently, and when to return. Story walkthroughs are retained as reference, not the primary route.
 
-The library currently contains four long-form guides:
+The library currently contains four power-first guides:
 
 - **Dragon’s Dogma 2**, including the separately tracked **Dark Arisen** expansion route
-- **Fire Emblem: Fortune’s Weave**, including all four routes and Paralogues
-- **Grand Theft Auto VI**, including the story, side activities, missables, and 100% requirements
-- **Yu-Gi-Oh! Legacy of the Duelist: Link Evolution**, including all 183 scenarios and card-pack unlocks
+- **Fire Emblem: Fortune’s Weave**, with a Leda-first powergaming order
+- **Grand Theft Auto VI**, focused on map unlocks, cash, yellow weapons, robberies, hideouts, and easter eggs rather than XP levels
+- **Yu-Gi-Oh! Legacy of the Duelist: Link Evolution**, with deck breakpoints, targeted card farming, and all 183 scenarios as reference
 
 Research notes distinguish released content from upcoming DLC and flag details that are still being documented.
 
@@ -40,11 +40,11 @@ The workflow installs dependencies with `npm ci`, builds the static site, and de
 
 ## What is included
 
-- Responsive game library with ready/planned filters
-- Chapter-based, long-form walkthroughs with detailed quest cards
-- Exact triggers, numbered objectives, choices, failure states, and practical tips
-- Searchable FAQ and troubleshooting chapter
-- Global search across games, chapters, quests, and checkpoints (`Cmd/Ctrl + K`)
+- Responsive game library with guide-status filters
+- Power-detour cards with exact story-exit timing, efficient steps, power gained, and return conditions
+- Detailed quest/reference chapters behind the primary power routes
+- Searchable FAQs and troubleshooting
+- Global search across games, power detours, quests, FAQs, and checkpoints (`Cmd/Ctrl + K`)
 - Persistent checklist progress in browser local storage
 - Per-game and per-chapter progress indicators
 - Mobile navigation and responsive guide layouts
@@ -54,7 +54,7 @@ The workflow installs dependencies with `npm ci`, builds the static site, and de
 
 1. Create a content file in `src/data/`, following `dragons-dogma-2.ts`.
 2. Add or update the game entry in `src/data/games.ts` and attach the exported `Guide` object.
-3. Use the existing block types from `src/types.ts`: prose, callouts, steps, detailed quest cards, choices, FAQs, checklists, tables, and source links.
+3. Use the existing block types from `src/types.ts`: prose, callouts, steps, power detours, detailed quest cards, choices, FAQs, checklists, tables, and source links.
 4. Give every checklist item a stable, unique ID. Changing an ID later resets that checkpoint for existing users.
 5. Run `npm run build` before publishing.
 

@@ -1,12 +1,14 @@
 import type { Guide } from "../types";
+import { yuGiOhPowerSections } from "./yugioh-power-route";
 
 export const yuGiOhLinkEvolutionGuide: Guide = {
   gameId: "yugioh-legacy-link-evolution",
-  edition: "Link Evolution · Post-March 2020 update",
-  spoilerLevel: "Campaign and card-unlock spoilers",
+  edition: "Link Evolution · Power route",
+  spoilerLevel: "Campaign, card, and farming spoilers",
   introduction:
-    "A complete Link Evolution campaign and collection companion: all 183 scenarios across six anime series, reverse-duel and Challenge unlocks, a practical early deck route, all 33 card-pack unlocks, DP farming, and format-specific FAQs.",
+    "A collection-first power route: when to stop story duels for packs, Demise/Blue-Eyes/Chaos MAX breakpoints, targeted staple farming, The Gore DP loop, and reverse/Challenge completion. All 183 scenarios remain as reference.",
   sections: [
+    ...yuGiOhPowerSections,
     {
       id: "ygo-start",
       navLabel: "Start & decks",

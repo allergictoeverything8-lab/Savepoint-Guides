@@ -1880,6 +1880,218 @@ tbody tr:hover {
   content: "";
 }
 
+/* Power detours */
+.power-detour {
+  scroll-margin-top: 96px;
+  border: 1px solid rgba(210, 247, 120, 0.23);
+  border-radius: 16px;
+  background:
+    linear-gradient(140deg, rgba(210, 247, 120, 0.065), transparent 42%),
+    var(--panel-raised);
+  padding: 25px;
+  box-shadow: inset 3px 0 0 var(--accent);
+}
+
+.power-detour__header {
+  border-bottom: 1px solid rgba(210, 247, 120, 0.13);
+  padding-bottom: 17px;
+}
+
+.power-detour__eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--accent);
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+
+.power-detour__header h3 {
+  margin: 8px 0 0;
+  font-family: var(--serif);
+  font-size: 28px;
+  font-weight: 500;
+  letter-spacing: -0.5px;
+  line-height: 1.15;
+}
+
+.power-detour__brief {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1px;
+  overflow: hidden;
+  margin: 18px 0;
+  border: 1px solid var(--line-soft);
+  border-radius: 11px;
+  background: var(--line-soft);
+}
+
+.power-detour__brief > div {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  background: var(--panel);
+  padding: 14px;
+}
+
+.power-detour__brief svg {
+  flex: 0 0 auto;
+  margin-top: 2px;
+  color: var(--accent);
+}
+
+.power-detour__brief strong,
+.power-detour__return strong {
+  color: var(--text-soft);
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+}
+
+.power-detour__brief p,
+.power-detour__return p {
+  margin: 5px 0 0;
+  color: var(--muted);
+  font-size: 10px;
+  line-height: 1.65;
+}
+
+.power-detour__steps {
+  display: grid;
+  gap: 0;
+  margin: 20px 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: power-step;
+}
+
+.power-detour__steps > li {
+  position: relative;
+  display: grid;
+  grid-template-columns: 28px minmax(0, 1fr);
+  gap: 12px;
+  padding-bottom: 16px;
+  counter-increment: power-step;
+}
+
+.power-detour__steps > li:last-child {
+  padding-bottom: 0;
+}
+
+.power-detour__steps > li:not(:last-child)::before {
+  position: absolute;
+  top: 27px;
+  bottom: 0;
+  left: 13px;
+  width: 1px;
+  background: rgba(210, 247, 120, 0.17);
+  content: "";
+}
+
+.power-detour__steps > li > span {
+  display: grid;
+  width: 27px;
+  height: 27px;
+  place-items: center;
+  border: 1px solid rgba(210, 247, 120, 0.28);
+  border-radius: 50%;
+  background: rgba(210, 247, 120, 0.06);
+  color: var(--accent);
+  font-size: 9px;
+  font-weight: 700;
+}
+
+.power-detour__steps > li > span::before {
+  content: counter(power-step);
+}
+
+.power-detour__steps p {
+  margin: 2px 0 0;
+  color: var(--text-soft);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.power-detour__payoff {
+  margin-top: 21px;
+  border-top: 1px solid rgba(210, 247, 120, 0.13);
+  padding-top: 17px;
+}
+
+.power-detour__payoff h4 {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin: 0;
+  color: var(--accent);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+}
+
+.power-detour__payoff ul {
+  display: grid;
+  gap: 7px;
+  margin: 11px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.power-detour__payoff li {
+  position: relative;
+  color: var(--text-soft);
+  padding-left: 17px;
+  font-size: 11px;
+  line-height: 1.65;
+}
+
+.power-detour__payoff li::before {
+  position: absolute;
+  top: 8px;
+  left: 1px;
+  width: 6px;
+  height: 6px;
+  border-radius: 2px;
+  background: var(--accent);
+  content: "";
+  transform: rotate(45deg);
+}
+
+.power-detour__return {
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+  margin-top: 19px;
+  border: 1px solid rgba(210, 247, 120, 0.16);
+  border-radius: 10px;
+  background: rgba(210, 247, 120, 0.035);
+  padding: 13px;
+}
+
+.power-detour__return > svg {
+  flex: 0 0 auto;
+  margin-top: 2px;
+  color: var(--accent);
+}
+
+@media (max-width: 720px) {
+  .power-detour {
+    padding: 19px 16px;
+  }
+
+  .power-detour__header h3 {
+    font-size: 25px;
+  }
+
+  .power-detour__brief {
+    grid-template-columns: 1fr;
+  }
+}
+
 .faq-block > h3 {
   margin: 0 0 17px;
   font-family: var(--serif);

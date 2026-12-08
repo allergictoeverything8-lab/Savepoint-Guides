@@ -284,27 +284,37 @@ export function GuidePage() {
 
           {(() => {
             const topics = activeSection.blocks.filter(
-              (block): block is Extract<GuideBlock, { type: "quest" }> =>
-                block.type === "quest",
+              (
+                block,
+              ): block is Extract<
+                GuideBlock,
+                { type: "quest" | "detour" }
+              > => block.type === "quest" || block.type === "detour",
             );
             if (topics.length < 2) return null;
             return (
               <nav className="chapter-toc" aria-label="Quests in this chapter">
                 <span className="chapter-toc__label">On this page</span>
                 <div className="chapter-toc__items">
-                  {topics.map((topic) => (
-                    <button
-                      type="button"
-                      key={topic.id}
-                      onClick={() => {
-                        document
-                          .getElementById(`quest-${topic.id}`)
-                          ?.scrollIntoView({ behavior: "smooth", block: "start" });
-                      }}
-                    >
-                      {topic.title}
-                    </button>
-                  ))}
+                  {topics.map((topic) => {
+                    const targetId =
+                      topic.type === "quest"
+                        ? `quest-${topic.id}`
+                        : `detour-${topic.id}`;
+                    return (
+                      <button
+                        type="button"
+                        key={targetId}
+                        onClick={() => {
+                          document
+                            .getElementById(targetId)
+                            ?.scrollIntoView({ behavior: "smooth", block: "start" });
+                        }}
+                      >
+                        {topic.title}
+                      </button>
+                    );
+                  })}
                 </div>
               </nav>
             );

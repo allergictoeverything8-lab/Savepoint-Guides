@@ -83,6 +83,22 @@ function buildSearchEntries(): SearchEntry[] {
               keywords: item.answer,
             });
           }
+        } else if (block.type === "detour") {
+          entries.push({
+            id: `detour-${game.id}-${block.id}`,
+            gameId: game.id,
+            sectionId: section.id,
+            title: block.title,
+            subtitle: `${game.shortTitle} · ${section.navLabel} · Power detour`,
+            kind: "section",
+            keywords: [
+              block.when,
+              block.goal,
+              ...block.steps,
+              ...block.payoff,
+              block.returnWhen,
+            ].join(" "),
+          });
         }
       }
     }

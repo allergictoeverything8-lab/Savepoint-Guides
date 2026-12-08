@@ -64,6 +64,16 @@ export type GuideBlock =
         question: string;
         answer: string;
       }>;
+    }
+  | {
+      type: "detour";
+      id: string;
+      title: string;
+      when: string;
+      goal: string;
+      steps: string[];
+      payoff: string[];
+      returnWhen: string;
     };
 
 export type SectionIcon =
