@@ -1,6 +1,11 @@
 import type { Guide } from "../types";
+import { earlyWalkthroughSections } from "./walkthrough-early";
+import { vernworthWalkthroughSections } from "./walkthrough-vernworth";
+import { battahlWalkthroughSections } from "./walkthrough-battahl";
+import { endgameWalkthroughSections } from "./walkthrough-endgame";
+import { faqWalkthroughSections } from "./walkthrough-faq";
 
-export const dragonsDogmaGuide: Guide = {
+const checklistGuide: Guide = {
   gameId: "dragons-dogma-2",
   edition: "Base game",
   spoilerLevel: "Moderate spoilers",
@@ -847,5 +852,33 @@ export const dragonsDogmaGuide: Guide = {
         },
       ],
     },
+  ],
+};
+
+const questIndexSection = checklistGuide.sections.find(
+  (section) => section.id === "quest-index",
+);
+const sourceSection = checklistGuide.sections.find(
+  (section) => section.id === "sources",
+);
+
+if (!questIndexSection || !sourceSection) {
+  throw new Error("The preserved checklist or source section is missing.");
+}
+
+export const dragonsDogmaGuide: Guide = {
+  ...checklistGuide,
+  edition: "Base game · Expanded walkthrough",
+  spoilerLevel: "Detailed quest spoilers",
+  introduction:
+    "A full, long-form completionist companion: exact quest triggers, numbered objectives, choices and consequences, builds, hidden content, the Sphinx, both endings, the Unmoored World, and an FAQ for when things go wrong.",
+  sections: [
+    ...earlyWalkthroughSections,
+    ...vernworthWalkthroughSections,
+    ...battahlWalkthroughSections,
+    ...endgameWalkthroughSections,
+    ...faqWalkthroughSections,
+    questIndexSection,
+    sourceSection,
   ],
 };

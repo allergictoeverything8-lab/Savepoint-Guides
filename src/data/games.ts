@@ -9,10 +9,10 @@ export const games: Game[] = [
     meta: "Action RPG · Base game",
     tagline: "Become powerful without losing the story.",
     description:
-      "A phased strength-and-completionist route covering vocations, party composition, treasure, quest chains, and every major point of no return.",
+      "A full long-form companion with exact quest triggers and objectives, choices and consequences, vocation builds, hidden questlines, the Sphinx, both endings, and an FAQ.",
     monogram: "DD",
     accent: "lime",
-    tags: ["No-miss route", "Vocation builds", "Treasure", "Quest index"],
+    tags: ["Full walkthrough", "Builds & maisters", "FAQ", "Quest index"],
     guide: dragonsDogmaGuide,
   },
   {

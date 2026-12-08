@@ -10,7 +10,6 @@ import {
 import { Link } from "react-router-dom";
 import { games, getGame } from "../data/games";
 import {
-  getFirstIncompleteSection,
   getGuideItemIds,
   percentage,
 } from "../guide-utils";
@@ -21,7 +20,7 @@ type LibraryFilter = "all" | "ready" | "planned";
 
 export function LibraryPage() {
   const [filter, setFilter] = useState<LibraryFilter>("all");
-  const { countCompleted, isItemComplete, resetGame } = useProgress();
+  const { countCompleted, resetGame } = useProgress();
   const currentGame = getGame("dragons-dogma-2");
   const currentGuide = currentGame?.guide;
   const currentItemIds = currentGuide ? getGuideItemIds(currentGuide) : [];
@@ -54,11 +53,7 @@ export function LibraryPage() {
     return games;
   }, [filter]);
 
-  const nextSection = currentGuide
-    ? getFirstIncompleteSection(currentGuide, (itemId) =>
-        isItemComplete("dragons-dogma-2", itemId),
-      )
-    : undefined;
+  const nextSection = currentGuide ? currentGuide.sections[0] : undefined;
 
   return (
     <div className="library-page page-enter">
@@ -143,7 +138,7 @@ export function LibraryPage() {
                   className="button button--primary"
                   to={`/game/${currentGame.id}/${nextSection.id}`}
                 >
-                  {currentCompleted > 0 ? "Continue guide" : "Start guide"}
+                  {currentCompleted > 0 ? "Open guide" : "Start guide"}
                   <ArrowRight size={17} />
                 </Link>
                 {currentCompleted > 0 && (

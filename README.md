@@ -34,8 +34,10 @@ The workflow installs dependencies with `npm ci`, builds the static site, and de
 ## What is included
 
 - Responsive game library with ready/planned filters
-- Chapter-based walkthrough renderer
-- Global search across games, chapters, and checkpoints (`Cmd/Ctrl + K`)
+- Chapter-based, long-form walkthroughs with detailed quest cards
+- Exact triggers, numbered objectives, choices, failure states, and practical tips
+- Searchable FAQ and troubleshooting chapter
+- Global search across games, chapters, quests, and checkpoints (`Cmd/Ctrl + K`)
 - Persistent checklist progress in browser local storage
 - Per-game and per-chapter progress indicators
 - Mobile navigation and responsive guide layouts
@@ -45,7 +47,7 @@ The workflow installs dependencies with `npm ci`, builds the static site, and de
 
 1. Create a content file in `src/data/`, following `dragons-dogma-2.ts`.
 2. Add or update the game entry in `src/data/games.ts` and attach the exported `Guide` object.
-3. Use the existing block types from `src/types.ts`: prose, callouts, steps, checklists, tables, and source links.
+3. Use the existing block types from `src/types.ts`: prose, callouts, steps, detailed quest cards, choices, FAQs, checklists, tables, and source links.
 4. Give every checklist item a stable, unique ID. Changing an ID later resets that checkpoint for existing users.
 5. Run `npm run build` before publishing.
 

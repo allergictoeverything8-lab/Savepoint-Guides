@@ -1,8 +1,13 @@
 import {
   Check,
+  ChevronDown,
+  Clock3,
   ExternalLink,
+  Gift,
   Info,
   Lightbulb,
+  MapPin,
+  ScrollText,
   TriangleAlert,
 } from "lucide-react";
 import type { GuideBlock } from "../types";
@@ -195,6 +200,114 @@ function LinksBlock({
   );
 }
 
+function QuestBlock({
+  block,
+}: {
+  block: Extract<GuideBlock, { type: "quest" }>;
+}) {
+  return (
+    <section className="quest-block" id={`quest-${block.id}`}>
+      <header className="quest-block__header">
+        <span className="quest-block__eyebrow">
+          <ScrollText size={13} />
+          Detailed quest walkthrough
+        </span>
+        <h3>{block.title}</h3>
+      </header>
+
+      <dl className="quest-meta">
+        <div>
+          <dt>
+            <MapPin size={14} /> Start / trigger
+          </dt>
+          <dd>{block.start}</dd>
+        </div>
+        <div>
+          <dt>
+            <Clock3 size={14} /> Timing / failure
+          </dt>
+          <dd>{block.timing}</dd>
+        </div>
+        {block.reward && (
+          <div>
+            <dt>
+              <Gift size={14} /> Reward / unlock
+            </dt>
+            <dd>{block.reward}</dd>
+          </div>
+        )}
+      </dl>
+
+      <ol className="quest-steps">
+        {block.steps.map((step, index) => (
+          <li key={`${block.id}-step-${index}`}>
+            <span>{index + 1}</span>
+            <p>{step}</p>
+          </li>
+        ))}
+      </ol>
+
+      {block.choices && block.choices.length > 0 && (
+        <div className="quest-choices">
+          <h4>Choices and consequences</h4>
+          <div className="table-scroll">
+            <table>
+              <thead>
+                <tr>
+                  <th scope="col">Choice</th>
+                  <th scope="col">Result</th>
+                </tr>
+              </thead>
+              <tbody>
+                {block.choices.map((choice) => (
+                  <tr key={choice.label}>
+                    <td>{choice.label}</td>
+                    <td>{choice.result}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      )}
+
+      {block.tips && block.tips.length > 0 && (
+        <div className="quest-tips">
+          <h4>Practical advice</h4>
+          <ul>
+            {block.tips.map((tip) => (
+              <li key={tip}>{tip}</li>
+            ))}
+          </ul>
+        </div>
+      )}
+    </section>
+  );
+}
+
+function FaqBlock({
+  block,
+}: {
+  block: Extract<GuideBlock, { type: "faq" }>;
+}) {
+  return (
+    <div className="faq-block">
+      {block.title && <h3>{block.title}</h3>}
+      <div className="faq-list">
+        {block.items.map((item) => (
+          <details key={item.question}>
+            <summary>
+              <span>{item.question}</span>
+              <ChevronDown size={17} />
+            </summary>
+            <p>{item.answer}</p>
+          </details>
+        ))}
+      </div>
+    </div>
+  );
+}
+
 export function GuideBlocks({
   section,
   gameId,
@@ -221,6 +334,10 @@ export function GuideBlocks({
             return <TableBlock block={block} key={key} />;
           case "links":
             return <LinksBlock block={block} key={key} />;
+          case "quest":
+            return <QuestBlock block={block} key={key} />;
+          case "faq":
+            return <FaqBlock block={block} key={key} />;
         }
       })}
     </div>
