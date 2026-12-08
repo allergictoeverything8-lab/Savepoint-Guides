@@ -1,0 +1,249 @@
+import {
+  Check,
+  ExternalLink,
+  Info,
+  Lightbulb,
+  TriangleAlert,
+} from "lucide-react";
+import type { GuideBlock } from "../types";
+import { getSectionChecklists, percentage } from "../guide-utils";
+import { useProgress } from "../progress";
+import type { GuideSection } from "../types";
+
+function ProseBlock({
+  block,
+}: {
+  block: Extract<GuideBlock, { type: "prose" }>;
+}) {
+  return (
+    <div className="prose-block">
+      {block.title && <h3>{block.title}</h3>}
+      {block.body.map((paragraph) => (
+        <p key={paragraph}>{paragraph}</p>
+      ))}
+    </div>
+  );
+}
+
+function CalloutBlock({
+  block,
+}: {
+  block: Extract<GuideBlock, { type: "callout" }>;
+}) {
+  const Icon =
+    block.tone === "warning"
+      ? TriangleAlert
+      : block.tone === "tip"
+        ? Lightbulb
+        : Info;
+
+  return (
+    <aside className={`callout callout--${block.tone}`}>
+      <div className="callout__icon">
+        <Icon size={19} />
+      </div>
+      <div>
+        <h3>{block.title}</h3>
+        <p>{block.body}</p>
+      </div>
+    </aside>
+  );
+}
+
+function StepsBlock({
+  block,
+}: {
+  block: Extract<GuideBlock, { type: "steps" }>;
+}) {
+  return (
+    <div className="steps-block">
+      {block.title && <h3>{block.title}</h3>}
+      <ol className="step-list">
+        {block.items.map((item, index) => (
+          <li key={item.title} className="step-item">
+            <span className="step-item__number">
+              {String(index + 1).padStart(2, "0")}
+            </span>
+            <div>
+              <h4>{item.title}</h4>
+              <p>{item.body}</p>
+            </div>
+          </li>
+        ))}
+      </ol>
+    </div>
+  );
+}
+
+function ChecklistBlockView({
+  block,
+  gameId,
+}: {
+  block: Extract<GuideBlock, { type: "checklist" }>;
+  gameId: string;
+}) {
+  const { isItemComplete, toggleItem, countCompleted } = useProgress();
+  const itemIds = block.items.map((item) => item.id);
+  const completed = countCompleted(gameId, itemIds);
+  const percent = percentage(completed, itemIds.length);
+
+  return (
+    <fieldset className="checklist-block">
+      <legend className="sr-only">{block.title}</legend>
+      <div className="checklist-block__header">
+        <div>
+          <h3>{block.title}</h3>
+          {block.description && <p>{block.description}</p>}
+        </div>
+        <span className="checklist-block__count">
+          {completed}/{itemIds.length}
+        </span>
+      </div>
+      <div className="checklist-block__progress" aria-hidden="true">
+        <span style={{ width: `${percent}%` }} />
+      </div>
+      <div className="checklist-items">
+        {block.items.map((item) => {
+          const checked = isItemComplete(gameId, item.id);
+          const inputId = `check-${gameId}-${item.id}`;
+          return (
+            <div
+              className={`checklist-item ${checked ? "is-complete" : ""}`}
+              key={item.id}
+            >
+              <input
+                id={inputId}
+                type="checkbox"
+                checked={checked}
+                onChange={() => toggleItem(gameId, item.id)}
+              />
+              <label htmlFor={inputId}>
+                <span className="checklist-item__box" aria-hidden="true">
+                  <Check size={14} strokeWidth={3} />
+                </span>
+                <span className="checklist-item__copy">
+                  <span className="checklist-item__label">{item.label}</span>
+                  {item.detail && (
+                    <span className="checklist-item__detail">{item.detail}</span>
+                  )}
+                </span>
+              </label>
+            </div>
+          );
+        })}
+      </div>
+    </fieldset>
+  );
+}
+
+function TableBlock({
+  block,
+}: {
+  block: Extract<GuideBlock, { type: "table" }>;
+}) {
+  return (
+    <div className="table-block">
+      {block.title && <h3>{block.title}</h3>}
+      <div className="table-scroll">
+        <table>
+          <thead>
+            <tr>
+              {block.columns.map((column) => (
+                <th key={column} scope="col">
+                  {column}
+                </th>
+              ))}
+            </tr>
+          </thead>
+          <tbody>
+            {block.rows.map((row, rowIndex) => (
+              <tr key={`${row[0]}-${rowIndex}`}>
+                {row.map((cell, cellIndex) => (
+                  <td key={`${cell}-${cellIndex}`}>{cell}</td>
+                ))}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  );
+}
+
+function LinksBlock({
+  block,
+}: {
+  block: Extract<GuideBlock, { type: "links" }>;
+}) {
+  return (
+    <div className="links-block">
+      <h3>{block.title}</h3>
+      <div className="source-links">
+        {block.items.map((item) => (
+          <a
+            href={item.url}
+            target="_blank"
+            rel="noreferrer"
+            key={item.url}
+          >
+            <span>{item.label}</span>
+            <ExternalLink size={16} />
+          </a>
+        ))}
+      </div>
+    </div>
+  );
+}
+
+export function GuideBlocks({
+  section,
+  gameId,
+}: {
+  section: GuideSection;
+  gameId: string;
+}) {
+  return (
+    <div className="guide-blocks">
+      {section.blocks.map((block, index) => {
+        const key = `${section.id}-${block.type}-${index}`;
+        switch (block.type) {
+          case "prose":
+            return <ProseBlock block={block} key={key} />;
+          case "callout":
+            return <CalloutBlock block={block} key={key} />;
+          case "steps":
+            return <StepsBlock block={block} key={key} />;
+          case "checklist":
+            return (
+              <ChecklistBlockView block={block} gameId={gameId} key={key} />
+            );
+          case "table":
+            return <TableBlock block={block} key={key} />;
+          case "links":
+            return <LinksBlock block={block} key={key} />;
+        }
+      })}
+    </div>
+  );
+}
+
+export function SectionProgress({
+  section,
+  gameId,
+}: {
+  section: GuideSection;
+  gameId: string;
+}) {
+  const { countCompleted } = useProgress();
+  const checklists = getSectionChecklists(section);
+  const itemIds = checklists.flatMap((checklist) =>
+    checklist.items.map((item) => item.id),
+  );
+  if (itemIds.length === 0) return null;
+  const completed = countCompleted(gameId, itemIds);
+  return (
+    <span>
+      {completed}/{itemIds.length}
+    </span>
+  );
+}

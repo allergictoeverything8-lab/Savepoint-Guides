@@ -1,0 +1,94 @@
+export type GuideBlock =
+  | {
+      type: "prose";
+      title?: string;
+      body: string[];
+    }
+  | {
+      type: "callout";
+      tone: "tip" | "warning" | "info";
+      title: string;
+      body: string;
+    }
+  | {
+      type: "steps";
+      title?: string;
+      items: Array<{
+        title: string;
+        body: string;
+      }>;
+    }
+  | {
+      type: "checklist";
+      id: string;
+      title: string;
+      description?: string;
+      items: Array<{
+        id: string;
+        label: string;
+        detail?: string;
+      }>;
+    }
+  | {
+      type: "table";
+      title?: string;
+      columns: string[];
+      rows: string[][];
+    }
+  | {
+      type: "links";
+      title: string;
+      items: Array<{
+        label: string;
+        url: string;
+      }>;
+    };
+
+export type SectionIcon =
+  | "compass"
+  | "sword"
+  | "map"
+  | "gem"
+  | "flag"
+  | "list";
+
+export interface GuideSection {
+  id: string;
+  navLabel: string;
+  kicker: string;
+  title: string;
+  summary: string;
+  icon: SectionIcon;
+  blocks: GuideBlock[];
+}
+
+export interface Guide {
+  gameId: string;
+  edition: string;
+  spoilerLevel: string;
+  introduction: string;
+  sections: GuideSection[];
+}
+
+export interface Game {
+  id: string;
+  title: string;
+  shortTitle: string;
+  meta: string;
+  tagline: string;
+  description: string;
+  monogram: string;
+  accent: "lime" | "violet" | "orange" | "blue";
+  tags: string[];
+  guide?: Guide;
+}
+
+export interface SearchEntry {
+  id: string;
+  gameId: string;
+  sectionId?: string;
+  title: string;
+  subtitle: string;
+  kind: "game" | "section" | "checkpoint";
+  keywords?: string;
+}
