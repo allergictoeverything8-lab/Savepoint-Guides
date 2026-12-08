@@ -1702,6 +1702,31 @@ tbody tr:hover {
   color: var(--info);
 }
 
+.quest-type-stack {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 5px;
+}
+
+.timed-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  width: fit-content;
+  border: 1px solid rgba(239, 177, 109, 0.28);
+  border-radius: 999px;
+  background: rgba(239, 177, 109, 0.07);
+  color: var(--warning);
+  padding: 3px 7px;
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  line-height: 1.4;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
 .itinerary-stage__label {
   display: inline-flex;
 }

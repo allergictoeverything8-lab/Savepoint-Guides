@@ -41,8 +41,10 @@ The workflow installs dependencies with `npm ci`, builds the static site, and de
 ## What is included
 
 - Responsive game library with guide-status filters
+- A continuous full-route walkthrough plus regional/chapter sections with the same integrated checkpoints
+- Main / story and Side / optional labels, plus Hourglass badges for timed content
 - Integrated story-and-power itinerary cards with side-quest start conditions, finish/no-longer-available deadlines, and power checkpoints
-- Every covered quest labeled Main / story or Side / optional
+- Regional/chapter “Notable regional finds” tables for treasures, dungeons, quest hubs, and power unlocks
 - Dedicated missable timelines for every game
 - Power-detour cards with exact story-exit timing, efficient steps, power gained, and return conditions
 - Detailed quest/reference chapters behind the primary integrated routes
@@ -57,7 +59,7 @@ The workflow installs dependencies with `npm ci`, builds the static site, and de
 
 1. Create a content file in `src/data/`, following `dragons-dogma-2.ts`.
 2. Add or update the game entry in `src/data/games.ts` and attach the exported `Guide` object.
-3. Use the existing block types from `src/types.ts`: prose, callouts, integrated itineraries, steps, power detours, detailed quest cards, choices, FAQs, checklists, tables, and source links.
+3. Use the existing block types from `src/types.ts`: prose, callouts, integrated itineraries with timed flags, steps, power detours, detailed quest cards, choices, FAQs, checklists, tables, and source links.
 4. Give every checklist item a stable, unique ID. Changing an ID later resets that checkpoint for existing users.
 5. Run `npm run build` before publishing.
 

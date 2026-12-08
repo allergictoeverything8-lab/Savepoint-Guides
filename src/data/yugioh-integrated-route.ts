@@ -1,6 +1,6 @@
-import type { GuideSection } from "../types";
+import type { GuideBlock, GuideSection } from "../types";
 
-export const yuGiOhIntegratedSections: GuideSection[] = [
+const yuGiOhIntegratedBase: GuideSection[] = [
   {
     id: "ygo-integrated-route",
     navLabel: "Integrated route",
@@ -442,6 +442,294 @@ export const yuGiOhIntegratedSections: GuideSection[] = [
           },
         ],
       },
+    ],
+  },
+];
+
+const ygoFullRoute = yuGiOhIntegratedBase[0];
+const ygoItinerary = ygoFullRoute.blocks.find(
+  (block): block is Extract<GuideBlock, { type: "itinerary" }> =>
+    block.type === "itinerary",
+);
+const ygoMissableTimeline = ygoFullRoute.blocks.find(
+  (block) =>
+    block.type === "table" &&
+    block.title?.startsWith("Missable timeline") === true,
+);
+const ygoIntegratedLinks = ygoFullRoute.blocks.find(
+  (block) => block.type === "links",
+);
+
+if (!ygoItinerary || !ygoMissableTimeline) {
+  throw new Error("The integrated Yu-Gi-Oh! route is incomplete.");
+}
+
+const ygoItineraryBlock = ygoItinerary;
+function makeCampaignSection(
+  id: string,
+  navLabel: string,
+  kicker: string,
+  title: string,
+  summary: string,
+  stageIndexes: number[],
+  notes: string[][],
+): GuideSection {
+  return {
+    id,
+    navLabel,
+    kicker,
+    title,
+    summary,
+    icon: "map",
+    blocks: [
+      {
+        ...ygoItineraryBlock,
+        type: "itinerary" as const,
+        id: `${id}-itinerary`,
+        title: `${title} — campaign and collection`,
+        stages: stageIndexes.map((index) => ygoItineraryBlock.stages[index]),
+      },
+      {
+        type: "table",
+        title: "Notable cards and encounters",
+        columns: ["Find", "Where / how to get it", "Why it matters"],
+        rows: notes,
+      },
+    ],
+  };
+}
+
+export const yuGiOhIntegratedSections: GuideSection[] = [
+  {
+    ...ygoFullRoute,
+    navLabel: "Full route",
+    kicker: "Complete integrated route",
+    blocks: [
+      {
+        type: "callout",
+        tone: "info",
+        title: "Two ways to use the same walkthrough",
+        body: "Read this page straight through for the complete campaign and collection route, or use the individual anime sections below. Both formats contain the same scenario ranges, pack unlocks, deck upgrades, and Challenge/reverse-duel timing.",
+      },
+      ...ygoFullRoute.blocks,
+    ],
+  },
+  makeCampaignSection(
+    "ygo-dm-integrated",
+    "Duel Monsters",
+    "Campaign I · 32 scenarios",
+    "Duel Monsters: build the first OTK deck",
+    "Unlock the DM packs, assemble Demise or Blue-Eyes, and use Pegasus/Valon/Yami Yugi as deck checks.",
+    [0, 1, 2, 3, 4],
+    [
+      [
+        "Grandpa Muto pack",
+        "Clear The Heart of the Cards",
+        "Megamorph and the early Ritual support",
+      ],
+      [
+        "Joey Wheeler pack",
+        "Clear PaniK Attack",
+        "Advanced Ritual Art, Demise, Manju, and Impcantation pieces",
+      ],
+      [
+        "Seto Kaiba pack",
+        "Clear A Duel of Tears",
+        "Blue-Eyes White Dragon, Silver’s Cry, Mirror Force, and the Chaos MAX route",
+      ],
+      [
+        "Yugi pack",
+        "Clear Duel Identity",
+        "Monster Reborn, Mystical Space Typhoon, and Dark Magician support",
+      ],
+      [
+        "Pegasus, Valon, and Yami Yugi",
+        "Scenarios 16, 29, and 32",
+        "Key difficulty checks; use Book of Moon/backrow removal and a fast User Deck",
+      ],
+    ],
+  ),
+  makeCampaignSection(
+    "ygo-gx-integrated",
+    "GX",
+    "Campaign II · 32 scenarios",
+    "GX: Cyber Dragon, HERO, and the hard Jaden duels",
+    "Unlock the GX packs while deciding whether Cyber Dragon or HERO deserves your DP.",
+    [5, 6],
+    [
+      [
+        "Syrus Truesdale pack",
+        "Clear Field of Screams",
+        "Cyber Dragon and Cyber Dragon Infinity",
+      ],
+      [
+        "Jaden Yuki pack",
+        "Clear Magna Chum Laude",
+        "Elemental HERO Neos; build only with real Fusion support",
+      ],
+      [
+        "Alexis Rhodes pack",
+        "Clear The Next King of Games",
+        "Solemn and Forbidden staples",
+      ],
+      [
+        "Bastion Misawa pack",
+        "Clear The Shadow Duelist",
+        "Macro Cosmos, Infinite Impermanence, and other interaction",
+      ],
+      [
+        "Marcel, Jesse, and Yubel",
+        "Scenarios 28, 29, and 30",
+        "Hard late-GX checks; use a fast User Deck and generic removal",
+      ],
+    ],
+  ),
+  makeCampaignSection(
+    "ygo-5ds-integrated",
+    "5D’s",
+    "Campaign III · 32 scenarios",
+    "5D’s: build a real Synchro curve",
+    "Unlock the Synchro packs, handle the Trudge reverse duel, and answer Yusei’s Scrap-Iron Scarecrow.",
+    [7, 8],
+    [
+      [
+        "Akiza Izinski pack",
+        "Clear Welcome to the Fortune Cup",
+        "Botanical Lion and Rose Lover",
+      ],
+      [
+        "Crow pack",
+        "Clear Digging Deeper",
+        "Blackwing Sirocco and Bora",
+      ],
+      [
+        "Yusei Fudo pack",
+        "Clear A Score to Settle",
+        "Junk Synchron, Stardust Dragon, and Effect Veiler",
+      ],
+      [
+        "Trudge reverse duel",
+        "Reverse of The Take Back",
+        "A documented awkward unlock; a User Deck or deck-out tactic is practical",
+      ],
+      [
+        "Scrap-Iron Scarecrow",
+        "Yusei encounters",
+        "Remove it before committing the Battle Phase",
+      ],
+    ],
+  ),
+  makeCampaignSection(
+    "ygo-zexal-integrated",
+    "ZEXAL",
+    "Campaign IV · 26 scenarios",
+    "ZEXAL: Xyz, Mermail, and Bujin",
+    "Unlock the Xyz packs and choose one coherent engine instead of mixing every Number.",
+    [9, 10],
+    [
+      [
+        "Cathy Katherine pack",
+        "Clear Go with the Flow",
+        "Bujin Yamato and Arasuda",
+      ],
+      [
+        "Shark pack",
+        "Clear Rockin’ and Rollin’",
+        "Mermail Abyssteus and Abysslinde",
+      ],
+      [
+        "Yuma Tsukumo pack",
+        "Clear Counter Offensive",
+        "Number 39: Utopia, Number 101: Silent Honor ARK, and Pot of Desires",
+      ],
+      [
+        "Don Thousand and Astral",
+        "Scenarios 24 and 26",
+        "Late-campaign checks on Xyz material, recovery, and interruption",
+      ],
+    ],
+  ),
+  makeCampaignSection(
+    "ygo-arcv-integrated",
+    "ARC-V",
+    "Campaign V · 33 scenarios",
+    "ARC-V: Pendulum, D/D/D, and Challenge staples",
+    "Unlock the Pendulum packs and farm Ash Blossom/Ghost Ogre/Fur Hire from the right Challenges.",
+    [11, 12],
+    [
+      [
+        "Yuya Sakaki pack",
+        "Clear Friendship Finale",
+        "Odd-Eyes, Performapal, and Book of Moon",
+      ],
+      [
+        "Declan Akaba pack",
+        "Clear Crow’s Crew",
+        "D/D/D Wave High King Caesar, Flame High King Genghis, and Called by the Grave",
+      ],
+      [
+        "Shay pack",
+        "Clear Obelisk Assault",
+        "Dante plus the verified Sky Striker core",
+      ],
+      [
+        "Lulu/Yuri Challenges",
+        "Complete their normal and reverse appearances",
+        "Ash Blossom, Ghost Ogre, and Fur Hire targets",
+      ],
+      [
+        "Z-ARC and Declan",
+        "Scenarios 31 and 32",
+        "Final ARC-V checks; avoid overextending into interruption",
+      ],
+    ],
+  ),
+  makeCampaignSection(
+    "ygo-vrains-integrated",
+    "VRAINS",
+    "Campaign VI · 28 scenarios",
+    "VRAINS: Link-era decks and The Gore farm",
+    "Modernize the User Deck, clear the difficult Windy reverse, and finish the collection with The Gore.",
+    [13, 14],
+    [
+      [
+        "Playmaker pack",
+        "Clear My Name is Playmaker",
+        "Linkuriboh, Knightmare, Trickstar, Crusadia, and Altergeist support",
+      ],
+      [
+        "Blue Angel pack",
+        "Clear Once Upon a Time",
+        "Trickstar Divaridis, Marincess, Lightning Storm, and Pot of Extravagance",
+      ],
+      [
+        "Soulburner pack",
+        "Clear Blue Gal’s Here!",
+        "Salamangreat Balelynx, Sunlight Wolf, Rage, and Almiraj",
+      ],
+      [
+        "Varis and Ai packs",
+        "Clear Anything to Win and Ai’s Conundrum",
+        "Impcantation Chalislime and the final VRAINS pack set",
+      ],
+      [
+        "The Gore Duelist Challenge",
+        "Complete The Gore’s normal and reverse appearances",
+        "Approximately 900 DP when it chooses to go second; the late-game collection farm",
+      ],
+    ],
+  ),
+  {
+    id: "ygo-missables",
+    navLabel: "Availability notes",
+    kicker: "Reference",
+    title: "What is and is not time-limited",
+    summary:
+      "Link Evolution has no conventional timed story branches. This table separates replayable content from RNG and completion requirements.",
+    icon: "flag",
+    blocks: [
+      ygoMissableTimeline,
+      ...(ygoIntegratedLinks ? [ygoIntegratedLinks] : []),
     ],
   },
 ];

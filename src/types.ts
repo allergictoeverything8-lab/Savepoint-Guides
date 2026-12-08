@@ -84,11 +84,13 @@ export type GuideBlock =
         story: string;
         summary?: string;
         objectives: string[];
+        timed?: string[];
         sideQuests?: Array<{
           name: string;
           start: string;
           finish: string;
           reward?: string;
+          timed?: boolean;
         }>;
         power?: string;
       }>;

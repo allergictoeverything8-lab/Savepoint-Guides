@@ -4,6 +4,7 @@ import {
   Clock3,
   ExternalLink,
   Gift,
+  Hourglass,
   Info,
   Lightbulb,
   ListChecks,
@@ -319,9 +320,17 @@ function ItineraryBlock({
                 {String(index + 1).padStart(2, "0")}
               </span>
               <div>
-                <span className="quest-type quest-type--main">
-                  Main / story
-                </span>
+                <div className="quest-type-stack">
+                  <span className="quest-type quest-type--main">
+                    Main / story — do first
+                  </span>
+                  {stage.timed?.map((timedQuest) => (
+                    <span className="timed-badge" key={timedQuest}>
+                      <Hourglass size={11} />
+                      {timedQuest}
+                    </span>
+                  ))}
+                </div>
                 <h4>{stage.story}</h4>
                 {stage.summary && <p>{stage.summary}</p>}
               </div>
@@ -337,7 +346,7 @@ function ItineraryBlock({
 
             {stage.sideQuests && stage.sideQuests.length > 0 && (
               <div className="itinerary-sidequests">
-                <h5>Side quests and power available here</h5>
+                <h5>Optional side quests & power — before the next story step</h5>
                 <div className="table-scroll">
                   <table>
                     <thead>
@@ -354,9 +363,17 @@ function ItineraryBlock({
                         <tr key={`${stage.story}-${sideQuest.name}`}>
                           <td>{sideQuest.name}</td>
                           <td>
-                            <span className="quest-type quest-type--side">
-                              Side / optional
-                            </span>
+                            <div className="quest-type-stack">
+                              <span className="quest-type quest-type--side">
+                                Side / optional
+                              </span>
+                              {sideQuest.timed && (
+                                <span className="timed-badge">
+                                  <Hourglass size={11} />
+                                  Timed
+                                </span>
+                              )}
+                            </div>
                           </td>
                           <td>{sideQuest.start}</td>
                           <td>{sideQuest.finish}</td>

@@ -1,6 +1,6 @@
-import type { GuideSection } from "../types";
+import type { GuideBlock, GuideSection } from "../types";
 
-export const gtaIntegratedSections: GuideSection[] = [
+const gtaIntegratedBase: GuideSection[] = [
   {
     id: "gta-integrated-route",
     navLabel: "Integrated route",
@@ -182,6 +182,7 @@ export const gtaIntegratedSections: GuideSection[] = [
                 start: "Chapter 3 street race with Hit ’n’ Run VC racers in Salton.",
                 finish: "Bumper to Bumper, Race Against Yago, and Brother to Brother. Race Against Yago is time-sensitive; some jobs are Jason-only.",
                 reward: "Race unlocks and Strangers & Freaks progress",
+                timed: true,
               },
               {
                 name: "Andy / Cellerica",
@@ -282,6 +283,7 @@ export const gtaIntegratedSections: GuideSection[] = [
                 start: "Chapter 4; Lucia-only.",
                 finish: "This Is a Free Call From… promptly; it is time-sensitive.",
                 reward: "Side-mission completion",
+                timed: true,
               },
               {
                 name: "Large bank vaults",
@@ -447,6 +449,279 @@ export const gtaIntegratedSections: GuideSection[] = [
           },
         ],
       },
+    ],
+  },
+];
+
+const gtaFullRoute = gtaIntegratedBase[0];
+const gtaItinerary = gtaFullRoute.blocks.find(
+  (block): block is Extract<GuideBlock, { type: "itinerary" }> =>
+    block.type === "itinerary",
+);
+const gtaMissableTimeline = gtaFullRoute.blocks.find(
+  (block) =>
+    block.type === "table" &&
+    block.title?.startsWith("Missable timeline") === true,
+);
+const gtaIntegratedLinks = gtaFullRoute.blocks.find(
+  (block) => block.type === "links",
+);
+
+if (!gtaItinerary || !gtaMissableTimeline) {
+  throw new Error("The integrated GTA VI route is incomplete.");
+}
+
+const gtaItineraryBlock = gtaItinerary;
+function makeGTAChapter(
+  id: string,
+  navLabel: string,
+  kicker: string,
+  title: string,
+  summary: string,
+  stageIndexes: number[],
+  notes: string[][],
+): GuideSection {
+  return {
+    id,
+    navLabel,
+    kicker,
+    title,
+    summary,
+    icon: "map",
+    blocks: [
+      {
+        ...gtaItineraryBlock,
+        type: "itinerary" as const,
+        id: `${id}-itinerary`,
+        title: `${title} — story and side content`,
+        stages: stageIndexes.map((index) => gtaItineraryBlock.stages[index]),
+      },
+      {
+        type: "table",
+        title: "Notable regional finds",
+        columns: ["Find", "Where / how to get it", "Why it matters"],
+        rows: notes,
+      },
+    ],
+  };
+}
+
+export const gtaIntegratedSections: GuideSection[] = [
+  {
+    ...gtaFullRoute,
+    navLabel: "Full route",
+    kicker: "Complete integrated route",
+    blocks: [
+      {
+        type: "callout",
+        tone: "info",
+        title: "Two ways to use the same walkthrough",
+        body: "Read this page straight through for one continuous Leonida route, or use the chapter sections below to focus on a specific part of the story. Both formats contain the same main missions, side-content start/finish windows, power gains, and missables.",
+      },
+      ...gtaFullRoute.blocks,
+    ],
+  },
+  makeGTAChapter(
+    "gta-integrated-ch1",
+    "Chapter 1",
+    "Just Like Paradise",
+    "Leonida Keys: permanent unlocks before the reset",
+    "Clear the early story, fixed yellow weapons, and Chapter 1 errands before Tourist Trap removes the easy cash and house.",
+    [0],
+    [
+      [
+        "Crabshack VF5",
+        "Abandoned Pelican Valley research outpost",
+        "CLEAVES computer, 0072 safe, 0212 boat-shack keypad",
+      ],
+      [
+        "Swamp Bait Akulus + Cruel Huntsman’s SM-69",
+        "Wrecked cabin in central Pelican Valley swamp",
+        "Two unique weapons in one room",
+      ],
+      [
+        "Kingfishers W-22 and Laird 350",
+        "Wetman Bay fishing shacks and Manatee Motel",
+        "Early unique weapons; loot the motel’s adjoining room promptly",
+      ],
+      [
+        "Conspiracist Type 9",
+        "Balsero trailer bunker",
+        "Open the rear trapdoor in the flag/satellite trailer",
+      ],
+      [
+        "Radio-tower SM-69",
+        "Near Jason’s house",
+        "Free early long-range weapon",
+      ],
+      [
+        "Key Lento safehouse",
+        "Jason’s house",
+        "Store items and prepare before Tourist Trap; the house is lost in the transition",
+      ],
+    ],
+  ),
+  makeGTAChapter(
+    "gta-integrated-ch2",
+    "Chapter 2",
+    "Paradise Lost",
+    "Port Gellhorn: hideouts, cars, and the UFO",
+    "Use the compact Kolt robbery cluster, Moses’ vehicle economy, and the Starlet Motel UFO encounter before Checking Out.",
+    [1],
+    [
+      [
+        "Port Gellhorn Kolt operations",
+        "Stash House, Backroom Weed Front, Brooks Boatworks, June Warehouse, La Cascara Motel, Kingpin Bowling",
+        "A compact loop of unique weapons, watches, and standout vehicles",
+      ],
+      [
+        "Basher Gorse 425",
+        "Port Gellhorn Pawn & Gun",
+        "Store-exclusive after Gear Up, subject to purchase requirements",
+      ],
+      [
+        "Starlet Motel UFO",
+        "Roads northwest of the motel after 02:00",
+        "The Truth Is Out There and the alien-lab sequence for permanent stat boosts",
+      ],
+      [
+        "Defeat Satan",
+        "Brown-yellow house south of the Port Gellhorn water tower",
+        "Night encounter for the Hellspawn Comshot 12 and Health boost",
+      ],
+      [
+        "Mushroom Trip",
+        "Middle orange container at Lake Tallaloko construction camp",
+        "Character-specific Stamina boost and tattoo design",
+      ],
+      [
+        "Starlet Motel cards and storage",
+        "Cards #1 Vicki and #2 Victor Maravilla; motel room",
+        "Collect before Checking Out removes the motel as home",
+      ],
+    ],
+  ),
+  makeGTAChapter(
+    "gta-integrated-ch3",
+    "Chapter 3",
+    "Tits Ass Drug Money",
+    "Vice City: banks, cartels, and the 1010 secret",
+    "Open small-bank jobs after Credit Check, build the Snap Gun/Key Cloner economy, and protect the Cartel Heist setup.",
+    [2],
+    [
+      [
+        "1010 Murals",
+        "Snapmatic after Dealer’s Choice; five photo locations",
+        "Time-sensitive secret leading to the 1010 Cheetah and Southside Storage",
+      ],
+      [
+        "Small bank jobs",
+        "Map → Robberies → Bank Jobs after Credit Check",
+        "14 branches; loot both the drawer and safe",
+      ],
+      [
+        "Yasmani’s jewelry jobs",
+        "After Boobie Time",
+        "Snap Gun and premium jewelry/marked-bill fencing",
+      ],
+      [
+        "Randy’s Wish List",
+        "After Car Service and the Zorrusso delivery",
+        "Key Cloner, high-end vehicle payouts, and the Tempesta garage",
+      ],
+      [
+        "Company Property / Hidden Charges",
+        "Chapter 3 preparation missions",
+        "Every preserved crate/charge increases time for the Cartel Heist",
+      ],
+      [
+        "Southside Storage",
+        "After all five 1010 photos",
+        "Enter 1010 for the Cheetah and garage",
+      ],
+    ],
+  ),
+  makeGTAChapter(
+    "gta-integrated-ch4",
+    "Chapter 4",
+    "Vice City, Baby",
+    "Ocean Beach, VCIA, and the vault economy",
+    "Clear public duo activities before Making Gainz, prepare the VCIA heist, and unlock the large-bank vault loop before Sunset.",
+    [3],
+    [
+      [
+        "Lombank Ocean Beach vault",
+        "After Yasmani’s That’s Where the Money Is…",
+        "Medium-security large-vault introduction; up to $135,000",
+      ],
+      [
+        "Lombank Downtown and Lombank Ocean Beach main vault",
+        "Late-Chapter 4 vault route",
+        "Up to $205,000 each; the best documented money loop",
+      ],
+      [
+        "DWNPLY’s K17",
+        "Headliners, after choosing to stay",
+        "Collect it from the storage-room area before leaving",
+      ],
+      [
+        "Francisco’s LMG-6",
+        "VCIA Takedown final defense",
+        "Pick it up beside the crashed truck before the mission ends",
+      ],
+      [
+        "Vespucci Mansion and other Vice City operations",
+        "Vespucci Island, Stockyard, Little Cuba, Balsero, and Southside",
+        "Unique weapons, watches, standout vehicles, and 100% progress",
+      ],
+      [
+        "Y Hotel room 701",
+        "Ocean Beach",
+        "Chapter 4 safehouse, wardrobe, and BuckMe Premium",
+      ],
+    ],
+  ),
+  makeGTAChapter(
+    "gta-integrated-ch5",
+    "Chapter 5",
+    "Top of the World, Ma",
+    "Giorgio’s penthouse and ending preparation",
+    "Finish the short final chapter with the savings, relationship, weapons, and manual save needed for the best-reported ending.",
+    [4],
+    [
+      [
+        "Giorgio’s Penthouse",
+        "Chapter 5 story unlock",
+        "Final safehouse, vehicles, wardrobe, and equipment access",
+      ],
+      [
+        "Brian’s Marina",
+        "Start of The End of the Road on the Shoot route",
+        "Collect preferred weapons, armor, and explosives before the tower assault",
+      ],
+      [
+        "Family Savings and Criminal Profiles",
+        "Prepared before Protective Custody",
+        "Guide-reported best-ending target: $2 million, Hot Together, Professional profiles",
+      ],
+      [
+        "Post-game 100% checklist",
+        "Appears after the story with earlier progress retained",
+        "Finish required robberies, drone trials, shooting ranges, Bret decks, and partial targets",
+      ],
+    ],
+  ),
+  {
+    id: "gta-missables",
+    navLabel: "Missable timeline",
+    kicker: "Reference",
+    title: "When every missable disappears",
+    summary:
+      "Use this as a quick deadline check while following either the full route or the chapter sections.",
+    icon: "flag",
+    blocks: [
+      gtaMissableTimeline,
+      ...(gtaIntegratedLinks ? [gtaIntegratedLinks] : []),
     ],
   },
 ];
