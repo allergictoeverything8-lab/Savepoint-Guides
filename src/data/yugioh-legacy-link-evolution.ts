@@ -1,13 +1,15 @@
 import type { Guide } from "../types";
 import { yuGiOhPowerSections } from "./yugioh-power-route";
+import { yuGiOhIntegratedSections } from "./yugioh-integrated-route";
 
 export const yuGiOhLinkEvolutionGuide: Guide = {
   gameId: "yugioh-legacy-link-evolution",
-  edition: "Link Evolution · Power route",
+  edition: "Link Evolution · Integrated campaign route",
   spoilerLevel: "Campaign, card, and farming spoilers",
   introduction:
-    "A collection-first power route: when to stop story duels for packs, Demise/Blue-Eyes/Chaos MAX breakpoints, targeted staple farming, The Gore DP loop, and reverse/Challenge completion. All 183 scenarios remain as reference.",
+    "A chronological campaign and collection route. Each scenario range includes the packs, Reverse Duels, Duelist Challenges, deck upgrades, and farming stops that become available, with all 183 scenarios retained as reference.",
   sections: [
+    ...yuGiOhIntegratedSections,
     ...yuGiOhPowerSections,
     {
       id: "ygo-start",

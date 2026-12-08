@@ -1,8 +1,8 @@
 # Savepoint
 
-A personal, multi-game **power-route library** built with React, TypeScript, and Vite. Each guide tells you when to leave the main story, what optional power or unlocks to get, how to do it efficiently, and when to return. Story walkthroughs are retained as reference, not the primary route.
+A personal, multi-game **integrated story-and-power walkthrough library** built with React, TypeScript, and Vite. Each guide follows the story chronologically and tells you which side quests open at each checkpoint, how to start them, when they become unavailable, and what power/build progress to make before moving on.
 
-The library currently contains four power-first guides:
+The library currently contains four integrated guides:
 
 - **Dragon’s Dogma 2**, including the separately tracked **Dark Arisen** expansion route
 - **Fire Emblem: Fortune’s Weave**, with a Leda-first powergaming order
@@ -41,8 +41,10 @@ The workflow installs dependencies with `npm ci`, builds the static site, and de
 ## What is included
 
 - Responsive game library with guide-status filters
+- Integrated story-and-power itinerary cards with side-quest start conditions, finish/no-longer-available deadlines, and power checkpoints
+- Dedicated missable timelines for every game
 - Power-detour cards with exact story-exit timing, efficient steps, power gained, and return conditions
-- Detailed quest/reference chapters behind the primary power routes
+- Detailed quest/reference chapters behind the primary integrated routes
 - Searchable FAQs and troubleshooting
 - Global search across games, power detours, quests, FAQs, and checkpoints (`Cmd/Ctrl + K`)
 - Persistent checklist progress in browser local storage
@@ -54,7 +56,7 @@ The workflow installs dependencies with `npm ci`, builds the static site, and de
 
 1. Create a content file in `src/data/`, following `dragons-dogma-2.ts`.
 2. Add or update the game entry in `src/data/games.ts` and attach the exported `Guide` object.
-3. Use the existing block types from `src/types.ts`: prose, callouts, steps, power detours, detailed quest cards, choices, FAQs, checklists, tables, and source links.
+3. Use the existing block types from `src/types.ts`: prose, callouts, integrated itineraries, steps, power detours, detailed quest cards, choices, FAQs, checklists, tables, and source links.
 4. Give every checklist item a stable, unique ID. Changing an ID later resets that checkpoint for existing users.
 5. Run `npm run build` before publishing.
 

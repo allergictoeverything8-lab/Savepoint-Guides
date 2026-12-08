@@ -99,6 +99,44 @@ function buildSearchEntries(): SearchEntry[] {
               block.returnWhen,
             ].join(" "),
           });
+        } else if (block.type === "itinerary") {
+          for (const [index, stage] of block.stages.entries()) {
+            entries.push({
+              id: `itinerary-${game.id}-${block.id}-${index}`,
+              gameId: game.id,
+              sectionId: section.id,
+              title: stage.story,
+              subtitle: `${game.shortTitle} · ${block.title} · Integrated checkpoint`,
+              kind: "section",
+              keywords: [
+                stage.summary,
+                ...stage.objectives,
+                ...(stage.sideQuests?.flatMap((sideQuest) => [
+                  sideQuest.name,
+                  sideQuest.start,
+                  sideQuest.finish,
+                  sideQuest.reward,
+                ]) ?? []),
+                stage.power,
+              ]
+                .filter(Boolean)
+                .join(" "),
+            });
+
+            for (const sideQuest of stage.sideQuests ?? []) {
+              entries.push({
+                id: `itinerary-side-${game.id}-${block.id}-${index}-${sideQuest.name}`,
+                gameId: game.id,
+                sectionId: section.id,
+                title: sideQuest.name,
+                subtitle: `${game.shortTitle} · ${stage.story}`,
+                kind: "checkpoint",
+                keywords: `${sideQuest.start} ${sideQuest.finish} ${
+                  sideQuest.reward ?? ""
+                }`,
+              });
+            }
+          }
         }
       }
     }
@@ -124,6 +162,19 @@ export function SearchDialog({
   const results = useMemo(() => {
     const normalized = query.trim().toLocaleLowerCase();
     if (normalized.length < 2) return [];
+
+    const scoreEntry = (entry: SearchEntry) => {
+      const title = entry.title.toLocaleLowerCase();
+      const subtitle = entry.subtitle.toLocaleLowerCase();
+      let score = 0;
+      if (title === normalized) score += 100;
+      if (title.startsWith(normalized)) score += 50;
+      if (title.includes(normalized)) score += 25;
+      if (subtitle.includes(normalized)) score += 8;
+      if (entry.kind === "checkpoint") score += 3;
+      return score;
+    };
+
     return searchEntries
       .filter((entry) => {
         const haystack = `${entry.title} ${entry.subtitle} ${
@@ -131,6 +182,7 @@ export function SearchDialog({
         }`.toLocaleLowerCase();
         return haystack.includes(normalized);
       })
+      .sort((a, b) => scoreEntry(b) - scoreEntry(a))
       .slice(0, 14);
   }, [query]);
 
