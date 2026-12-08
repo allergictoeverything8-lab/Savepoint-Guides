@@ -2,7 +2,14 @@
 
 A personal, multi-game walkthrough library built with React, TypeScript, and Vite.
 
-The first published guide is a completionist route for **Dragon’s Dogma 2**. Fire Emblem: Fortune’s Weave, Grand Theft Auto VI, and Yu-Gi-Oh! Legacy of the Duelist: Link Evolution are represented by honest guide slots; no unverified walkthrough content is presented as fact.
+The library currently contains four long-form guides:
+
+- **Dragon’s Dogma 2**, including the separately tracked **Dark Arisen** expansion route
+- **Fire Emblem: Fortune’s Weave**, including all four routes and Paralogues
+- **Grand Theft Auto VI**, including the story, side activities, missables, and 100% requirements
+- **Yu-Gi-Oh! Legacy of the Duelist: Link Evolution**, including all 183 scenarios and card-pack unlocks
+
+Research notes distinguish released content from upcoming DLC and flag details that are still being documented.
 
 ## Run locally
 
@@ -41,7 +48,7 @@ The workflow installs dependencies with `npm ci`, builds the static site, and de
 - Persistent checklist progress in browser local storage
 - Per-game and per-chapter progress indicators
 - Mobile navigation and responsive guide layouts
-- Source links and explicit placeholder states for future guides
+- Source links and explicit uncertainty notes for version- or guide-dependent details
 
 ## Add another walkthrough
 
@@ -57,5 +64,4 @@ The shared UI, search index, routes, and progress calculations will pick up the 
 
 - Guide progress is stored under the `savepoint-progress-v1` local-storage key.
 - Progress is device- and browser-specific; there is no backend or account sync.
-- Placeholder games are intentionally labeled as guide slots until verified content is available.
 - External guide references are linked from the relevant source section rather than copied wholesale.
