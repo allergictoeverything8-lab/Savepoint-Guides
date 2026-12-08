@@ -9,6 +9,9 @@ import {
   MapPin,
   ScrollText,
   TriangleAlert,
+  Trophy,
+  Undo2,
+  Zap,
 } from "lucide-react";
 import type { GuideBlock } from "../types";
 import { getSectionChecklists, percentage } from "../guide-utils";
@@ -285,6 +288,69 @@ function QuestBlock({
   );
 }
 
+function DetourBlock({
+  block,
+}: {
+  block: Extract<GuideBlock, { type: "detour" }>;
+}) {
+  return (
+    <section className="power-detour" id={`detour-${block.id}`}>
+      <header className="power-detour__header">
+        <span className="power-detour__eyebrow">
+          <Zap size={13} />
+          Power detour
+        </span>
+        <h3>{block.title}</h3>
+      </header>
+
+      <div className="power-detour__brief">
+        <div>
+          <Clock3 size={16} />
+          <span>
+            <strong>Leave the story</strong>
+            <p>{block.when}</p>
+          </span>
+        </div>
+        <div>
+          <Zap size={16} />
+          <span>
+            <strong>Power goal</strong>
+            <p>{block.goal}</p>
+          </span>
+        </div>
+      </div>
+
+      <ol className="power-detour__steps">
+        {block.steps.map((step, index) => (
+          <li key={`${block.id}-step-${index}`}>
+            <span>{index + 1}</span>
+            <p>{step}</p>
+          </li>
+        ))}
+      </ol>
+
+      <div className="power-detour__payoff">
+        <h4>
+          <Trophy size={14} /> Power gained
+        </h4>
+        <ul>
+          {block.payoff.map((item) => (
+            <li key={item}>{item}</li>
+          ))}
+        </ul>
+      </div>
+
+      <footer className="power-detour__return">
+        <Undo2 size={17} />
+        <span>
+          <strong>Return to the story when</strong>
+          <p>{block.returnWhen}</p>
+        </span>
+      </footer>
+    </section>
+  );
+}
+
 function FaqBlock({
   block,
 }: {
@@ -338,6 +404,8 @@ export function GuideBlocks({
             return <QuestBlock block={block} key={key} />;
           case "faq":
             return <FaqBlock block={block} key={key} />;
+          case "detour":
+            return <DetourBlock block={block} key={key} />;
         }
       })}
     </div>

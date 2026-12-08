@@ -3,7 +3,7 @@ import type { GuideSection } from "../types";
 export const gtaStorySections: GuideSection[] = [
   {
     id: "gta-start",
-    navLabel: "Start here",
+    navLabel: "Basics & release",
     kicker: "Leonida & first hours",
     title: "Understand Leonida, the two protagonists, and the early-game route",
     summary:

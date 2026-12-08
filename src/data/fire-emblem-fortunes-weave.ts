@@ -1,11 +1,13 @@
 import type { Guide } from "../types";
 
+import { fireEmblemPowerSections } from "./fire-emblem-power-route";
+
 const fortuneWeaveGuideBase: Guide = {
   gameId: "fire-emblem-fortunes-weave",
-  edition: "Base game · Wave 1 noted separately",
-  spoilerLevel: "Full campaign spoilers",
+  edition: "Base game + Wave 1 · Power route",
+  spoilerLevel: "Full campaign and build spoilers",
   introduction:
-    "A route-by-route completionist companion for Fortune’s Weave: all four Part I paths, every paralogue window, recruitment and class planning, Part II and III, and the DLC boundary. Current as of December 8, 2026.",
+    "A powergaming companion for Fortune’s Weave: Leda-first routing, explicit Renown/class/Paralogue detours, efficient Free Time use, and return conditions. The chapter routes and campaign tables are reference material behind the power route.",
   sections: [
     {
       id: "fe-start",
@@ -773,5 +775,5 @@ const orderedSections = powergamingSectionOrder.map((sectionId) => {
 
 export const fireEmblemFortunesWeaveGuide: Guide = {
   ...fortuneWeaveGuideBase,
-  sections: orderedSections,
+  sections: [...fireEmblemPowerSections, ...orderedSections],
 };
