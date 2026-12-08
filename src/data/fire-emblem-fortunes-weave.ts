@@ -1,6 +1,5 @@
 import type { Guide } from "../types";
 
-import { fireEmblemPowerSections } from "./fire-emblem-power-route";
 import { fireEmblemIntegratedSections } from "./fire-emblem-integrated-route";
 
 const fortuneWeaveGuideBase: Guide = {
@@ -774,11 +773,15 @@ const orderedSections = powergamingSectionOrder.map((sectionId) => {
   return section;
 });
 
+const dlcFaqSection = orderedSections.find(
+  (section) => section.id === "fe-dlc-faq",
+);
+
+if (!dlcFaqSection) {
+  throw new Error("The Fortune’s Weave DLC/FAQ section is missing.");
+}
+
 export const fireEmblemFortunesWeaveGuide: Guide = {
   ...fortuneWeaveGuideBase,
-  sections: [
-    ...fireEmblemIntegratedSections,
-    ...fireEmblemPowerSections,
-    ...orderedSections,
-  ],
+  sections: [...fireEmblemIntegratedSections, dlcFaqSection],
 };

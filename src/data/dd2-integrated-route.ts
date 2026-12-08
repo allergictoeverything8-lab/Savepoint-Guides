@@ -1,6 +1,6 @@
-import type { GuideSection } from "../types";
+import type { GuideBlock, GuideSection } from "../types";
 
-export const dd2IntegratedSections: GuideSection[] = [
+const dd2IntegratedBase: GuideSection[] = [
   {
     id: "dd2-integrated-route",
     navLabel: "Integrated route",
@@ -36,6 +36,7 @@ export const dd2IntegratedSections: GuideSection[] = [
                 start: "Phill at Borderwatch’s southern gate after the first night.",
                 finish: "Immediately. Rescue Accardo from harpies south of the outpost before returning to Phill.",
                 reward: "Lantern Oil; Accardo survives",
+                timed: true,
               },
               {
                 name: "Claw Them Into Shape → Beren’s Final Lesson",
@@ -60,6 +61,7 @@ export const dd2IntegratedSections: GuideSection[] = [
                 start: "Ian near Tristan’s Inn in Melve.",
                 finish: "During the first Melve visit, before leaving for Vernworth. Escort Ian and Norbert back safely.",
                 reward: "Homespun Cloak; Ian’s later help",
+                timed: true,
               },
               {
                 name: "Nesting Troubles",
@@ -75,6 +77,7 @@ export const dd2IntegratedSections: GuideSection[] = [
             story: "Seat of the Sovran → first Brant investigations",
             summary:
               "Start every early Vernworth chain now so later steps are waiting when their NPCs or regions become available.",
+            timed: ["Disa’s Plot"],
             objectives: [
               "Choose one of Brant’s three initial topics to complete Seat of the Sovran, then accept Disa’s Plot, Monster Culling, and The Caged Magistrate.",
               "Start Vocation Frustration with Klaus and clear Trevo Mine while doing Monster Culling. Return the greatsword and archistaff for Warrior and Sorcerer.",
@@ -122,6 +125,7 @@ export const dd2IntegratedSections: GuideSection[] = [
                 start: "Donovan at North Vernworth Oxcart Station in the morning.",
                 finish: "Immediately. Deliver the letter to Lennart in Melve without long detours; failure has no major story consequence but loses the reward.",
                 reward: "5,000 gold, Miner’s Hosen",
+                timed: true,
               },
               {
                 name: "The Gift of Giving → House of the Blue Sunbright",
@@ -152,6 +156,7 @@ export const dd2IntegratedSections: GuideSection[] = [
                 start: "Morris at Checkpoint Rest Town’s apothecary.",
                 finish: "Only when ready to go immediately. Find Rodge in Putrid Cave and escort him back without sleeping or using an oxcart.",
                 reward: "Miracle Roborants; Rodge survives",
+                timed: true,
               },
               {
                 name: "Tolled to Rest",
@@ -164,6 +169,7 @@ export const dd2IntegratedSections: GuideSection[] = [
                 start: "Hear Oswald’s rumor, then speak to Margit at Watchhead’s Home.",
                 finish: "Immediately. Go to Illdoers’ Resting Place, save Gregor from the Dullahan, and return promptly.",
                 reward: "Lustrous Targe, Steeled Virtue",
+                timed: true,
               },
             ],
             power:
@@ -228,6 +234,7 @@ export const dd2IntegratedSections: GuideSection[] = [
                 start: "After Stolen Throne and Unsettling Encounter, max Wilhelmina’s affinity, leave Vernworth, return at night, and use the portrait peephole.",
                 finish: "Immediately after starting: three-day evidence deadline. Get the Murder Report and Bribery Findings, secure Brant’s aid, restrain Allard, and return the next night.",
                 reward: "Ring of Benevolence, romance",
+                timed: true,
               },
               {
                 name: "A Magisterial Amenity",
@@ -260,6 +267,7 @@ export const dd2IntegratedSections: GuideSection[] = [
                 start: "Menella around her Bakbattahl introduction and Flamebearer Palace.",
                 finish: "Shadowed Prayers immediately: grab Herman by his tied hair/wounded arm. Continue Candle when available; Crossing requires the Vernworth house and a night entry.",
                 reward: "Ring of Amplification, 20,000 gold, house/story outcomes",
+                timed: true,
               },
               {
                 name: "Welcome to Battahl → Tensions on the Highroad",
@@ -340,6 +348,7 @@ export const dd2IntegratedSections: GuideSection[] = [
                 start: "Doireann after Gift of the Bow and A Trial of Archery.",
                 finish: "Translate gwyfencha, supply rotten apple/fish, escort Doireann, and gather Scalecinder quickly. Complete before the Unmoored World.",
                 reward: "Warbler Capelet, elf evacuation support",
+                timed: true,
               },
               {
                 name: "Dulled Steel, Cold Forge → Steeled Resolve, Blazing Forge",
@@ -516,6 +525,379 @@ export const dd2IntegratedSections: GuideSection[] = [
           },
         ],
       },
+    ],
+  },
+];
+
+const dd2FullRoute = dd2IntegratedBase[0];
+const dd2Itinerary = dd2FullRoute.blocks.find(
+  (block): block is Extract<GuideBlock, { type: "itinerary" }> =>
+    block.type === "itinerary",
+);
+const dd2MissableTimeline = dd2FullRoute.blocks.find(
+  (block) =>
+    block.type === "table" &&
+    block.title?.startsWith("Missable timeline") === true,
+);
+const dd2IntegratedLinks = dd2FullRoute.blocks.find(
+  (block) => block.type === "links",
+);
+
+if (!dd2Itinerary || !dd2MissableTimeline) {
+  throw new Error("The integrated Dragon’s Dogma 2 route is incomplete.");
+}
+
+const dd2ItineraryBlock = dd2Itinerary;
+function makeDD2Region(
+  id: string,
+  navLabel: string,
+  kicker: string,
+  title: string,
+  summary: string,
+  stageIndexes: number[],
+  notes: string[][],
+): GuideSection {
+  return {
+    id,
+    navLabel,
+    kicker,
+    title,
+    summary,
+    icon: "map",
+    blocks: [
+      {
+        ...dd2ItineraryBlock,
+        type: "itinerary" as const,
+        id: `${id}-itinerary`,
+        title: `${title} — story and side quests`,
+        stages: stageIndexes.map((index) => dd2ItineraryBlock.stages[index]),
+      },
+      {
+        type: "table",
+        title: "Notable regional finds",
+        columns: ["Find", "Where / how to get it", "Why it matters"],
+        rows: notes,
+      },
+    ],
+  };
+}
+
+export const dd2IntegratedSections: GuideSection[] = [
+  {
+    ...dd2FullRoute,
+    navLabel: "Full route",
+    kicker: "Complete integrated route",
+    blocks: [
+      {
+        type: "callout",
+        tone: "info",
+        title: "Two ways to use the same walkthrough",
+        body: "Read this page straight through for one continuous story-and-power route, or use the regional sections below to jump to Borderlands, Vernworth, Battahl, and the later areas. The regional sections repeat the same checkpoints with local treasure and landmark notes; they are navigation aids, not separate playthrough paths.",
+      },
+      ...dd2FullRoute.blocks,
+    ],
+  },
+  makeDD2Region(
+    "dd2-borderlands",
+    "Borderlands",
+    "Prologue · Melve",
+    "Borderlands and Melve",
+    "Create the party, clear the first escorts, and leave Melve with the early questlines intact.",
+    [0],
+    [
+      [
+        "Moonglow Garden",
+        "Beren’s camp west/southwest of Borderwatch",
+        "Starts Claw Them Into Shape and leads to Lifetaker and the Warrior-maister route",
+      ],
+      [
+        "Eini’s House",
+        "North of Melve",
+        "Starts Spellbound and the Meteoron/Celestial Paean rewards",
+      ],
+      [
+        "Borderwatch Riftstone",
+        "Inside the outpost",
+        "Create the main pawn and fill the two support-pawn slots",
+      ],
+      [
+        "Melve’s river nest",
+        "East of the village across the river",
+        "Nesting Troubles; explosive cask and poison-jar throws",
+      ],
+      [
+        "Northern supply area",
+        "North of Borderwatch",
+        "Harspuds and crafting ingredients for The Provisioner’s Plight",
+      ],
+    ],
+  ),
+  makeDD2Region(
+    "dd2-vernworth-early",
+    "Vernworth I",
+    "Seat of the Sovran",
+    "Vernworth: open the early questlines",
+    "Start Brant’s investigations, Trevo Mine, the house, the archive, and the timed quests that punish leaving them unattended.",
+    [1],
+    [
+      [
+        "Trevo Mine",
+        "West/northwest of Vernworth",
+        "Two-Hander and Grievous Horns chests, soldier rescue, fixed treasure, Seeker’s Tokens, and beetles",
+      ],
+      [
+        "The Gracious Hand and its Vaults",
+        "Vernworth slums and the ruined tower",
+        "The Heel of History archive, Waldhar’s refuge, and Saint of the Slums",
+      ],
+      [
+        "Vocation Guild and Roderick’s Smithy",
+        "Central Vernworth",
+        "Vocation unlocks, Vocation Frustration, Glyndwr’s bow quest, and equipment",
+      ],
+      [
+        "Stardrop Inn and Common Quarter",
+        "Central Vernworth",
+        "Brant’s nighttime briefings, Mildred’s house, saves and time passage",
+      ],
+      [
+        "Vernworth Hall and Rose Chateau Bordelrie",
+        "Castle/Noble Quarter",
+        "Masquerades, Sven’s correspondence, Wilhelmina’s hidden quest, and the secret passage",
+      ],
+    ],
+  ),
+  makeDD2Region(
+    "dd2-vernworth-melve",
+    "Vernworth II",
+    "Brant & the Melve dragon",
+    "Melve and the Mystic Spearhand detour",
+    "Return to Melve after the first Brant assignment, unlock Mystic Spearhand, and finish Harve’s chain before the coronation.",
+    [2],
+    [
+      [
+        "Stormwind Cave",
+        "Below Harve Village",
+        "Monster Culling soldiers, Scaly Invaders, and Trouble on the Cape",
+      ],
+      [
+        "Ulrika’s house and Harve’s pier",
+        "Melve and Harve",
+        "Readvent overnight scene and the final Home Is Where the Hearth Is meeting",
+      ],
+      [
+        "Nameless Village Depths",
+        "Beneath the Old Noble Manor",
+        "Srail’s Thief teaching and the obstacle-course treasure route",
+      ],
+      [
+        "Old Noble Manor",
+        "Northern end of the Nameless Village",
+        "Flaude’s Blades of the Pyre and the entrance to the Depths",
+      ],
+      [
+        "Vermund Charnel House",
+        "Vermund region",
+        "Wakestone Shards for escort and rescue insurance",
+      ],
+    ],
+  ),
+  makeDD2Region(
+    "dd2-vernworth-feast",
+    "Vernworth III",
+    "Masquerade & coronation",
+    "Finish Vernworth before the Feast",
+    "Complete the remaining Brant assignments, Wilhelmina’s hidden quest, and the early-story cleanup before Feast of Deception.",
+    [3],
+    [
+      [
+        "Rose Chateau Bordelrie",
+        "Between the Noble Quarter and castle",
+        "Wilhelmina’s affinity/peephole quest and the hidden masquerade route",
+      ],
+      [
+        "Allard’s Estate and Patrick’s Estate",
+        "Noble Quarter",
+        "Murder Report and the evidence route for Every Rose Has Its Thorn",
+      ],
+      [
+        "Checkpoint Rest Town",
+        "Western Vermund near the Battahl border",
+        "Myrddin’s grimoires, Ibrahim’s forgeries/Special Finds, Jadeite Orb, and Prey for the Pack",
+      ],
+      [
+        "Ancient Battleground",
+        "Northeast of Checkpoint Rest Town",
+        "Oskar’s bell, the Ancient Battleground Key, and a Nation’s Death Knell source",
+      ],
+      [
+        "Illdoers’ Resting Place",
+        "Misty Marshes",
+        "Gregor’s timed rescue and the Lustrous Targe",
+      ],
+    ],
+  ),
+  makeDD2Region(
+    "dd2-battahl",
+    "Battahl",
+    "Bakbattahl & the empress",
+    "Battahl and its side-quest chains",
+    "Open the border, protect Nadinia, and start the prisoner, poison, grimoire, and smuggler chains without rushing the Godsway.",
+    [4],
+    [
+      [
+        "Forbidden Magick Research Lab",
+        "Flamebearer Palace/Bakbattahl",
+        "A New Godsway, the Letter to Lord Phaesus, and Dreams Apart in the Unmoored World",
+      ],
+      [
+        "Bay Wayside Shrine",
+        "North of Bakbattahl",
+        "The Dragonforged’s Wyrmslife-Crystal shop and Flickering Shadows lore",
+      ],
+      [
+        "Digger’s Ruins",
+        "Southwest of Bakbattahl",
+        "At least 15 Glimmercoal for Sara’s Regalia Sword repair",
+      ],
+      [
+        "Guerco Cavern",
+        "Near the Tensions on the Highroad rendezvous",
+        "Raghnall/Augustin encounter and route to Clash and Conclusion",
+      ],
+      [
+        "Putrid Cave",
+        "East of Checkpoint Rest Town",
+        "Rodge’s timed rescue for Prey for the Pack",
+      ],
+      [
+        "Bakbattahl Gaol",
+        "Bakbattahl",
+        "Herman, Hugo/Brefft, and the Off the Pilfered Path setup",
+      ],
+    ],
+  ),
+  makeDD2Region(
+    "dd2-island-arbor",
+    "Island & Arbor",
+    "Volcanic Island & Sacred Arbor",
+    "Vocation unlocks and the dwarven forge",
+    "Secure Magick Archer, Warfarer, the elf questline, and Dwarven enhancements before the late-story cutoff.",
+    [5],
+    [
+      [
+        "Ancestral Chamber",
+        "Near Arbor Bridge in Sacred Arbor",
+        "Doireann rescue, Repeller Bow, and the Archer-maister route",
+      ],
+      [
+        "Mountain Base Cave",
+        "Agamen Volcanic Island",
+        "Sara’s Blazehammer escort and Dwarven forge unlock",
+      ],
+      [
+        "Windwalker’s Home",
+        "West of Volcanic Island Camp",
+        "Gautstafr/Cliodhna, a Newt Liqueur, and Dwarven enhancement services",
+      ],
+      [
+        "Geyser Hamlet",
+        "Volcanic Island Camp hot springs",
+        "Lamond’s three Newt Liqueurs, Warfarer, and Rearmament",
+      ],
+      [
+        "Drabnir’s Grotto",
+        "Southern route into Agamen Volcanic Island",
+        "Alternate island access and the road to Gautstafr",
+      ],
+      [
+        "Stragglers’ Cave",
+        "Outside Bakbattahl",
+        "The timed Scalecinder collection for Out of the Forest, Into the Forge",
+      ],
+    ],
+  ),
+  makeDD2Region(
+    "dd2-endgame",
+    "Endgame",
+    "A New Godsway → Legacy",
+    "Finish the build before the ending",
+    "Complete the Sphinx and remaining side content, secure the Empowered Godsbane Blade, and prepare for Moonglint Tower and Legacy.",
+    [6],
+    [
+      [
+        "Mountain Shrine and Frontier Shrine",
+        "Northwestern Vermund and the river route from Checkpoint Rest Town",
+        "All ten Sphinx riddles, the Unmaking Arrow, Key of Sagacity, and Eternal Wakestone",
+      ],
+      [
+        "Dragonsbreath Tower",
+        "Wyrmsblood Forest",
+        "A practical drake for Wyrmslife Crystals and Sigurd’s Mystic Spearhand teaching",
+      ],
+      [
+        "Drake northeast of the Nameless Village",
+        "Eastern Vermund",
+        "A second practical Wyrmslife Crystal source",
+      ],
+      [
+        "Seafloor Shrine",
+        "Reached through the Convergence route",
+        "Rothais, the Dulled Godsbane Blade, and the later final beacon",
+      ],
+      [
+        "Moonglint Tower",
+        "Agamen Volcanic Island",
+        "Clash and Conclusion, the final preparation threshold, and the Legacy transition",
+      ],
+    ],
+  ),
+  makeDD2Region(
+    "dd2-unmoored",
+    "Unmoored World",
+    "Post-game",
+    "Evacuate the Unmoored World",
+    "Recover the main pawn, minimize rests, and finish every settlement and beacon before the final ending trigger.",
+    [7],
+    [
+      [
+        "Seafloor Shrine Portcrystal",
+        "The drained seabed",
+        "Activate it early for Unmoored fast travel and Rothais/Luz’s evacuation structure",
+      ],
+      [
+        "Forbidden Magick Research Lab",
+        "Bakbattahl",
+        "Dreams Apart and recovery of the main pawn",
+      ],
+      [
+        "Flamebearer Palace beacon",
+        "Outside the palace",
+        "A Scholarly Pursuit and 35 Wyrmslife Crystals",
+      ],
+      [
+        "Sacred Arbor and the Excavation Site",
+        "Northern and eastern Unmoored routes",
+        "Wandering Roots and Shepherd of the Pawns; prioritize them before the fog advances",
+      ],
+      [
+        "Talos’s resting place",
+        "North of Volcanic Island Camp",
+        "When Wills Collide and the final beacon sequence",
+      ],
+    ],
+  ),
+  {
+    id: "dd2-missables",
+    navLabel: "Missable timeline",
+    kicker: "Reference",
+    title: "When every missable disappears",
+    summary:
+      "Use this as a quick deadline check while following either the full route or the regional sections.",
+    icon: "flag",
+    blocks: [
+      dd2MissableTimeline,
+      ...(dd2IntegratedLinks ? [dd2IntegratedLinks] : []),
     ],
   },
 ];

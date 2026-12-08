@@ -1,18 +1,36 @@
 import type { Guide } from "../types";
-import { gtaStorySections } from "./gta-vi-story";
-import { gtaSystemsSections } from "./gta-vi-systems";
-import { gtaPowerSections } from "./gta-power-route";
 import { gtaIntegratedSections } from "./gta-integrated-route";
+import { gtaPowerSections } from "./gta-power-route";
+import { gtaSystemsSections } from "./gta-vi-systems";
 
-const gtaBasicsSection = gtaStorySections.find(
-  (section) => section.id === "gta-start",
+const mapReference = gtaPowerSections.find(
+  (section) => section.id === "gta-map-opportunities",
 );
-const gtaStoryChapters = gtaStorySections.filter(
-  (section) => section.id !== "gta-start",
+const easterEggReference = gtaPowerSections.find(
+  (section) => section.id === "gta-easter-eggs",
+);
+const moneyReference = gtaSystemsSections.find(
+  (section) => section.id === "gta-money-vehicles",
+);
+const policeReference = gtaSystemsSections.find(
+  (section) => section.id === "gta-police-combat",
+);
+const completionReference = gtaSystemsSections.find(
+  (section) => section.id === "gta-100-missables",
+);
+const faqSection = gtaSystemsSections.find(
+  (section) => section.id === "gta-faq",
 );
 
-if (!gtaBasicsSection) {
-  throw new Error("The GTA VI basics section is missing.");
+if (
+  !mapReference ||
+  !easterEggReference ||
+  !moneyReference ||
+  !policeReference ||
+  !completionReference ||
+  !faqSection
+) {
+  throw new Error("A GTA VI reference section is missing.");
 }
 
 export const gtaViGuide: Guide = {
@@ -20,12 +38,14 @@ export const gtaViGuide: Guide = {
   edition: "PS5 / Xbox Series · Integrated map route",
   spoilerLevel: "Full story, side-content, and ending spoilers",
   introduction:
-    "A chronological Leonida route that combines every core story chapter with newly available side missions, bank jobs, Illegal Operations, yellow weapons, easter eggs, and the power/cash/unlocks gained at each checkpoint. No XP-level framing.",
+    "One continuous Leonida route and chapter sections that combine every main mission with newly available side missions, bank jobs, Illegal Operations, yellow weapons, easter eggs, and the cash/power gained before the next story step.",
   sections: [
     ...gtaIntegratedSections,
-    ...gtaPowerSections,
-    gtaBasicsSection,
-    ...gtaSystemsSections,
-    ...gtaStoryChapters,
+    mapReference,
+    easterEggReference,
+    moneyReference,
+    policeReference,
+    completionReference,
+    faqSection,
   ],
 };

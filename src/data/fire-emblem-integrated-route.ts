@@ -1,6 +1,6 @@
-import type { GuideSection } from "../types";
+import type { GuideBlock, GuideSection } from "../types";
 
-export const fireEmblemIntegratedSections: GuideSection[] = [
+const fireEmblemIntegratedBase: GuideSection[] = [
   {
     id: "fe-integrated-route",
     navLabel: "Integrated route",
@@ -553,6 +553,284 @@ export const fireEmblemIntegratedSections: GuideSection[] = [
           },
         ],
       },
+    ],
+  },
+];
+
+const feFullRoute = fireEmblemIntegratedBase[0];
+const feItinerary = feFullRoute.blocks.find(
+  (block): block is Extract<GuideBlock, { type: "itinerary" }> =>
+    block.type === "itinerary",
+);
+const feMissableTimeline = feFullRoute.blocks.find(
+  (block) =>
+    block.type === "table" &&
+    block.title?.startsWith("Missable timeline") === true,
+);
+const feIntegratedLinks = feFullRoute.blocks.find(
+  (block) => block.type === "links",
+);
+
+if (!feItinerary || !feMissableTimeline) {
+  throw new Error("The integrated Fortune’s Weave route is incomplete.");
+}
+
+const feItineraryBlock = feItinerary;
+function makeFESection(
+  id: string,
+  navLabel: string,
+  kicker: string,
+  title: string,
+  summary: string,
+  stageIndexes: number[],
+  notes: string[][],
+): GuideSection {
+  return {
+    id,
+    navLabel,
+    kicker,
+    title,
+    summary,
+    icon: "map",
+    blocks: [
+      {
+        ...feItineraryBlock,
+        type: "itinerary" as const,
+        id: `${id}-itinerary`,
+        title: `${title} — story and side content`,
+        stages: stageIndexes.map((index) => feItineraryBlock.stages[index]),
+      },
+      {
+        type: "table",
+        title: "Notable regional finds",
+        columns: ["Find", "Where / how to get it", "Why it matters"],
+        rows: notes,
+      },
+    ],
+  };
+}
+
+export const fireEmblemIntegratedSections: GuideSection[] = [
+  {
+    ...feFullRoute,
+    navLabel: "Full route",
+    kicker: "Complete integrated route",
+    blocks: [
+      {
+        type: "callout",
+        tone: "info",
+        title: "Two ways to use the same walkthrough",
+        body: "Read this page straight through for the complete Leda-first campaign, or use the route sections below to jump to a specific lord. Both formats contain the same story checkpoints, side content, deadlines, and build power.",
+      },
+      ...feFullRoute.blocks,
+    ],
+  },
+  makeFESection(
+    "fe-prologue",
+    "Prologue",
+    "Opening",
+    "Prologue and systems",
+    "Create Eshmel, learn Matches/Clashes, and set the Leda-first powergaming order before Part I.",
+    [0],
+    [
+      [
+        "Pale Raven’s Perch",
+        "Free Time hub",
+        "Route switching, Foresight, and the weekly preparation routine",
+      ],
+      [
+        "Arena and shrine",
+        "Free Time facilities",
+        "Class-exam readiness, Support, and efficient weekly progression",
+      ],
+      [
+        "Hightown Exam Proctor",
+        "Dagsion/Free Time",
+        "Specialty and Advanced Certification Exams",
+      ],
+    ],
+  ),
+  makeFESection(
+    "fe-leda-integrated",
+    "Leda’s path",
+    "Part I · Eagle Obelisk",
+    "Leda: performances, Dancer, and Kalla’s Bow",
+    "The powergaming opener: use performances/drinks for Renown and build a support-backed infantry core.",
+    [1, 2, 3, 4],
+    [
+      [
+        "Coris Mine",
+        "Leda Chapter 2",
+        "Mini Bow chest, Vulnerary, Archer’s Ring, Large Coin, and Lakshashi’s Iron Fan from Balboa",
+      ],
+      [
+        "Baina Oasis",
+        "Leda Chapter 9 desert exploration",
+        "Hingosh for Great Dancer’s Successor and the Dancer path",
+      ],
+      [
+        "Kalla’s Main Temple",
+        "Leda Chapter 10",
+        "Unmarked level-30 Trial Clash for Kalla’s Bow",
+      ],
+      [
+        "Wonder Leaves",
+        "Benetnasch during Leda’s route",
+        "Drink chain that unlocks Ranger and Troubadour",
+      ],
+      [
+        "Martila/Guillermo encounter",
+        "Leda Chapter 11",
+        "Major difficulty spike; Song of Icewater and Guillermo-first tactics",
+      ],
+    ],
+  ),
+  makeFESection(
+    "fe-dietrich-integrated",
+    "Dietrich’s path",
+    "Part I · Lion Obelisk",
+    "Dietrich: Combat Arts and Dread Warriors",
+    "Use Answerer’s Cry, Combat Art teaching, Dread Warriors, and the one-day Bertrand Paralogue for player-phase power.",
+    [5, 6, 7],
+    [
+      [
+        "Heretics’ Cave",
+        "Dietrich Chapter 3",
+        "Dew of Protection, Vulnerary, and dungeon chest practice",
+      ],
+      [
+        "Shadowy Cave",
+        "Dietrich Chapter 5",
+        "Coin, Killing Edge, both magic manuals, and another Coin",
+      ],
+      [
+        "Uncharted Isle",
+        "Before the Cetus hunt in Chapter 8",
+        "Clear it before Answerer’s Cry; Grasitha reward follows Cetus",
+      ],
+      [
+        "Southern Passage",
+        "Dietrich Chapter 9",
+        "Salamander and Archive Z",
+      ],
+      [
+        "Kunlun",
+        "Dietrich Chapter 9",
+        "Sandstorm map; stay grouped while moving north",
+      ],
+    ],
+  ),
+  makeFESection(
+    "fe-theodora-integrated",
+    "Theodora’s path",
+    "Part I · Wolf Obelisk",
+    "Theodora: battalions, sea travel, and Trafalgar",
+    "Use the exhibition, Megaira licenses, Send Supplies, and the Trafalgar decision to accelerate the army.",
+    [8, 9],
+    [
+      [
+        "Exhibition vs. Bertrand",
+        "April 6, 18:00 in Chapter 6",
+        "Only damage him enough; missing it is a calendar mistake",
+      ],
+      [
+        "Megaira",
+        "Reachable through Theodora’s sea travel",
+        "Advanced Licenses before Dagsion stocks them",
+      ],
+      [
+        "Wandering Wood",
+        "Chapter 8",
+        "Butterfly sequence 1-3-2-1-3 and the route to Tritopater Corridor",
+      ],
+      [
+        "Southern/Northern Passage",
+        "Chapter 9",
+        "Salamander/Archive Z and Dew of Peace",
+      ],
+      [
+        "Fort Zanbar",
+        "Chapter 12",
+        "Dismount before stairs, bring bows for flier reinforcements, and use artillery",
+      ],
+    ],
+  ),
+  makeFESection(
+    "fe-cai-integrated",
+    "Cai’s path",
+    "Part I · Fox Obelisk",
+    "Cai: mounts, farming, and carriages",
+    "The final route in this powergaming order, supplying carriages, mounts, and recruits for the combined army.",
+    [10, 11],
+    [
+      [
+        "Niraga Mine",
+        "Cai Chapter 3",
+        "White Magic Manual, Miracle Gem, two Coins, and the Goliath objective",
+      ],
+      [
+        "Temple of Balor",
+        "After Har Hali in Chapter 6",
+        "Lashing Rapture and Elixir",
+      ],
+      [
+        "Idyia",
+        "Unlocked through Beasts Blocking the Path Home",
+        "Route/exploration support and later Paralogue access",
+      ],
+      [
+        "Zenzele fog map",
+        "Cai Chapter 9",
+        "Credna’s visibility blessing and grouped movement are valuable",
+      ],
+      [
+        "Orchel’s Paralogue",
+        "Cai Chapter 11, Oct. 18–20",
+        "The tightest Cai window; activate both switches for the Onager shot",
+      ],
+    ],
+  ),
+  makeFESection(
+    "fe-war-integrated",
+    "War & Salvation",
+    "Parts II and III",
+    "Combine the routes and finish the army",
+    "Play Part II for control, then merge and recruit the combined army for Salvation.",
+    [12],
+    [
+      [
+        "Drifting Reliquary",
+        "After the War Arc",
+        "Spend Karma Shards on targeted item retrieval for Salvation",
+      ],
+      [
+        "Merge Causality",
+        "Part III",
+        "Combine recruited versions for better stats/abilities rather than simple stat addition",
+      ],
+      [
+        "Divine Licenses and Keys of Diadem",
+        "Part III",
+        "One unit per Divine class; assign based on final team needs",
+      ],
+      [
+        "Battle vs. Mahadu",
+        "Salvation Section 5",
+        "Keep Klapka alive for later recruitment",
+      ],
+    ],
+  ),
+  {
+    id: "fe-missables",
+    navLabel: "Missable timeline",
+    kicker: "Reference",
+    title: "When every missable disappears",
+    summary:
+      "Use this as a quick deadline check while following either the full route or the individual lord sections.",
+    icon: "flag",
+    blocks: [
+      feMissableTimeline,
+      ...(feIntegratedLinks ? [feIntegratedLinks] : []),
     ],
   },
 ];

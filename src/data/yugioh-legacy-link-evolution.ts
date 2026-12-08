@@ -2,7 +2,7 @@ import type { Guide } from "../types";
 import { yuGiOhPowerSections } from "./yugioh-power-route";
 import { yuGiOhIntegratedSections } from "./yugioh-integrated-route";
 
-export const yuGiOhLinkEvolutionGuide: Guide = {
+const yuGiOhGuideBase: Guide = {
   gameId: "yugioh-legacy-link-evolution",
   edition: "Link Evolution · Integrated campaign route",
   spoilerLevel: "Campaign, card, and farming spoilers",
@@ -1008,5 +1008,25 @@ export const yuGiOhLinkEvolutionGuide: Guide = {
         },
       ],
     },
+  ],
+};
+
+const packReferenceSection = yuGiOhGuideBase.sections.find(
+  (section) => section.id === "ygo-packs-farming",
+);
+const faqSection = yuGiOhGuideBase.sections.find(
+  (section) => section.id === "ygo-faq",
+);
+
+if (!packReferenceSection || !faqSection) {
+  throw new Error("A Yu-Gi-Oh! reference section is missing.");
+}
+
+export const yuGiOhLinkEvolutionGuide: Guide = {
+  ...yuGiOhGuideBase,
+  sections: [
+    ...yuGiOhIntegratedSections,
+    packReferenceSection,
+    faqSection,
   ],
 };
