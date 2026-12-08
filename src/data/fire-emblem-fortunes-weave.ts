@@ -1,6 +1,6 @@
 import type { Guide } from "../types";
 
-export const fireEmblemFortunesWeaveGuide: Guide = {
+const fortuneWeaveGuideBase: Guide = {
   gameId: "fire-emblem-fortunes-weave",
   edition: "Base game · Wave 1 noted separately",
   spoilerLevel: "Full campaign spoilers",
@@ -19,8 +19,8 @@ export const fireEmblemFortunesWeaveGuide: Guide = {
         {
           type: "callout",
           tone: "tip",
-          title: "Recommended first-route plan",
-          body: "Start with Cai for the gentlest systems introduction, followed by Theodora, Dietrich, and Leda. Finish one Part I path before starting another to maximize exploration and subquest carryover. Supports, Bless Levels, Notable Deeds, and Boons of Salvation are global, but ordinary character levels and items do not transfer between separate Part I paths.",
+          title: "Powergaming route: Leda → Dietrich → Theodora → Cai",
+          body: "Start with Leda for this powergaming route. Her performances and drinks turn Free Time into Renown and Gold efficiently, while her songs reward a compact infantry core. Follow with Dietrich for Combat Art acceleration, Theodora for battalions and sea resources, and Cai for mounted/farming carryover. Finish one Part I path before starting another: ordinary levels and items do not transfer between separate paths, but Supports, Bless Levels, Notable Deeds, and Boons of Salvation are global.",
         },
         {
           type: "prose",
@@ -38,7 +38,7 @@ export const fireEmblemFortunesWeaveGuide: Guide = {
             [
               "Cai — Fox Obelisk",
               "Farming, mount capture and assignment, Mentoring, Kindness Quests",
-              "A first playthrough and mounted-team planning",
+              "A mounted-team and farming route; a gentler alternative if you are learning the systems",
             ],
             [
               "Dietrich — Lion Obelisk",
@@ -53,7 +53,7 @@ export const fireEmblemFortunesWeaveGuide: Guide = {
             [
               "Leda — Eagle Obelisk",
               "Performances, drinks and spellsongs, Perform Quests",
-              "An efficient Renown economy and support-oriented infantry play",
+              "Powergaming opener: efficient Renown/Gold and a support-backed infantry core",
             ],
           ],
         },
@@ -161,7 +161,7 @@ export const fireEmblemFortunesWeaveGuide: Guide = {
       id: "fe-cai",
       navLabel: "Cai’s path",
       kicker: "Part I · Fox Obelisk",
-      title: "Cai’s Path: farming, mounts, and the first route",
+      title: "Cai’s Path: farming, mounts, and long-term power",
       summary:
         "All 12 Cai chapters with objective notes, treasure, recruitment priorities, and the short Free Time windows that cause the most missed events.",
       icon: "map",
@@ -171,7 +171,7 @@ export const fireEmblemFortunesWeaveGuide: Guide = {
           id: "fe-cai-full-route",
           title: "Cai’s Part I route, Chapters 1–12",
           start:
-            "Select Cai at the Fox Obelisk. Cai is the recommended first route because it teaches recruitment, farming, mounts, and Mentoring without the extra complexity of sea travel or battalions.",
+            "Select Cai at the Fox Obelisk. In this guide’s powergaming order, Cai is the final Part I route. Its farming, mount capture/assignment, and Mentoring systems are still important for the combined army; it is also a gentler alternative if you are learning the systems.",
           timing:
             "The short windows in Chapters 4, 9, and 11 matter. Chapter 4 has only 24 Free Time turns; Chapter 9 has 32; Chapter 11’s Orchel Paralogue is available only Oct. 18–20 with an Oct. 21 effective deadline.",
           reward:
@@ -330,6 +330,12 @@ export const fireEmblemFortunesWeaveGuide: Guide = {
         "All 12 Leda chapters, including Kalla’s Bow, the Dancer unlock, the Martila difficulty spike, and the turn-7 fire spread in the finale.",
       icon: "gem",
       blocks: [
+        {
+          type: "callout",
+          tone: "tip",
+          title: "Start here for the powergaming route",
+          body: "Leda is the opener for this guide. Use performances and drinks to keep Renown, Gold, and support growth efficient, then build a compact infantry core that can stay inside her song/support area. Follow with Dietrich, Theodora, and Cai in that order.",
+        },
         {
           type: "quest",
           id: "fe-leda-full-route",
@@ -677,7 +683,7 @@ export const fireEmblemFortunesWeaveGuide: Guide = {
             {
               question: "Which route should I start with?",
               answer:
-                "Cai is the gentlest mechanical introduction. Dietrich emphasizes Combat Arts and Dread Warriors, Theodora adds battalions and sea travel, and Leda offers performances and an efficient Renown economy.",
+                "For this guide’s powergaming route, start with Leda. Her performances and drinks generate efficient Renown and Gold, and her support style rewards a tightly built infantry core. Follow with Dietrich for Combat Art acceleration, Theodora for battalions and sea resources, and Cai for mounted/farming carryover. Cai is the gentler learning alternative, but not our recommended powergaming opener.",
             },
             {
               question: "Am I locked into my first Flame Lord?",
@@ -742,4 +748,30 @@ export const fireEmblemFortunesWeaveGuide: Guide = {
       ],
     },
   ],
+};
+
+const powergamingSectionOrder = [
+  "fe-start",
+  "fe-leda",
+  "fe-dietrich",
+  "fe-theodora",
+  "fe-cai",
+  "fe-paralogues",
+  "fe-war-salvation",
+  "fe-dlc-faq",
+];
+
+const orderedSections = powergamingSectionOrder.map((sectionId) => {
+  const section = fortuneWeaveGuideBase.sections.find(
+    (candidate) => candidate.id === sectionId,
+  );
+  if (!section) {
+    throw new Error(`Missing Fortune’s Weave section: ${sectionId}`);
+  }
+  return section;
+});
+
+export const fireEmblemFortunesWeaveGuide: Guide = {
+  ...fortuneWeaveGuideBase,
+  sections: orderedSections,
 };
