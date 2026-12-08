@@ -47,6 +47,7 @@ export type GuideBlock =
       type: "quest";
       id: string;
       title: string;
+      questType?: "main" | "side";
       start: string;
       timing: string;
       reward?: string;

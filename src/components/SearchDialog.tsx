@@ -10,6 +10,7 @@ import {
 import { useNavigate } from "react-router-dom";
 import { games, getGame } from "../data/games";
 import type { SearchEntry } from "../types";
+import { classifyQuest, questTypeLabel } from "../quest-classification";
 
 function buildSearchEntries(): SearchEntry[] {
   const entries: SearchEntry[] = [];
@@ -56,7 +57,9 @@ function buildSearchEntries(): SearchEntry[] {
             gameId: game.id,
             sectionId: section.id,
             title: block.title,
-            subtitle: `${game.shortTitle} · ${section.navLabel} · Quest walkthrough`,
+            subtitle: `${game.shortTitle} · ${
+              questTypeLabel(block.questType ?? classifyQuest(block.id))
+            } · ${section.navLabel} · Quest walkthrough`,
             kind: "section",
             keywords: [
               block.start,
@@ -89,7 +92,7 @@ function buildSearchEntries(): SearchEntry[] {
             gameId: game.id,
             sectionId: section.id,
             title: block.title,
-            subtitle: `${game.shortTitle} · ${section.navLabel} · Power detour`,
+            subtitle: `${game.shortTitle} · ${section.navLabel} · Power detour · Side / optional`,
             kind: "section",
             keywords: [
               block.when,
@@ -106,7 +109,7 @@ function buildSearchEntries(): SearchEntry[] {
               gameId: game.id,
               sectionId: section.id,
               title: stage.story,
-              subtitle: `${game.shortTitle} · ${block.title} · Integrated checkpoint`,
+              subtitle: `${game.shortTitle} · ${block.title} · Integrated checkpoint · Main / story`,
               kind: "section",
               keywords: [
                 stage.summary,
@@ -129,7 +132,7 @@ function buildSearchEntries(): SearchEntry[] {
                 gameId: game.id,
                 sectionId: section.id,
                 title: sideQuest.name,
-                subtitle: `${game.shortTitle} · ${stage.story}`,
+                subtitle: `${game.shortTitle} · ${stage.story} · Side / optional`,
                 kind: "checkpoint",
                 keywords: `${sideQuest.start} ${sideQuest.finish} ${
                   sideQuest.reward ?? ""

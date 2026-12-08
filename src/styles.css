@@ -1667,6 +1667,49 @@ tbody tr:hover {
 }
 
 /* Detailed quest walkthroughs */
+.quest-block__labels {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.quest-type {
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 3px 8px;
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  line-height: 1.4;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.quest-type--main {
+  border-color: rgba(210, 247, 120, 0.24);
+  background: rgba(210, 247, 120, 0.07);
+  color: var(--accent);
+}
+
+.quest-type--side {
+  border-color: rgba(137, 185, 232, 0.22);
+  background: rgba(137, 185, 232, 0.06);
+  color: var(--info);
+}
+
+.itinerary-stage__label {
+  display: inline-flex;
+}
+
+.itinerary-sidequests table {
+  min-width: 900px;
+}
+
 .chapter-toc {
   margin-top: 22px;
   border: 1px solid var(--line-soft);

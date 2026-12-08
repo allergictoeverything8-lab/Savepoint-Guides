@@ -42,6 +42,7 @@ The workflow installs dependencies with `npm ci`, builds the static site, and de
 
 - Responsive game library with guide-status filters
 - Integrated story-and-power itinerary cards with side-quest start conditions, finish/no-longer-available deadlines, and power checkpoints
+- Every covered quest labeled Main / story or Side / optional
 - Dedicated missable timelines for every game
 - Power-detour cards with exact story-exit timing, efficient steps, power gained, and return conditions
 - Detailed quest/reference chapters behind the primary integrated routes

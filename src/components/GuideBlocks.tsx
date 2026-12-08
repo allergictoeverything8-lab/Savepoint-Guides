@@ -18,6 +18,7 @@ import type { GuideBlock } from "../types";
 import { getSectionChecklists, percentage } from "../guide-utils";
 import { useProgress } from "../progress";
 import type { GuideSection } from "../types";
+import { classifyQuest, questTypeLabel } from "../quest-classification";
 
 function ProseBlock({
   block,
@@ -209,13 +210,20 @@ function QuestBlock({
 }: {
   block: Extract<GuideBlock, { type: "quest" }>;
 }) {
+  const questType = block.questType ?? classifyQuest(block.id);
+
   return (
     <section className="quest-block" id={`quest-${block.id}`}>
       <header className="quest-block__header">
-        <span className="quest-block__eyebrow">
-          <ScrollText size={13} />
-          Detailed quest walkthrough
-        </span>
+        <div className="quest-block__labels">
+          <span className="quest-block__eyebrow">
+            <ScrollText size={13} />
+            Detailed quest walkthrough
+          </span>
+          <span className={`quest-type quest-type--${questType}`}>
+            {questTypeLabel(questType)}
+          </span>
+        </div>
         <h3>{block.title}</h3>
       </header>
 
@@ -311,7 +319,9 @@ function ItineraryBlock({
                 {String(index + 1).padStart(2, "0")}
               </span>
               <div>
-                <span className="itinerary-stage__label">Story checkpoint</span>
+                <span className="quest-type quest-type--main">
+                  Main / story
+                </span>
                 <h4>{stage.story}</h4>
                 {stage.summary && <p>{stage.summary}</p>}
               </div>
@@ -333,6 +343,7 @@ function ItineraryBlock({
                     <thead>
                       <tr>
                         <th scope="col">Side quest / unlock</th>
+                        <th scope="col">Type</th>
                         <th scope="col">How and when to start</th>
                         <th scope="col">Finish / no longer available</th>
                         <th scope="col">Power / reward</th>
@@ -342,6 +353,11 @@ function ItineraryBlock({
                       {stage.sideQuests.map((sideQuest) => (
                         <tr key={`${stage.story}-${sideQuest.name}`}>
                           <td>{sideQuest.name}</td>
+                          <td>
+                            <span className="quest-type quest-type--side">
+                              Side / optional
+                            </span>
+                          </td>
                           <td>{sideQuest.start}</td>
                           <td>{sideQuest.finish}</td>
                           <td>{sideQuest.reward ?? "—"}</td>
@@ -377,10 +393,15 @@ function DetourBlock({
   return (
     <section className="power-detour" id={`detour-${block.id}`}>
       <header className="power-detour__header">
-        <span className="power-detour__eyebrow">
-          <Zap size={13} />
-          Power detour
-        </span>
+        <div className="quest-block__labels">
+          <span className="power-detour__eyebrow">
+            <Zap size={13} />
+            Power detour
+          </span>
+          <span className="quest-type quest-type--side">
+            Side / optional
+          </span>
+        </div>
         <h3>{block.title}</h3>
       </header>
 
