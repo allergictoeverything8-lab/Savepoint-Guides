@@ -4,6 +4,7 @@ import { vernworthWalkthroughSections } from "./walkthrough-vernworth";
 import { battahlWalkthroughSections } from "./walkthrough-battahl";
 import { endgameWalkthroughSections } from "./walkthrough-endgame";
 import { faqWalkthroughSections } from "./walkthrough-faq";
+import { darkArisenWalkthroughSections } from "./walkthrough-dark-arisen";
 
 const checklistGuide: Guide = {
   gameId: "dragons-dogma-2",
@@ -868,15 +869,16 @@ if (!questIndexSection || !sourceSection) {
 
 export const dragonsDogmaGuide: Guide = {
   ...checklistGuide,
-  edition: "Base game · Expanded walkthrough",
+  edition: "Base game + Dark Arisen",
   spoilerLevel: "Detailed quest spoilers",
   introduction:
-    "A full, long-form completionist companion: exact quest triggers, numbered objectives, choices and consequences, builds, hidden content, the Sphinx, both endings, the Unmoored World, and an FAQ for when things go wrong.",
+    "A full, long-form completionist companion: exact quest triggers, numbered objectives, choices and consequences, builds, hidden content, the Sphinx, both endings, the Unmoored World, an FAQ, and a separately tracked Dark Arisen expansion route for Norgan and the Lost Rites.",
   sections: [
     ...earlyWalkthroughSections,
     ...vernworthWalkthroughSections,
     ...battahlWalkthroughSections,
     ...endgameWalkthroughSections,
+    ...darkArisenWalkthroughSections,
     ...faqWalkthroughSections,
     questIndexSection,
     sourceSection,
