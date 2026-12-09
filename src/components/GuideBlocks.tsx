@@ -412,6 +412,83 @@ function SideQuestCard({ sideQuest }: { sideQuest: SideQuestWalkthrough }) {
   );
 }
 
+function TreasureBlock({
+  block,
+}: {
+  block: Extract<GuideBlock, { type: "treasure" }>;
+}) {
+  const priorityLabel = {
+    now: "Detour now",
+    "on-the-way": "On the way",
+    later: "Come back later",
+  };
+
+  return (
+    <section className="treasure-block" id={`treasure-${block.id}`}>
+      <header className="treasure-block__header">
+        <span className="treasure-block__eyebrow">
+          <Trophy size={13} />
+          Treasure & power-up route
+        </span>
+        <h3>{block.title}</h3>
+        {block.summary && <p>{block.summary}</p>}
+      </header>
+      <div className="treasure-pickups">
+        {block.pickups.map((pickup) => (
+          <article className="treasure-pickup" key={pickup.name}>
+            <header className="treasure-pickup__header">
+              <span
+                className={`treasure-priority treasure-priority--${pickup.priority}`}
+              >
+                {priorityLabel[pickup.priority]}
+              </span>
+              <h4>{pickup.name}</h4>
+            </header>
+            <dl className="quest-meta">
+              <div>
+                <dt>
+                  <MapPin size={14} /> Location
+                </dt>
+                <dd>{pickup.location}</dd>
+              </div>
+              <div>
+                <dt>
+                  <Clock3 size={14} /> When to go out of your way
+                </dt>
+                <dd>{pickup.timing}</dd>
+              </div>
+              <div>
+                <dt>
+                  <Trophy size={14} /> Why it is a power-up
+                </dt>
+                <dd>{pickup.payoff}</dd>
+              </div>
+            </dl>
+            <ol className="quest-steps">
+              {pickup.steps.map((step, index) => (
+                <li key={`${pickup.name}-${index}`}>
+                  <span>{index + 1}</span>
+                  <p>{step}</p>
+                </li>
+              ))}
+            </ol>
+            {pickup.tips && pickup.tips.length > 0 && (
+              <div className="quest-tips">
+                <h4>Practical advice</h4>
+                <ul>
+                  {pickup.tips.map((tip) => (
+                    <li key={tip}>{tip}</li>
+                  ))}
+                </ul>
+              </div>
+            )}
+          </article>
+        ))}
+      </div>
+    </section>
+  );
+}
+
 function ItineraryBlock({
   block,
   gameId,
@@ -515,6 +592,42 @@ function ItineraryBlock({
                     </li>
                   ))}
                 </ul>
+              </div>
+            )}
+
+            {stage.treasures && stage.treasures.length > 0 && (
+              <div className="itinerary-sidequests itinerary-treasures">
+                <h5>
+                  Treasure & power-ups — when to leave the story for loot
+                </h5>
+                <ul className="itinerary-sidequest-list">
+                  {stage.treasures.map((pickup) => (
+                    <li key={`${stage.story}-${pickup.name}`}>
+                      <strong>
+                        <span
+                          className={`treasure-priority treasure-priority--${pickup.priority}`}
+                        >
+                          {pickup.priority === "now"
+                            ? "Detour now"
+                            : pickup.priority === "on-the-way"
+                              ? "On the way"
+                              : "Later"}
+                        </span>
+                        {pickup.name}
+                      </strong>
+                      <span>{pickup.payoff}</span>
+                    </li>
+                  ))}
+                </ul>
+                {gameId === "dragons-dogma-2" && (
+                  <Link
+                    className="itinerary-treasure-link"
+                    to={`/game/${gameId}/dd2-treasure-route`}
+                  >
+                    Open the full treasure & power-up route
+                    <ArrowRight size={15} />
+                  </Link>
+                )}
               </div>
             )}
 
@@ -660,6 +773,8 @@ export function GuideBlocks({
             return <FaqBlock block={block} key={key} />;
           case "detour":
             return <DetourBlock block={block} key={key} />;
+          case "treasure":
+            return <TreasureBlock block={block} key={key} />;
           case "itinerary":
             return <ItineraryBlock block={block} gameId={gameId} key={key} />;
         }

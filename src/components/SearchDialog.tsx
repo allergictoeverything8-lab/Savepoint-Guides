@@ -102,6 +102,24 @@ function buildSearchEntries(): SearchEntry[] {
               block.returnWhen,
             ].join(" "),
           });
+        } else if (block.type === "treasure") {
+          for (const [index, pickup] of block.pickups.entries()) {
+            entries.push({
+              id: `treasure-${game.id}-${block.id}-${index}`,
+              gameId: game.id,
+              sectionId: section.id,
+              title: pickup.name,
+              subtitle: `${game.shortTitle} · ${section.navLabel} · Treasure / power-up`,
+              kind: "section",
+              keywords: [
+                pickup.location,
+                pickup.timing,
+                pickup.payoff,
+                ...pickup.steps,
+                ...(pickup.tips ?? []),
+              ].join(" "),
+            });
+          }
         } else if (block.type === "itinerary") {
           for (const [index, stage] of block.stages.entries()) {
             entries.push({

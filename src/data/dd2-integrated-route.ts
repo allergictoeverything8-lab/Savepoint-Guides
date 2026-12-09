@@ -12,6 +12,8 @@ import {
 import { vernworthWalkthroughSections } from "./walkthrough-vernworth";
 import { battahlWalkthroughSections } from "./walkthrough-battahl";
 import { endgameWalkthroughSections } from "./walkthrough-endgame";
+import { dd2TreasuresByStage } from "./dd2-treasure-data";
+import { dd2TreasureRouteSection } from "./dd2-treasure-route";
 
 type QuestBlock = Extract<GuideBlock, { type: "quest" }>;
 
@@ -978,15 +980,23 @@ const dd2OptionalSpecs: OptionalContentSpec[] = [
   },
 ];
 
+const dd2ItineraryWithTreasures = {
+  ...dd2ItineraryBlock,
+  stages: dd2ItineraryBlock.stages.map((stage, index) => ({
+    ...stage,
+    treasures: dd2TreasuresByStage[index],
+  })),
+};
+
 const dd2StoryItineraryBlock = withOptionalSectionLinks(
-  dd2ItineraryBlock,
+  dd2ItineraryWithTreasures,
   dd2OptionalSpecs,
 );
 
 const dd2OptionalSections = dd2OptionalSpecs.map((spec) =>
   makeOptionalGuideSection(
     spec,
-    dd2ItineraryBlock.stages,
+    dd2ItineraryWithTreasures.stages,
     "/game/dragons-dogma-2",
     "dd2-integrated-route",
   ),
@@ -1338,6 +1348,16 @@ export const dd2IntegratedSections: GuideSection[] = [
         title: "Two ways to use the same walkthrough",
         body: "Story-only players should follow the numbered stage objectives and ignore the optional-name lists. Completionists should stop at each named detour, open its numbered Optional Content chapter for the full quest cards, and return when the stated condition is met. The regional sections repeat the same story checkpoints with local treasure notes; they are navigation aids, not separate playthrough paths.",
       },
+      {
+        type: "links",
+        title: "Treasure and power-up route",
+        items: [
+          {
+            label: "Open Treasure & power-ups — know when to leave the story for loot",
+            url: "/game/dragons-dogma-2/dd2-treasure-route",
+          },
+        ],
+      },
       makeOptionalDirectoryLinks(
         "/game/dragons-dogma-2",
         "dd2-integrated-route",
@@ -1348,6 +1368,7 @@ export const dd2IntegratedSections: GuideSection[] = [
       ),
     ],
   },
+  dd2TreasureRouteSection,
   dd2BorderlandsRegion,
   dd2OptionalSections[0],
   dd2VernworthEarlyRegion,

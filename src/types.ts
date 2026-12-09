@@ -26,6 +26,18 @@ export interface SideQuestWalkthrough {
   tips?: string[];
 }
 
+export type TreasurePriority = "now" | "on-the-way" | "later";
+
+export interface TreasurePickup {
+  name: string;
+  location: string;
+  timing: string;
+  payoff: string;
+  priority: TreasurePriority;
+  steps: string[];
+  tips?: string[];
+}
+
 export type GuideBlock =
   | {
       type: "prose";
@@ -103,6 +115,13 @@ export type GuideBlock =
       returnWhen: string;
     }
   | {
+      type: "treasure";
+      id: string;
+      title: string;
+      summary?: string;
+      pickups: TreasurePickup[];
+    }
+  | {
       type: "itinerary";
       id: string;
       title: string;
@@ -112,6 +131,7 @@ export type GuideBlock =
         objectives: string[];
         timed?: string[];
         detour: RouteDetour;
+        treasures?: TreasurePickup[];
         sideQuests?: SideQuestWalkthrough[];
         power?: string;
       }>;
