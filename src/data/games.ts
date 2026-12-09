@@ -12,10 +12,10 @@ export const games: Game[] = [
     meta: "Action RPG · Base game + Dark Arisen",
     tagline: "Story and power, one route.",
     description:
-      "A chronological walkthrough with every side quest’s start and deadline, integrated vocation/build power, Dark Arisen, missable timelines, and full quest references.",
+      "A chronological walkthrough with every side quest’s start and deadline, integrated vocation/build power, story-timed treasure pickups, Dark Arisen, missable timelines, and full quest references.",
     monogram: "DD",
     accent: "lime",
-    tags: ["Integrated route", "Missables", "Dark Arisen", "Builds"],
+    tags: ["Integrated route", "Treasure route", "Missables", "Dark Arisen"],
     guide: dragonsDogmaGuide,
   },
   {

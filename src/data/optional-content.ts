@@ -145,6 +145,17 @@ export function makeOptionalGuideSection(
       ],
     });
 
+    if (stage.treasures && stage.treasures.length > 0) {
+      blocks.push({
+        type: "treasure",
+        id: `${spec.id}-treasure-${stageOffset}`,
+        title: `Treasure & power-ups — ${stage.story}`,
+        summary:
+          "These are the pickups worth considering at this story stop. Detour now means leave the story for the power; On the way means collect it while the quest is already taking you there; Come back later means skip it for now.",
+        pickups: stage.treasures,
+      });
+    }
+
     (stage.sideQuests ?? []).forEach((sideQuest, questIndex) => {
       blocks.push(
         sideQuestToQuestBlock(
