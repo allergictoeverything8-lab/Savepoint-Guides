@@ -4,7 +4,8 @@ import { deckBuildsB } from "./yugioh-deck-data-b";
 import { deckBuildsC } from "./yugioh-deck-data-c";
 import { banlist2020Source } from "./banlist-2020";
 import { canonicalCardName, cardNameAliases } from "./yugioh-card-aliases";
-import { getCardAcquisition, packUnlocks, cardAcquisitions } from "./yugioh-card-acquisition";
+import { getCardDuelAcquisition } from "./yugioh-duel-sources";
+import { packUnlocks, cardAcquisitions } from "./yugioh-card-acquisition";
 import { getDeckRecipe } from "./yugioh-deck-recipes";
 
 /**
@@ -234,7 +235,7 @@ for (const deck of ygoDeckBuilds) {
     ? [...recipe.main, ...recipe.extra].map((card) => card.name)
     : [...deck.core, ...deck.flex];
   for (const card of recipeCards) {
-    const acquisition = getCardAcquisition(card);
+    const acquisition = getCardDuelAcquisition(card);
     if (!acquisition) continue;
     const usage = packUsage.get(acquisition.pack) ?? {
       cards: new Set<string>(),
@@ -338,7 +339,7 @@ export const ygoDeckAppendixSection: GuideSection = {
       tone: "info",
       title: "Save DP with the pack and duel columns",
       body:
-        "Every card in every 40-card recipe lists its booster pack and unlock scenario. Where the location database has an alternate source, it also lists the Duelist Challenge or campaign duel. Counts in the pack table are unique cards used by the appendix, not copies to buy. Acquisition data is cross-referenced against YGOPRODeck’s Link Evolution location database and Yugipedia’s pack unlock tables; Challenge/Campaign pools can vary by version, so check the in-game pool before farming.",
+        "Every card in every 40-card recipe lists its booster pack and unlock scenario. Challenge sources marked “2 sources” are confirmed by both YGOPRODeck and Link Evolution Pro; “reported” sources appear in one database. Campaign entries are single-source reports. Ten Challenge claims that could not be corroborated were removed. Counts in the pack table are unique cards used by the recipes, not copies to buy; check the in-game pool before farming.",
     },
     {
       type: "table",

@@ -24,7 +24,7 @@ import { useProgress } from "../progress";
 import type { GuideSection, SideQuestWalkthrough } from "../types";
 import { classifyQuest, questTypeLabel } from "../quest-classification";
 import { getBanStatus2020 } from "../data/banlist-2020";
-import { getCardAcquisition } from "../data/yugioh-card-acquisition";
+import { getCardDuelAcquisition } from "../data/yugioh-duel-sources";
 import { getDeckRecipe } from "../data/yugioh-deck-recipes";
 
 function ProseBlock({
@@ -431,7 +431,7 @@ function DeckCardListItem({
   card: string;
   copies?: number;
 }) {
-  const acquisition = getCardAcquisition(card);
+  const acquisition = getCardDuelAcquisition(card);
 
   return (
     <li className="deck-card-source">
@@ -449,20 +449,24 @@ function DeckCardListItem({
           </span>
           {acquisition.challenge && (
             <span>
-              <strong>Duelist Challenge</strong>
+              <strong>
+                {acquisition.challengeVerified
+                  ? "Duelist Challenge · 2 sources"
+                  : "Duelist Challenge · reported"}
+              </strong>
               {acquisition.challenge}
             </span>
           )}
           {acquisition.campaign && (
             <span>
-              <strong>Campaign duel</strong>
+              <strong>Campaign duel · reported</strong>
               {acquisition.campaign}
             </span>
           )}
           {!acquisition.challenge && !acquisition.campaign && (
             <span>
               <strong>Alternate source</strong>
-              No Challenge/Campaign source listed; use the pack or in-game search.
+              No corroborated Challenge/Campaign source; use the pack or in-game search.
             </span>
           )}
         </span>

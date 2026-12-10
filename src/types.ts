@@ -60,6 +60,11 @@ export interface CardAcquisition {
   campaign?: string;
 }
 
+export interface CardDuelAcquisition extends CardAcquisition {
+  challengeVerified?: boolean;
+  campaignVerified?: boolean;
+}
+
 export interface DeckRecipeCard {
   name: string;
   count: number;
