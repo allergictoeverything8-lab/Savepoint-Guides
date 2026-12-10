@@ -53,6 +53,13 @@ export interface TreasurePickup {
   tips?: string[];
 }
 
+export interface CardAcquisition {
+  pack: string;
+  packUnlock?: string;
+  challenge?: string;
+  campaign?: string;
+}
+
 export type GuideBlock =
   | {
       type: "prose";

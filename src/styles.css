@@ -2468,6 +2468,43 @@ tbody tr:hover {
   content: "";
 }
 
+.deck-build__lists li::before {
+  display: none;
+}
+
+.deck-card-source {
+  display: grid;
+  gap: 4px;
+}
+
+.deck-card-source__name {
+  color: var(--text-soft);
+  font-size: 10px;
+  line-height: 1.55;
+}
+
+.deck-card-source__locations {
+  display: grid;
+  gap: 3px;
+}
+
+.deck-card-source__locations > span {
+  color: var(--muted);
+  font-size: 9px;
+  line-height: 1.55;
+}
+
+.deck-card-source__locations strong {
+  display: inline-block;
+  min-width: 78px;
+  margin-right: 5px;
+  color: var(--text-soft);
+  font-size: 7px;
+  font-weight: 700;
+  letter-spacing: 0.45px;
+  text-transform: uppercase;
+}
+
 .deck-build__plan {
   margin-top: 16px;
   border-top: 1px solid var(--line-soft);

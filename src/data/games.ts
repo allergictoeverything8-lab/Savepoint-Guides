@@ -51,10 +51,10 @@ export const games: Game[] = [
     meta: "Dueling · Link Evolution",
     tagline: "Campaign, packs, and deck power together.",
     description:
-      "An integrated campaign/collection route with all 183 scenarios, every pack unlock, Reverse Duel and Challenge timing, deck upgrades, and the DP farming stops that matter. Includes a 126-shell archetype deck appendix with April 2020 Limited/Semi-Limited counts.",
+      "An integrated campaign/collection route with all 183 scenarios, every pack unlock, Reverse Duel and Challenge timing, deck upgrades, and the DP farming stops that matter. Includes a 125-shell archetype deck appendix with pack, Challenge, and campaign acquisition data plus April 2020 legality.",
     monogram: "YGO",
     accent: "blue",
-    tags: ["Integrated route", "Deck appendix", "183 scenarios", "Card packs"],
+    tags: ["Integrated route", "Deck appendix", "Card sources", "183 scenarios"],
     guide: yuGiOhLinkEvolutionGuide,
   },
 ];
