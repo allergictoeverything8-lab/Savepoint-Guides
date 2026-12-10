@@ -3,6 +3,8 @@ import { deckBuildsA } from "./yugioh-deck-data-a";
 import { deckBuildsB } from "./yugioh-deck-data-b";
 import { deckBuildsC } from "./yugioh-deck-data-c";
 import { banlist2020Source } from "./banlist-2020";
+import { canonicalCardName, cardNameAliases } from "./yugioh-card-aliases";
+import { getCardAcquisition, packUnlocks, cardAcquisitions } from "./yugioh-card-acquisition";
 
 /**
  * The user already owns these decks, so the appendix does not waste space
@@ -17,6 +19,7 @@ const ownedDeckNotes = [
 ];
 
 const seenArchetypes = new Set<string>();
+const unavailableArchetypes = new Set(["Sacred Beast"]);
 const isOwnedDeck = (deck: DeckBuild) =>
   /gravekeeper|vampire|\babc\b/i.test(`${deck.archetype} ${deck.name}`);
 
@@ -58,6 +61,74 @@ const bannedReplacements: Array<[string, string]> = [
   ["Harp Horror", "Knightmare"],
 ];
 
+function escapeRegExp(value: string): string {
+  return value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+}
+
+const canonicalCardNames = Object.keys(cardAcquisitions);
+
+const textCorrections: Record<string, string> = {
+  "Spell Power": "Spell Power Grasp",
+  "Amazoness Fighting": "Amazoness Fighting Spirit",
+  Wight: "Wightprince",
+  "Elemental HERO Shining": "Elemental HERO Shining Flare Wingman",
+  "Ultimate Crystal": "Ultimate Crystal Magic",
+  "Core Transport": "Core Transport Unit",
+  "Rose Dragon": "Red Rose Dragon",
+  "X-Saber Gardestrike": "XX-Saber Gardestrike",
+  Mithrilium: "Metalfoes Mithrilium",
+};
+
+function canonicalizeText(text: string): string {
+  let result = text;
+  for (const [alias, canonical] of Object.entries(cardNameAliases)) {
+    if (alias === canonical) continue;
+    if (
+      canonicalCardNames.some(
+        (name) => name !== alias && name.includes(alias),
+      )
+    ) {
+      continue;
+    }
+    const pattern = new RegExp(
+      `(^|[^A-Za-z0-9])${escapeRegExp(alias)}([^A-Za-z0-9]|$)`,
+      "g",
+    );
+    result = result.replace(
+      pattern,
+      (_match, prefix: string, suffix: string) =>
+        `${prefix}${canonical}${suffix}`,
+    );
+  }
+  const protectedNames = new Map<string, string>();
+  let tokenIndex = 0;
+  for (const fullName of new Set(Object.values(textCorrections))) {
+    const pattern = new RegExp(escapeRegExp(fullName), "g");
+    result = result.replace(pattern, (match) => {
+      const token = `\uE000${tokenIndex++}\uE001`;
+      protectedNames.set(token, match);
+      return token;
+    });
+  }
+
+  for (const [shorthand, fullName] of Object.entries(textCorrections)) {
+    const pattern = new RegExp(
+      `(^|[^A-Za-z0-9])${escapeRegExp(shorthand)}([^A-Za-z0-9]|$)`,
+      "g",
+    );
+    result = result.replace(
+      pattern,
+      (_match, prefix: string, suffix: string) =>
+        `${prefix}${fullName}${suffix}`,
+    );
+  }
+
+  for (const [token, fullName] of protectedNames) {
+    result = result.split(token).join(fullName);
+  }
+  return result;
+}
+
 function sanitizeDeck(deck: DeckBuild): DeckBuild {
   const substitutions = new Set<string>();
   const replace = (text: string) => {
@@ -70,20 +141,22 @@ function sanitizeDeck(deck: DeckBuild): DeckBuild {
     return result;
   };
 
-  const core = Array.from(new Set(deck.core.map(replace)));
-  const flex = Array.from(new Set(deck.flex.map(replace))).filter(
-    (card) => !core.includes(card),
+  const core = Array.from(
+    new Set(deck.core.map((card) => canonicalCardName(replace(card)))),
   );
+  const flex = Array.from(
+    new Set(deck.flex.map((card) => canonicalCardName(replace(card)))),
+  ).filter((card) => !core.includes(card));
 
   return {
     ...deck,
-    name: replace(deck.name),
+    name: canonicalizeText(replace(deck.name)),
     power: deck.archetype === "Sky Striker" ? "strong" : deck.power,
-    summary: replace(deck.summary),
+    summary: canonicalizeText(replace(deck.summary)),
     core,
     flex,
-    plan: deck.plan.map(replace),
-    source: replace(deck.source),
+    plan: deck.plan.map((step) => canonicalizeText(replace(step))),
+    source: canonicalizeText(replace(deck.source)),
     legalityNote:
       substitutions.size > 0
         ? `April 2020 substitutions: ${Array.from(substitutions).join("; ")}.`
@@ -99,7 +172,13 @@ export const ygoDeckBuilds: DeckBuild[] = [
   .map(sanitizeDeck)
   .filter((deck) => {
     const key = deck.archetype.toLowerCase();
-    if (seenArchetypes.has(key) || isOwnedDeck(deck)) return false;
+    if (
+      seenArchetypes.has(key) ||
+      isOwnedDeck(deck) ||
+      unavailableArchetypes.has(deck.archetype)
+    ) {
+      return false;
+    }
     seenArchetypes.add(key);
     return true;
   });
@@ -144,6 +223,39 @@ const deckBlocks: GuideBlock[] = eraOrder
     builds,
   }));
 
+const packUsage = new Map<
+  string,
+  { cards: Set<string>; alternates: Set<string> }
+>();
+for (const deck of ygoDeckBuilds) {
+  for (const card of [...deck.core, ...deck.flex]) {
+    const acquisition = getCardAcquisition(card);
+    if (!acquisition) continue;
+    const usage = packUsage.get(acquisition.pack) ?? {
+      cards: new Set<string>(),
+      alternates: new Set<string>(),
+    };
+    usage.cards.add(card);
+    if (acquisition.challenge || acquisition.campaign) {
+      usage.alternates.add(card);
+    }
+    packUsage.set(acquisition.pack, usage);
+  }
+}
+
+const packRows = Object.keys(packUnlocks)
+  .map((pack) => {
+    const usage = packUsage.get(pack);
+    if (!usage) return null;
+    return [
+      pack,
+      packUnlocks[pack],
+      String(usage.cards.size),
+      String(usage.alternates.size),
+    ];
+  })
+  .filter((row): row is string[] => row !== null);
+
 const overviewRows = ygoDeckBuilds.map((deck) => [
   deck.archetype,
   deck.era,
@@ -176,12 +288,23 @@ export const ygoDeckAppendixSection: GuideSection = {
       )}. The remaining shells are intended to be strong and fun first, not claims that every anime theme is top-tier. “Meta pick” is reserved for the strongest Link Evolution-era engines; “Strong rogue” and “Fun rogue” describe the rest.`,
     },
     {
+      type: "callout",
+      tone: "info",
+      title: "Card-name and location validation",
+      body:
+        "Card names and acquisition locations were cross-referenced against YGOPRODeck’s Link Evolution location database and Yugipedia’s pack unlock tables. Anime-only or misnamed entries were corrected to real in-game card names; the Sacred Beast shell was removed because its support could not be verified in the database. Per-card locations take precedence over older theme-source summaries. If your version differs, trust the in-game Card Shop and Challenge pools.",
+    },
+    {
       type: "links",
       title: "Find the cards and verify your version",
       items: [
         {
           label: `Legality baseline — ${banlist2020Source.label}`,
           url: banlist2020Source.url,
+        },
+        {
+          label: "YGOProDeck — Link Evolution card and location database",
+          url: "https://ygoprodeck.com/lod/",
         },
         {
           label: "Yugipedia — Link Evolution Card Shop and packs",
@@ -204,6 +327,24 @@ export const ygoDeckAppendixSection: GuideSection = {
           url: "https://gamepretty.com/yu-gi-oh-legacy-of-the-duelist-link-evolution-beginners-deck-guide/",
         },
       ],
+    },
+    {
+      type: "callout",
+      tone: "info",
+      title: "Save DP with the pack and duel columns",
+      body:
+        "Every card below lists its booster pack and unlock scenario. Where the location database has an alternate source, it also lists the Duelist Challenge or campaign duel. Counts in the pack table are unique cards used by the appendix, not copies to buy. Acquisition data is cross-referenced against YGOPRODeck’s Link Evolution location database and Yugipedia’s pack unlock tables; Challenge/Campaign pools can vary by version, so check the in-game pool before farming.",
+    },
+    {
+      type: "table",
+      title: "Booster pack shopping list",
+      columns: [
+        "Pack",
+        "Unlock scenario",
+        "Cards in appendix",
+        "With Challenge/Campaign alternative",
+      ],
+      rows: packRows,
     },
     {
       type: "table",

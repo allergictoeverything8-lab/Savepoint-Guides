@@ -24,6 +24,7 @@ import { useProgress } from "../progress";
 import type { GuideSection, SideQuestWalkthrough } from "../types";
 import { classifyQuest, questTypeLabel } from "../quest-classification";
 import { getBanStatus2020 } from "../data/banlist-2020";
+import { getCardAcquisition } from "../data/yugioh-card-acquisition";
 
 function ProseBlock({
   block,
@@ -421,6 +422,52 @@ function deckCardLabel(card: string): string {
   return `Up to 3× ${card}`;
 }
 
+function DeckCardListItem({ card }: { card: string }) {
+  const acquisition = getCardAcquisition(card);
+
+  return (
+    <li className="deck-card-source">
+      <span className="deck-card-source__name">{deckCardLabel(card)}</span>
+      {acquisition ? (
+        <span className="deck-card-source__locations">
+          <span>
+            <strong>Pack</strong>
+            {acquisition.pack}
+            {acquisition.packUnlock
+              ? ` — unlock: ${acquisition.packUnlock}`
+              : ""}
+          </span>
+          {acquisition.challenge && (
+            <span>
+              <strong>Duelist Challenge</strong>
+              {acquisition.challenge}
+            </span>
+          )}
+          {acquisition.campaign && (
+            <span>
+              <strong>Campaign duel</strong>
+              {acquisition.campaign}
+            </span>
+          )}
+          {!acquisition.challenge && !acquisition.campaign && (
+            <span>
+              <strong>Alternate source</strong>
+              No Challenge/Campaign source listed; use the pack or in-game search.
+            </span>
+          )}
+        </span>
+      ) : (
+        <span className="deck-card-source__locations">
+          <span>
+            <strong>Source</strong>
+            Verify this card in the in-game Card Shop search.
+          </span>
+        </span>
+      )}
+    </li>
+  );
+}
+
 function DeckBlock({
   block,
 }: {
@@ -467,7 +514,7 @@ function DeckBlock({
             <p className="deck-build__source">
               <ScrollText size={14} />
               <span>
-                <strong>Primary card source</strong>
+                <strong>Theme/source notes</strong>
                 {deck.source}
               </span>
             </p>
@@ -485,7 +532,7 @@ function DeckBlock({
                 <h5>Core engine</h5>
                 <ul>
                   {deck.core.map((card) => (
-                    <li key={card}>{deckCardLabel(card)}</li>
+                    <DeckCardListItem card={card} key={card} />
                   ))}
                 </ul>
               </div>
@@ -493,7 +540,7 @@ function DeckBlock({
                 <h5>Flex / tech</h5>
                 <ul>
                   {deck.flex.map((card) => (
-                    <li key={card}>{deckCardLabel(card)}</li>
+                    <DeckCardListItem card={card} key={card} />
                   ))}
                 </ul>
               </div>
