@@ -339,7 +339,7 @@ export const ygoDeckAppendixSection: GuideSection = {
       tone: "info",
       title: "Save DP with the pack and duel columns",
       body:
-        "Every card in every 40-card recipe lists its booster pack and unlock scenario. Challenge sources marked “2 sources” are confirmed by both YGOPRODeck and Link Evolution Pro; “reported” sources appear in one database. Campaign entries are single-source reports. Ten Challenge claims that could not be corroborated were removed. Counts in the pack table are unique cards used by the recipes, not copies to buy; check the in-game pool before farming.",
+        "Every card in every 40-card recipe lists its booster pack and unlock scenario. Challenge sources marked “2 sources” are confirmed by both YGOPRODeck and Link Evolution Pro; “reported” sources appear in one database. Campaign entries are single-source reports. Uncorroborated API-only Challenge claims were removed. Counts in the pack table are unique cards used by the recipes, not copies to buy; check the in-game pool before farming.",
     },
     {
       type: "table",

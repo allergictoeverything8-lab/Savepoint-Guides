@@ -21,6 +21,17 @@ export const challengeSources: Record<string, string[]> = {
   "Alich, Malebranche of the Burning Abyss": [
     "Kite Tenjo"
   ],
+  "Allure of Darkness": [
+    "Bonz",
+    "Camula",
+    "Leo",
+    "Nightshroud",
+    "Number 96",
+    "Shay Obsidian",
+    "Vector",
+    "Yami Marik",
+    "Yugi Muto"
+  ],
   "Alpha The Electromagnet Warrior": [
     "Obelisk Force"
   ],
@@ -30,19 +41,10 @@ export const challengeSources: Record<string, string[]> = {
   "Amazoness Archers": [
     "Tania"
   ],
-  "Amazoness Paladin": [
-    "Tania"
-  ],
   "Amazoness Queen": [
     "Tania"
   ],
-  "Amazoness Sage": [
-    "Tania"
-  ],
   "Amazoness Swords Woman": [
-    "Tania"
-  ],
-  "Amazoness Tiger": [
     "Tania"
   ],
   "Amazoness Village": [
@@ -62,10 +64,6 @@ export const challengeSources: Record<string, string[]> = {
   ],
   "Ancient Gear Soldier": [
     "Dr. Velian Crowler"
-  ],
-  "Apprentice Magician": [
-    "Yami Yugi",
-    "Yusho Sakaki"
   ],
   "Archfiend Heiress": [
     "Kalin Kessler"
@@ -159,9 +157,6 @@ export const challengeSources: Record<string, string[]> = {
   "Bixi, Water of the Yang Zing": [
     "Rex Goodwin"
   ],
-  "Black Fang Magician": [
-    "Yuya Sakaki"
-  ],
   "Black Luster Soldier - Envoy of the Beginning": [
     "Raphael",
     "Spectre"
@@ -216,17 +211,11 @@ export const challengeSources: Record<string, string[]> = {
   "Blackwing Armor Master": [
     "Crow Hogan"
   ],
-  "Blaze Accelerator": [
-    "Axel Brodie"
-  ],
   "Blaze Accelerator Reload": [
     "Axel Brodie"
   ],
   "Blessings for Gusto": [
     "Halldor"
-  ],
-  "Blizzed, Defender of the Ice Barrier": [
-    "Alexis Rhodes"
   ],
   "Blue-Eyes White Dragon": [
     "Seto Kaiba"
@@ -245,59 +234,6 @@ export const challengeSources: Record<string, string[]> = {
     "Reginald Kastle",
     "Yusei Fudo",
     "ZEXAL 3"
-  ],
-  "Bottomless Trap Hole": [
-    "Adrian Gecko",
-    "Alito",
-    "Amnael",
-    "Anna Kaboom",
-    "Antinomy",
-    "Aporia",
-    "Arkana",
-    "Aster Pheonix",
-    "Aura Sentia",
-    "Blue Gal",
-    "Bohman",
-    "Bolt Tanner",
-    "Breo",
-    "Camula",
-    "Chancellor Sheppard",
-    "Crow Hogan",
-    "Devack",
-    "Dipper O'rion",
-    "Dr. Velian Crowler",
-    "Dumon",
-    "Girag",
-    "Greiger",
-    "Ishizu Ishtar",
-    "Jean",
-    "Jean Michel Roget",
-    "Julia Krystal",
-    "Kit Blade",
-    "Mai Valentine",
-    "Maximillion Pegasus",
-    "Mizar",
-    "Mr. Armstrong",
-    "Nightshroud",
-    "Odion",
-    "Officer 227",
-    "Prof. Thelonious Viper",
-    "Quinton",
-    "Ray Shadows",
-    "Rex Raptor",
-    "Rio Kastle",
-    "Roman Goodwin",
-    "Sayer",
-    "Sora Perse",
-    "Soulburner",
-    "Spectre",
-    "Strings",
-    "Syrus Truesdale",
-    "Vetrix",
-    "Weevil Underwood",
-    "Yugo",
-    "Yuya Sakaki",
-    "Zane Truesdale"
   ],
   "Bri Synchron": [
     "Quinton",
@@ -331,9 +267,6 @@ export const challengeSources: Record<string, string[]> = {
   "Brotherhood of the Fire Fist - Rooster": [
     "Nistro"
   ],
-  "Brotherhood of the Fire Fist - Spirit": [
-    "Nistro"
-  ],
   "Brotherhood of the Fire Fist - Tiger King": [
     "Hunter Pace",
     "Masked Atticus",
@@ -359,9 +292,6 @@ export const challengeSources: Record<string, string[]> = {
     "ZEXAL 3"
   ],
   "Bujincarnation": [
-    "ZEXAL 3"
-  ],
-  "Bujingi Centipede": [
     "ZEXAL 3"
   ],
   "Bujingi Crane": [
@@ -399,9 +329,6 @@ export const challengeSources: Record<string, string[]> = {
   ],
   "Calcab, Malebranche of the Burning Abyss": [
     "Kite Tenjo"
-  ],
-  "Call of the Atlanteans": [
-    "Nash"
   ],
   "Call of the Haunted": [
     "Akiza Izinski",
@@ -464,9 +391,6 @@ export const challengeSources: Record<string, string[]> = {
     "Zane Truesdale",
     "Zuzu Boyle"
   ],
-  "Caravan of the Ice Barrier": [
-    "Alexis Rhodes"
-  ],
   "Celestia, Lightsworn Angel": [
     "Yubel"
   ],
@@ -525,8 +449,8 @@ export const challengeSources: Record<string, string[]> = {
   "Cloudian Squall": [
     "Adrian Gecko"
   ],
-  "Codarus": [
-    "Blue Maiden"
+  "Code A Ancient Ruins": [
+    "Amnael"
   ],
   "Constellar Acubens": [
     "Dipper O'rion"
@@ -556,9 +480,6 @@ export const challengeSources: Record<string, string[]> = {
   "Constellar Star Chart": [
     "Dipper O'rion"
   ],
-  "Constellar Star Cradle": [
-    "Dipper O'rion"
-  ],
   "Contact with Gusto": [
     "Halldor"
   ],
@@ -568,9 +489,6 @@ export const challengeSources: Record<string, string[]> = {
     "Devack",
     "Girag",
     "Rio Kastle"
-  ],
-  "Cryomancer of the Ice Barrier": [
-    "Alexis Rhodes"
   ],
   "Crystolic Potential": [
     "Crow Hogan"
@@ -640,14 +558,19 @@ export const challengeSources: Record<string, string[]> = {
   "D2 Shield": [
     "Gong Strong"
   ],
-  "Dai-sojo of the Ice Barrier": [
-    "Alexis Rhodes"
-  ],
   "Daigusto Falcos": [
     "Halldor"
   ],
   "Dante, Traveler of the Burning Abyss": [
     "Kite Tenjo"
+  ],
+  "Dark Eruption": [
+    "Vector",
+    "Yuri"
+  ],
+  "Dark Grepher": [
+    "Bastion Misawa",
+    "Joey Wheeler"
   ],
   "Dark Hole": [
     "Adrian Gecko",
@@ -742,9 +665,6 @@ export const challengeSources: Record<string, string[]> = {
   "Dark World Lightning": [
     "Lester"
   ],
-  "Darklord Nurse Reficule": [
-    "Blair Flannigan"
-  ],
   "Darkness Neosphere": [
     "Nightshroud"
   ],
@@ -760,6 +680,9 @@ export const challengeSources: Record<string, string[]> = {
   ],
   "Delta The Magnet Warrior": [
     "Obelisk Force"
+  ],
+  "Des Croaking": [
+    "Rio Kastle"
   ],
   "Des Frog": [
     "Rio Kastle"
@@ -786,10 +709,19 @@ export const challengeSources: Record<string, string[]> = {
   "Double Tool C&D": [
     "Leo"
   ],
+  "Dragon Buster Destruction Sword": [
+    "Alister"
+  ],
   "Dragon Shrine": [
     "Mizar",
     "Seto Kaiba",
     "Spectre"
+  ],
+  "Dragon's Mirror": [
+    "Chazz Princeton",
+    "Mizar",
+    "The Gore",
+    "Yugi Muto"
   ],
   "Dragonpit Magician": [
     "Blue Gal"
@@ -814,6 +746,9 @@ export const challengeSources: Record<string, string[]> = {
     "Kit Blade",
     "Tyranno Hassleberry",
     "Yuri"
+  ],
+  "Ehren, Lightsworn Monk": [
+    "Yubel"
   ],
   "El Shaddoll Construct": [
     "Quattro"
@@ -873,18 +808,6 @@ export const challengeSources: Record<string, string[]> = {
   "Evolsaur Cerato": [
     "Rex Raptor"
   ],
-  "Evolsaur Darwino": [
-    "Rex Raptor"
-  ],
-  "Evolsaur Diplo": [
-    "Rex Raptor"
-  ],
-  "Evolsaur Vulcano": [
-    "Rex Raptor"
-  ],
-  "Evoltile Gephyro": [
-    "Rex Raptor"
-  ],
   "Evoltile Westlo": [
     "Rex Raptor"
   ],
@@ -930,6 +853,10 @@ export const challengeSources: Record<string, string[]> = {
   "Final Inzektion": [
     "Vector"
   ],
+  "Fire Formation - Gyokkou": [
+    "Masked Atticus",
+    "Nistro"
+  ],
   "Fire Formation - Kaiyo": [
     "Masked Atticus",
     "Nistro"
@@ -961,17 +888,8 @@ export const challengeSources: Record<string, string[]> = {
   "Fire Lake of the Burning Abyss": [
     "Kite Tenjo"
   ],
-  "Flamvell Archer": [
-    "Jack Atlas"
-  ],
-  "Flamvell Baby": [
-    "Jack Atlas"
-  ],
-  "Flamvell Firedog": [
-    "Jack Atlas"
-  ],
-  "Floodgate Trap Hole": [
-    "Aster Pheonix"
+  "Flip Flop Frog": [
+    "Rio Kastle"
   ],
   "Fluffal Bear": [
     "Sora Perse"
@@ -982,13 +900,7 @@ export const challengeSources: Record<string, string[]> = {
   "Fluffal Dog": [
     "Sora Perse"
   ],
-  "Fluffal Leo": [
-    "Sora Perse"
-  ],
   "Fluffal Owl": [
-    "Sora Perse"
-  ],
-  "Fluffal Rabbit": [
     "Sora Perse"
   ],
   "Foolish Burial": [
@@ -1044,6 +956,17 @@ export const challengeSources: Record<string, string[]> = {
   "Frightfur Wolf": [
     "Sora Perse"
   ],
+  "Fusion Recovery": [
+    "Aster Phoenix",
+    "Chumley Huffington",
+    "Sora Perse"
+  ],
+  "Fusion Sage": [
+    "Chumley Huffington",
+    "Jaden Yuki",
+    "Sora Perse",
+    "Zane Truesdale"
+  ],
   "Future Visions": [
     "Carly Carmine"
   ],
@@ -1073,6 +996,12 @@ export const challengeSources: Record<string, string[]> = {
   "Gagaga Magician": [
     "Yuma Tsukumo"
   ],
+  "Gamma The Electromagnet Warrior": [
+    "Obelisk Force"
+  ],
+  "Gamma the Magnet Warrior": [
+    "Obelisk Force"
+  ],
   "Gamma The Magnet Warrior": [
     "Obelisk Force"
   ],
@@ -1085,14 +1014,8 @@ export const challengeSources: Record<string, string[]> = {
   "Gateway of the Six": [
     "Ghost Gal"
   ],
-  "Gateway to Dark World": [
-    "Lester"
-  ],
   "Geartown": [
     "Dr. Velian Crowler"
-  ],
-  "Gemini Trap Hole": [
-    "The Gore"
   ],
   "Ghostrick Alucard": [
     "Flip Turner",
@@ -1134,17 +1057,8 @@ export const challengeSources: Record<string, string[]> = {
   "Ghostrick Vanish": [
     "Titan"
   ],
-  "Giant Rat": [
-    "Aster Pheonix",
-    "Dragan",
-    "Gong Strong",
-    "Officer 227"
-  ],
   "Gigantes": [
     "Jim Crocodile Cook"
-  ],
-  "Gladiator Beast Augustus": [
-    "Jean"
   ],
   "Gladiator Beast Bestiari": [
     "Jean"
@@ -1202,11 +1116,6 @@ export const challengeSources: Record<string, string[]> = {
   "Green Gadget": [
     "Dr. Velian Crowler"
   ],
-  "Gren, Tactician of Dark World": [
-    "Lester",
-    "Nightshroud",
-    "Yuma Tsukumo"
-  ],
   "Guldfaxe of the Nordic Beasts": [
     "Dragan"
   ],
@@ -1222,6 +1131,9 @@ export const challengeSources: Record<string, string[]> = {
   ],
   "Gusto Thunbolt": [
     "Halldor"
+  ],
+  "Hamon, Lord of Striking Thunder": [
+    "PaniK"
   ],
   "Harpie Channeler": [
     "Mai Valentine"
@@ -1244,28 +1156,37 @@ export const challengeSources: Record<string, string[]> = {
   "Harpies' Hunting Ground": [
     "Mai Valentine"
   ],
-  "Herald of Green Light": [
-    "Playmaker"
-  ],
-  "Herald of Orange Light": [
-    "Playmaker",
-    "Tea Gardner"
-  ],
   "Herald of Pure Light": [
-    "Tea Gardner"
-  ],
-  "Herald of Purple Light": [
-    "Playmaker"
-  ],
-  "Herald of Ultimateness": [
     "Tea Gardner"
   ],
   "Hi-Speedroid Kendama": [
     "Roboppi",
     "Yugo"
   ],
+  "Honest": [
+    "Astral",
+    "Blue Angel",
+    "Bolt Tanner",
+    "Dipper O'rion",
+    "Dumon",
+    "Jesse Anderson",
+    "Knight of Hanoi",
+    "Lightning",
+    "Mr. Armstrong",
+    "Sherry LeBlanc",
+    "Tea Gardner",
+    "Varis (S2)",
+    "Yubel",
+    "Yuto",
+    "ZEXAL 3",
+    "Zane Truesdale",
+    "Zuzu Boyle"
+  ],
   "Humid Winds": [
     "Dartz"
+  ],
+  "Hushed Psychic Cleric": [
+    "Sayer"
   ],
   "Hymn of Light": [
     "Tea Gardner"
@@ -1292,11 +1213,19 @@ export const challengeSources: Record<string, string[]> = {
     "Vector",
     "Weevil Underwood"
   ],
+  "Inzektor Axe - Zektahawk": [
+    "Vector",
+    "Weevil Underwood"
+  ],
   "Inzektor Centipede": [
     "Vector",
     "Weevil Underwood"
   ],
   "Inzektor Dragonfly": [
+    "Vector",
+    "Weevil Underwood"
+  ],
+  "Inzektor Earwig": [
     "Vector",
     "Weevil Underwood"
   ],
@@ -1337,10 +1266,6 @@ export const challengeSources: Record<string, string[]> = {
   "Junk Warrior": [
     "Girag"
   ],
-  "Kahkki, Guerilla of Dark World": [
-    "Lester",
-    "Nightshroud"
-  ],
   "Kamui, Hope of Gusto": [
     "Halldor"
   ],
@@ -1349,6 +1274,9 @@ export const challengeSources: Record<string, string[]> = {
   ],
   "Karakuri Showdown Castle": [
     "Trey"
+  ],
+  "Karma of the Destruction Swordsman": [
+    "Alister"
   ],
   "King of the Skull Servants": [
     "Yugi Muto"
@@ -1388,9 +1316,6 @@ export const challengeSources: Record<string, string[]> = {
   "Krawler Receptor": [
     "Akira Zaizen"
   ],
-  "Krawler Spine": [
-    "Akira Zaizen"
-  ],
   "Kuribandit": [
     "Don Thousand"
   ],
@@ -1401,6 +1326,9 @@ export const challengeSources: Record<string, string[]> = {
     "Soulburner"
   ],
   "Laval Cannon": [
+    "Soulburner"
+  ],
+  "Laval Coatl": [
     "Soulburner"
   ],
   "Laval Forest Sprite": [
@@ -1419,6 +1347,9 @@ export const challengeSources: Record<string, string[]> = {
   "Laval Miller": [
     "Soulburner"
   ],
+  "Laval Phlogis": [
+    "Soulburner"
+  ],
   "Laval Stennon": [
     "Jack Atlas",
     "Soulburner"
@@ -1429,6 +1360,9 @@ export const challengeSources: Record<string, string[]> = {
   "Laval Volcano Handmaiden": [
     "Soulburner"
   ],
+  "Lector Pendulum, the Dracoverlord": [
+    "Celina"
+  ],
   "Left Arm of the Forbidden One": [
     "Marcel Bonaparte",
     "Seeker"
@@ -1436,9 +1370,6 @@ export const challengeSources: Record<string, string[]> = {
   "Left Leg of the Forbidden One": [
     "Marcel Bonaparte",
     "Seeker"
-  ],
-  "Legendary Atlantean Tridon": [
-    "Nash"
   ],
   "Legendary Secret of the Six Samurai": [
     "Ghost Gal"
@@ -1481,6 +1412,9 @@ export const challengeSources: Record<string, string[]> = {
   "Lumina, Lightsworn Summoner": [
     "Yubel"
   ],
+  "Luster Pendulum, the Dracoslayer": [
+    "Celina"
+  ],
   "Lyla, Lightsworn Sorceress": [
     "Quattro",
     "Spectre",
@@ -1505,9 +1439,6 @@ export const challengeSources: Record<string, string[]> = {
     "Maximillion Pegasus"
   ],
   "Madolche Magileine": [
-    "Maximillion Pegasus"
-  ],
-  "Madolche Marmalmaide": [
     "Maximillion Pegasus"
   ],
   "Madolche Messengelato": [
@@ -1545,9 +1476,6 @@ export const challengeSources: Record<string, string[]> = {
     "The Gore (S2)",
     "Yami Bakura"
   ],
-  "Magical Meltdown": [
-    "Yuri"
-  ],
   "Magician of Faith": [
     "Chazz Princeton",
     "Yami Yugi",
@@ -1579,9 +1507,6 @@ export const challengeSources: Record<string, string[]> = {
     "Tea Gardner"
   ],
   "Mermail Abyssgunde": [
-    "Reginald Kastle"
-  ],
-  "Mermail Abysshilde": [
     "Reginald Kastle"
   ],
   "Mermail Abyssleed": [
@@ -1696,6 +1621,9 @@ export const challengeSources: Record<string, string[]> = {
   "Mist Valley Thunderbird": [
     "Nelson Andrews"
   ],
+  "Mithra the Thunder Vassal": [
+    "Sylvio Sawatari"
+  ],
   "Monster Reborn": [
     "Blue Angel",
     "Bohman",
@@ -1716,9 +1644,6 @@ export const challengeSources: Record<string, string[]> = {
     "Rio Kastle",
     "The Gore"
   ],
-  "Musto, Oracle of Gusto": [
-    "Halldor"
-  ],
   "Mystic Tomato": [
     "PaniK",
     "Sora Perse",
@@ -1729,90 +1654,6 @@ export const challengeSources: Record<string, string[]> = {
     "Andre",
     "Playmaker",
     "Yuya Sakaki"
-  ],
-  "Mystical Space Typhoon": [
-    "Alexis Rhodes",
-    "Alister",
-    "Alito",
-    "Anna Kaboom",
-    "Antinomy",
-    "Aporia",
-    "Arkana",
-    "Aster Phoenix",
-    "Astral",
-    "Aura Sentia",
-    "Axel Brodie",
-    "Bandit Keith",
-    "Bastion Misawa",
-    "Blue Angel",
-    "Bolt Tanner",
-    "Bonz",
-    "Breo",
-    "Bronk Stone",
-    "Camula",
-    "Carly Carmine",
-    "Cathy Katherine",
-    "Crow Hogan",
-    "Dartz",
-    "Dennis McField",
-    "Devack",
-    "Dipper O'rion",
-    "Don Thousand",
-    "Dragan",
-    "Dumon",
-    "Girag",
-    "Gong Strong",
-    "Greiger",
-    "Hunter Pace",
-    "Jesse Anderson",
-    "Jim Crocodile Cook",
-    "Joey Wheeler",
-    "Julia Krystal",
-    "Kagemaru",
-    "Kalin Kessler",
-    "Kite Tenjo",
-    "Lightning",
-    "Mai Valentine",
-    "Mako Tsunami",
-    "Maximillion Pegasus",
-    "Misty Tredwell",
-    "Mizar",
-    "Nash",
-    "Nelson Andrews",
-    "Nightshroud",
-    "Nistro",
-    "Number 96",
-    "Odion",
-    "Playmaker",
-    "Primo",
-    "Quattro",
-    "Quinton",
-    "Ray Shadows",
-    "Reginald Kastle",
-    "Rex Raptor",
-    "Rio Kastle",
-    "Roman Goodwin",
-    "Sartorius Kumar",
-    "Sayer",
-    "Sherry LeBlanc",
-    "Sora Perse",
-    "Strings",
-    "Syrus Truesdale",
-    "Titan",
-    "Trey",
-    "Tyranno Hassleberry",
-    "Valon",
-    "Vector",
-    "Vetrix",
-    "Weevil Underwood",
-    "Yami Yugi",
-    "Yubel",
-    "Yusei Fudo",
-    "Yusho Sakaki",
-    "Yuya Sakaki",
-    "ZEXAL",
-    "Zane Truesdale",
-    "Zuzu Boyle"
   ],
   "Naturia Bamboo Shoot": [
     "Ray Shadows"
@@ -1957,13 +1798,16 @@ export const challengeSources: Record<string, string[]> = {
   "Ojama Trio": [
     "Flip Turner"
   ],
-  "Omega Summon": [
-    "Yuri"
-  ],
   "Onslaught of the Fire Kings": [
     "Dr. Faker",
     "Hunter Pace",
     "Nistro"
+  ],
+  "Overlay Regen": [
+    "Alito"
+  ],
+  "Palace of the Elemental Lords": [
+    "Bohman"
   ],
   "Pendulum Call": [
     "Blue Gal"
@@ -1979,11 +1823,6 @@ export const challengeSources: Record<string, string[]> = {
     "Jaden Yuki",
     "Yusei Fudo",
     "Zone"
-  ],
-  "Pilica, Descendant of Gusto": [
-    "Halldor",
-    "Nelson Andrews",
-    "Yugo"
   ],
   "Polymerization": [
     "Arkana",
@@ -2026,6 +1865,10 @@ export const challengeSources: Record<string, string[]> = {
   ],
   "Power Tool Mecha Dragon": [
     "Leo"
+  ],
+  "Preparation of Rites": [
+    "Ai",
+    "Vetrix"
   ],
   "Psychic Commander": [
     "Sayer"
@@ -2119,6 +1962,10 @@ export const challengeSources: Record<string, string[]> = {
     "Rin",
     "Titan"
   ],
+  "Rank-Up-Magic Barian's Force": [
+    "Astral",
+    "Dumon"
+  ],
   "Red Dragon Archfiend": [
     "Jack Atlas"
   ],
@@ -2133,10 +1980,38 @@ export const challengeSources: Record<string, string[]> = {
   "Reeze, Whirlwind of Gusto": [
     "Halldor"
   ],
+  "Reinforcement of the Army": [
+    "Akiza Izinski",
+    "Alito",
+    "Arkana",
+    "Bandit Keith",
+    "Bastion Misawa",
+    "Bohman",
+    "Dennis McField",
+    "Ghost Gal",
+    "Greiger",
+    "Jaden Yuki",
+    "Kagemaru",
+    "Knight of Hanoi",
+    "Moon Shadow",
+    "Number 96",
+    "Officer 227",
+    "Rin",
+    "Sartorius Kumar",
+    "Sherry LeBlanc",
+    "Tania",
+    "Testu Trudge",
+    "Windy",
+    "Yuto",
+    "ZEXAL"
+  ],
   "Rekindling": [
     "Jack Atlas",
     "Soulburner",
     "Tyranno Hassleberry"
+  ],
+  "Release from Stone": [
+    "Jim Crocodile Cook"
   ],
   "Rescue Rabbit": [
     "Amnael",
@@ -2213,6 +2088,13 @@ export const challengeSources: Record<string, string[]> = {
   "Saber Vault": [
     "Kit Blade"
   ],
+  "Salvage": [
+    "Adrian Gecko",
+    "Alexis Rhodes",
+    "Blue Maiden",
+    "Mako Tsunami",
+    "Nash"
+  ],
   "Scarm, Malebranche of the Burning Abyss": [
     "Kite Tenjo"
   ],
@@ -2224,6 +2106,9 @@ export const challengeSources: Record<string, string[]> = {
     "Bandit Keith"
   ],
   "Scrap Dragon": [
+    "Bandit Keith"
+  ],
+  "Scrap Factory": [
     "Bandit Keith"
   ],
   "Scrap Golem": [
@@ -2270,18 +2155,6 @@ export const challengeSources: Record<string, string[]> = {
   ],
   "Shaddoll Hedgehog": [
     "Quattro"
-  ],
-  "Shaddoll Hound": [
-    "Quattro"
-  ],
-  "Shaddoll Squamata": [
-    "Quattro"
-  ],
-  "Shaddoll Zefracore": [
-    "Declan Akaba"
-  ],
-  "Shaddoll Zefranaga": [
-    "Declan Akaba"
   ],
   "Shien's Smoke Signal": [
     "Testu Trudge"
@@ -2331,6 +2204,9 @@ export const challengeSources: Record<string, string[]> = {
   ],
   "Silent Magician LV8": [
     "Chazz Princeton"
+  ],
+  "Silent Paladin": [
+    "Knight of Hanoi"
   ],
   "Silent Sword Slash": [
     "Knight of Hanoi"
@@ -2404,26 +2280,6 @@ export const challengeSources: Record<string, string[]> = {
   "Solar Recharge": [
     "Yubel"
   ],
-  "Solemn Judgment": [
-    "Varis (S2)",
-    "Yami Bakura"
-  ],
-  "Solemn Strike": [
-    "Akira Zaizen",
-    "Blue Angel",
-    "Lulu",
-    "Officer 227",
-    "Varis (S2)"
-  ],
-  "Solemn Warning": [
-    "Adrian Gecko",
-    "Breo",
-    "Julia Krystal",
-    "Odion",
-    "Ray Shadows",
-    "Strings",
-    "Varis (S2)"
-  ],
   "Solemn Wishes": [
     "Dartz"
   ],
@@ -2456,6 +2312,13 @@ export const challengeSources: Record<string, string[]> = {
   "Speedroid Tri-Eyed Dice": [
     "Yugo"
   ],
+  "Spellbook of Power": [
+    "Carly Carmine",
+    "Ishizu Ishtar"
+  ],
+  "Spellbook of Secrets": [
+    "Ishizu Ishtar"
+  ],
   "Spiritual Beast Apelio": [
     "Breo"
   ],
@@ -2467,6 +2330,9 @@ export const challengeSources: Record<string, string[]> = {
   ],
   "Spore": [
     "Dextra"
+  ],
+  "SPYRAL Super Agent": [
+    "The Shepherd"
   ],
   "Stardust Dragon": [
     "Declan Akaba",
@@ -2555,6 +2421,15 @@ export const challengeSources: Record<string, string[]> = {
     "Andre",
     "Playmaker"
   ],
+  "The Agent of Miracles - Jupiter": [
+    "Tea Gardner"
+  ],
+  "The Agent of Mystery - Earth": [
+    "Tea Gardner"
+  ],
+  "The Dark Creator": [
+    "Titan"
+  ],
   "The Fabled Catsith": [
     "Bolt Tanner"
   ],
@@ -2619,6 +2494,9 @@ export const challengeSources: Record<string, string[]> = {
   "Tri-Wight": [
     "Playmaker"
   ],
+  "Triamid Sphinx": [
+    "The Sledgehammer"
+  ],
   "Trickstar Candina": [
     "Blue Angel"
   ],
@@ -2640,19 +2518,6 @@ export const challengeSources: Record<string, string[]> = {
   "Trickstar Reincarnation": [
     "Blue Angel"
   ],
-  "Twin Twisters": [
-    "Alexis Rhodes",
-    "Bohman",
-    "Crow Hogan",
-    "Dennis McField",
-    "Kite Tenjo",
-    "Obelisk Force",
-    "Officer 227",
-    "Soulburner",
-    "Spectre",
-    "Windy",
-    "Yugi Muto"
-  ],
   "Uni-Zombie": [
     "Chojiro Tokumatsu"
   ],
@@ -2669,8 +2534,14 @@ export const challengeSources: Record<string, string[]> = {
     "Yami Yugi",
     "Yusho Sakaki"
   ],
+  "Utopia Buster": [
+    "Astral"
+  ],
   "Valkyrion the Magna Warrior": [
     "Obelisk Force"
+  ],
+  "Vector Pendulum, the Dracoverlord": [
+    "Celina"
   ],
   "Verdant Sanctuary": [
     "Akira Zaizen",
@@ -2680,6 +2551,12 @@ export const challengeSources: Record<string, string[]> = {
   ],
   "Virgil, Rock Star of the Burning Abyss": [
     "Kite Tenjo"
+  ],
+  "Volcanic Counter": [
+    "Axel Brodie"
+  ],
+  "Volcanic Doomfire": [
+    "Axel Brodie"
   ],
   "Volcanic Rocket": [
     "Axel Brodie"
@@ -2697,9 +2574,6 @@ export const challengeSources: Record<string, string[]> = {
   ],
   "Wetlands": [
     "Strings"
-  ],
-  "Whirlwind of Gusto": [
-    "Halldor"
   ],
   "Wightmare": [
     "Yugi Muto"
@@ -2729,9 +2603,6 @@ export const challengeSources: Record<string, string[]> = {
     "Cathy Katherine",
     "Girag"
   ],
-  "Wind-Up Knight": [
-    "Cathy Katherine"
-  ],
   "Wind-Up Magician": [
     "Cathy Katherine"
   ],
@@ -2754,15 +2625,12 @@ export const challengeSources: Record<string, string[]> = {
   "Winda, Priestess of Gusto": [
     "Halldor"
   ],
-  "Windaar, Sage of Gusto": [
-    "Halldor"
+  "Wizard Buster Destruction Sword": [
+    "Alister"
   ],
   "Wonder Wand": [
     "Yami Yugi",
     "Yusho Sakaki"
-  ],
-  "World Legacy in Shadow": [
-    "Akira Zaizen"
   ],
   "Wulf, Lightsworn Beast": [
     "Yubel"
@@ -2834,17 +2702,8 @@ export const challengeSources: Record<string, string[]> = {
   "Zefraniu, Secret of the Yang Zing": [
     "Declan Akaba"
   ],
-  "Zefraxa, Flame Beast of the Nekroz": [
-    "Declan Akaba"
-  ],
   "Zefraxi, Treasure of the Yang Zing": [
     "Declan Akaba"
-  ],
-  "Zenmailfunction": [
-    "Cathy Katherine"
-  ],
-  "Zenmailstrom": [
-    "Cathy Katherine"
   ],
   "Zombie Master": [
     "Camula",
@@ -2855,6 +2714,7 @@ export const challengeSources: Record<string, string[]> = {
 export function getChallengeSources(card: string): string[] | undefined {
   return challengeSources[card];
 }
+
 import type { CardDuelAcquisition } from "../types";
 import { cardAcquisitions } from "./yugioh-card-acquisition";
 

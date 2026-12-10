@@ -59,10 +59,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Cathy Katherine Booster Pack",
     "packUnlock": "Go with the Flow"
   },
-  "A-Assault Core": {
-    "pack": "Seto Kaiba Booster Pack",
-    "packUnlock": "A Duel of Tears"
-  },
   "A.I. Love Fusion": {
     "pack": "Ai Booster Pack",
     "packUnlock": "Ai’s Conundrum"
@@ -147,18 +143,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Declan Akaba Booster Pack",
     "packUnlock": "Crow’s Crew"
   },
-  "Abyss Actors' Curtain Call": {
-    "pack": "Declan Akaba Booster Pack",
-    "packUnlock": "Crow’s Crew"
-  },
-  "Abyss Playhouse - Fantastic Theater": {
-    "pack": "Declan Akaba Booster Pack",
-    "packUnlock": "Crow’s Crew"
-  },
-  "Abyss Prop - Wild Wagon": {
-    "pack": "Declan Akaba Booster Pack",
-    "packUnlock": "Crow’s Crew"
-  },
   "Abyss Script - Abysstainment": {
     "pack": "Declan Akaba Booster Pack",
     "packUnlock": "Crow’s Crew"
@@ -167,19 +151,7 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Declan Akaba Booster Pack",
     "packUnlock": "Crow’s Crew"
   },
-  "Abyss Script - Fire Dragon's Lair": {
-    "pack": "Declan Akaba Booster Pack",
-    "packUnlock": "Crow’s Crew"
-  },
   "Abyss Script - Opening Ceremony": {
-    "pack": "Declan Akaba Booster Pack",
-    "packUnlock": "Crow’s Crew"
-  },
-  "Abyss Script - Rise of the Abyss King": {
-    "pack": "Declan Akaba Booster Pack",
-    "packUnlock": "Crow’s Crew"
-  },
-  "Abyss Script - Romantic Terror": {
     "pack": "Declan Akaba Booster Pack",
     "packUnlock": "Crow’s Crew"
   },
@@ -225,18 +197,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Ai Booster Pack",
     "packUnlock": "Ai’s Conundrum"
   },
-  "Acid Trap Hole": {
-    "pack": "Shay Booster Pack",
-    "packUnlock": "Obelisk Assault"
-  },
-  "Acrobatic Magician": {
-    "pack": "Yuya Sakaki Booster Pack",
-    "packUnlock": "Friendship Finale"
-  },
-  "Adhesion Trap Hole": {
-    "pack": "Shay Booster Pack",
-    "packUnlock": "Obelisk Assault"
-  },
   "Advanced Dark": {
     "pack": "Jesse Anderson Booster Pack",
     "packUnlock": "A Reason to Win"
@@ -246,13 +206,17 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "packUnlock": "PaniK Attack",
     "campaign": "Fighting for a Friend"
   },
+  "Aegis of Gaia": {
+    "pack": "Grandpa Muto Booster Pack",
+    "packUnlock": "The Heart of the Cards"
+  },
   "Against the Wind": {
     "pack": "Crow Booster Pack",
     "packUnlock": "Digging Deeper"
   },
-  "Air Armor Ninja": {
-    "pack": "Shay Booster Pack",
-    "packUnlock": "Obelisk Assault"
+  "Ahrima, the Wicked Warden": {
+    "pack": "Bastion Misawa Booster Pack",
+    "packUnlock": "The Shadow Duelist"
   },
   "Aleister the Invoker": {
     "pack": "Zuzu Boyle Booster Pack",
@@ -264,13 +228,30 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "packUnlock": "Obelisk Assault",
     "challenge": "Kite Tenjo"
   },
+  "Alien Psychic": {
+    "pack": "Tetsu Trudge Booster Pack",
+    "packUnlock": "Ready, Set, Duel"
+  },
+  "Alien Skull": {
+    "pack": "Tetsu Trudge Booster Pack",
+    "packUnlock": "Ready, Set, Duel"
+  },
   "All-Eyes Phantom Dragon": {
     "pack": "Soulburner Booster Pack",
     "packUnlock": "Blue Gal’s Here!"
   },
+  "Allure of Darkness": {
+    "pack": "Jesse Anderson Booster Pack",
+    "packUnlock": "A Reason to Win",
+    "challenge": "Bonz (1)"
+  },
   "Alluring Mirror Split": {
     "pack": "Blue Angel Booster Pack",
     "packUnlock": "Once Upon a Time"
+  },
+  "Ally of Justice Thunder Armor": {
+    "pack": "Jack Atlas Booster Pack",
+    "packUnlock": "Second Round Showdown"
   },
   "Alpha The Electromagnet Warrior": {
     "pack": "Yugi Booster Pack",
@@ -383,18 +364,9 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Mai Valentine Booster Pack",
     "packUnlock": "The Ultimate Great Moth"
   },
-  "Amazoness Heirloom": {
-    "pack": "Mai Valentine Booster Pack",
-    "packUnlock": "The Ultimate Great Moth"
-  },
   "Amazoness Onslaught": {
     "pack": "Mai Valentine Booster Pack",
     "packUnlock": "The Ultimate Great Moth"
-  },
-  "Amazoness Paladin": {
-    "pack": "Mai Valentine Booster Pack",
-    "packUnlock": "The Ultimate Great Moth",
-    "challenge": "Tania"
   },
   "Amazoness Pet Liger": {
     "pack": "Mai Valentine Booster Pack",
@@ -409,19 +381,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "packUnlock": "The Ultimate Great Moth",
     "challenge": "Tania"
   },
-  "Amazoness Sage": {
-    "pack": "Mai Valentine Booster Pack",
-    "packUnlock": "The Ultimate Great Moth",
-    "challenge": "Tania"
-  },
-  "Amazoness Scouts": {
-    "pack": "Mai Valentine Booster Pack",
-    "packUnlock": "The Ultimate Great Moth"
-  },
-  "Amazoness Shamanism": {
-    "pack": "Mai Valentine Booster Pack",
-    "packUnlock": "The Ultimate Great Moth"
-  },
   "Amazoness Spellcaster": {
     "pack": "Mai Valentine Booster Pack",
     "packUnlock": "The Ultimate Great Moth"
@@ -431,11 +390,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "packUnlock": "The Ultimate Great Moth"
   },
   "Amazoness Swords Woman": {
-    "pack": "Mai Valentine Booster Pack",
-    "packUnlock": "The Ultimate Great Moth",
-    "challenge": "Tania"
-  },
-  "Amazoness Tiger": {
     "pack": "Mai Valentine Booster Pack",
     "packUnlock": "The Ultimate Great Moth",
     "challenge": "Tania"
@@ -491,30 +445,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Zuzu Boyle Booster Pack",
     "packUnlock": "A Date With Fate"
   },
-  "Ancient Gear Factory": {
-    "pack": "Zuzu Boyle Booster Pack",
-    "packUnlock": "A Date With Fate"
-  },
-  "Ancient Gear Fist": {
-    "pack": "Zuzu Boyle Booster Pack",
-    "packUnlock": "A Date With Fate"
-  },
-  "Ancient Gear Fortress": {
-    "pack": "Zuzu Boyle Booster Pack",
-    "packUnlock": "A Date With Fate"
-  },
-  "Ancient Gear Frame": {
-    "pack": "Zuzu Boyle Booster Pack",
-    "packUnlock": "A Date With Fate"
-  },
-  "Ancient Gear Fusion": {
-    "pack": "Zuzu Boyle Booster Pack",
-    "packUnlock": "A Date With Fate"
-  },
-  "Ancient Gear Gadget": {
-    "pack": "Zuzu Boyle Booster Pack",
-    "packUnlock": "A Date With Fate"
-  },
   "Ancient Gear Gadjiltron Dragon": {
     "pack": "Zuzu Boyle Booster Pack",
     "packUnlock": "A Date With Fate",
@@ -551,10 +481,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Zuzu Boyle Booster Pack",
     "packUnlock": "A Date With Fate"
   },
-  "Ancient Sorcerer": {
-    "pack": "Grandpa Muto Booster Pack",
-    "packUnlock": "The Heart of the Cards"
-  },
   "Andro Sphinx": {
     "pack": "Yugi Booster Pack",
     "packUnlock": "Duel Identity"
@@ -562,10 +488,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
   "Anesthrokket Dragon": {
     "pack": "Playmaker Booster Pack",
     "packUnlock": "My Name is Playmaker"
-  },
-  "Apparition": {
-    "pack": "Soulburner Booster Pack",
-    "packUnlock": "Blue Gal’s Here!"
   },
   "Apple Magician Girl": {
     "pack": "Yugi Booster Pack",
@@ -575,14 +497,9 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Yugi Booster Pack",
     "packUnlock": "Duel Identity"
   },
-  "Apprentice Magician": {
-    "pack": "Yugi Booster Pack",
-    "packUnlock": "Duel Identity",
-    "challenge": "Yami Yugi"
-  },
-  "Aqua Armor Ninja": {
-    "pack": "Shay Booster Pack",
-    "packUnlock": "Obelisk Assault"
+  "Aqua Jet": {
+    "pack": "Shark Booster Pack",
+    "packUnlock": "Rockin’ and Rollin’"
   },
   "Aqua Spirit": {
     "pack": "Bastion Misawa Booster Pack",
@@ -617,10 +534,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "packUnlock": "Formula for Success"
   },
   "Arcana Force VI - The Lovers": {
-    "pack": "Chazz Princeton Booster Pack",
-    "packUnlock": "Formula for Success"
-  },
-  "Arcana Force VII - The Chariot": {
     "pack": "Chazz Princeton Booster Pack",
     "packUnlock": "Formula for Success"
   },
@@ -669,27 +582,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "packUnlock": "The Next King of Games",
     "challenge": "Kalin Kessler"
   },
-  "Archfiend Interceptor": {
-    "pack": "Alexis Rhodes Booster Pack",
-    "packUnlock": "The Next King of Games"
-  },
-  "Archfiend Mirror": {
-    "pack": "Grandpa Muto Booster Pack",
-    "packUnlock": "The Heart of the Cards"
-  },
-  "Archfiend of Gilfer": {
-    "pack": "Yugi Booster Pack",
-    "packUnlock": "Duel Identity",
-    "campaign": "The Final Duel · Yami"
-  },
-  "Archfiend Palabyrinth": {
-    "pack": "Alexis Rhodes Booster Pack",
-    "packUnlock": "The Next King of Games"
-  },
-  "Archfiend Soldier": {
-    "pack": "Alexis Rhodes Booster Pack",
-    "packUnlock": "The Next King of Games"
-  },
   "Archfiend's Awakening": {
     "pack": "Blue Angel Booster Pack",
     "packUnlock": "Once Upon a Time"
@@ -702,6 +594,10 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Yugi Booster Pack",
     "packUnlock": "Duel Identity",
     "challenge": "Rafael (2)"
+  },
+  "Armed Changer": {
+    "pack": "Chazz Princeton Booster Pack",
+    "packUnlock": "Formula for Success"
   },
   "Armed Dragon LV10": {
     "pack": "Chazz Princeton Booster Pack",
@@ -727,14 +623,14 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Shay Booster Pack",
     "packUnlock": "Obelisk Assault"
   },
+  "Armed Protector Dragon": {
+    "pack": "Kite Tenjo Booster Pack",
+    "packUnlock": "Double Jeopardy"
+  },
   "Armor Blast": {
     "pack": "Kite Tenjo Booster Pack",
     "packUnlock": "Double Jeopardy",
     "challenge": "Vector"
-  },
-  "Armor Ninjitsu Art of Freezing": {
-    "pack": "Shay Booster Pack",
-    "packUnlock": "Obelisk Assault"
   },
   "Armor Ninjitsu Art of Rust Mist": {
     "pack": "Shay Booster Pack",
@@ -827,10 +723,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "packUnlock": "Rockin’ and Rollin’",
     "challenge": "Nash"
   },
-  "Atlantean Pikeman": {
-    "pack": "Shark Booster Pack",
-    "packUnlock": "Rockin’ and Rollin’"
-  },
   "Attack Reflector Unit": {
     "pack": "Syrus Truesdale Booster Pack",
     "packUnlock": "Field of Screams"
@@ -846,10 +738,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
   "Autorokket Dragon": {
     "pack": "Playmaker Booster Pack",
     "packUnlock": "My Name is Playmaker"
-  },
-  "Avatar of The Pot": {
-    "pack": "Grandpa Muto Booster Pack",
-    "packUnlock": "The Heart of the Cards"
   },
   "Avida, Rebuilder of Worlds": {
     "pack": "Varis Booster Pack",
@@ -880,6 +768,14 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Crow Booster Pack",
     "packUnlock": "Digging Deeper"
   },
+  "Basic Insect": {
+    "pack": "Mai Valentine Booster Pack",
+    "packUnlock": "The Ultimate Great Moth"
+  },
+  "Basilius, Familiar of the Evil Eye": {
+    "pack": "Ai Booster Pack",
+    "packUnlock": "Ai’s Conundrum"
+  },
   "Baxia, Brightness of the Yang Zing": {
     "pack": "Jack Atlas Booster Pack",
     "packUnlock": "Second Round Showdown",
@@ -901,6 +797,10 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
   "Beckoned by the World Chalice": {
     "pack": "Playmaker Booster Pack",
     "packUnlock": "My Name is Playmaker"
+  },
+  "Beckoning Light": {
+    "pack": "Bakura Booster Pack",
+    "packUnlock": "Attack from the Deep"
   },
   "Beelze Frog": {
     "pack": "Bastion Misawa Booster Pack",
@@ -929,10 +829,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Yugi Booster Pack",
     "packUnlock": "Duel Identity"
   },
-  "Berserker Crush": {
-    "pack": "Jaden Yuki Booster Pack",
-    "packUnlock": "Magna Chum Laude"
-  },
   "Berserkion the Electromagna Warrior": {
     "pack": "Yugi Booster Pack",
     "packUnlock": "Duel Identity"
@@ -951,6 +847,10 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Jack Atlas Booster Pack",
     "packUnlock": "Second Round Showdown",
     "challenge": "Rex Goodwin"
+  },
+  "Big Insect": {
+    "pack": "Mai Valentine Booster Pack",
+    "packUnlock": "The Ultimate Great Moth"
   },
   "Bingo Machine, Go!!!": {
     "pack": "Seto Kaiba Booster Pack",
@@ -971,18 +871,9 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "packUnlock": "Second Round Showdown",
     "challenge": "Rex Goodwin"
   },
-  "Black Dragon Ninja": {
-    "pack": "Shay Booster Pack",
-    "packUnlock": "Obelisk Assault"
-  },
   "Black Dragon's Chick": {
     "pack": "Joey Wheeler Booster Pack",
     "packUnlock": "PaniK Attack"
-  },
-  "Black Fang Magician": {
-    "pack": "Yuya Sakaki Booster Pack",
-    "packUnlock": "Friendship Finale",
-    "challenge": "Yuya Sakaki"
   },
   "Black Feather Beacon": {
     "pack": "Crow Booster Pack",
@@ -1067,30 +958,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Crow Booster Pack",
     "packUnlock": "Digging Deeper"
   },
-  "Black-Winged Strafe": {
-    "pack": "Crow Booster Pack",
-    "packUnlock": "Digging Deeper"
-  },
-  "Blackback": {
-    "pack": "Crow Booster Pack",
-    "packUnlock": "Digging Deeper"
-  },
-  "Blackbird Close": {
-    "pack": "Crow Booster Pack",
-    "packUnlock": "Digging Deeper"
-  },
-  "Blackboost": {
-    "pack": "Crow Booster Pack",
-    "packUnlock": "Digging Deeper"
-  },
-  "Blackwing - Abrolhos the Megaquake": {
-    "pack": "Crow Booster Pack",
-    "packUnlock": "Digging Deeper"
-  },
-  "Blackwing - Aurora the Northern Lights": {
-    "pack": "Crow Booster Pack",
-    "packUnlock": "Digging Deeper"
-  },
   "Blackwing - Auster the South Wind": {
     "pack": "Crow Booster Pack",
     "packUnlock": "Digging Deeper"
@@ -1141,11 +1008,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Seto Kaiba Booster Pack",
     "packUnlock": "A Duel of Tears"
   },
-  "Blaze Accelerator": {
-    "pack": "Syrus Truesdale Booster Pack",
-    "packUnlock": "Field of Screams",
-    "challenge": "Axel Brodie"
-  },
   "Blaze Accelerator Reload": {
     "pack": "Syrus Truesdale Booster Pack",
     "packUnlock": "Field of Screams",
@@ -1160,40 +1022,23 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "packUnlock": "Welcome to the Fortune Cup",
     "challenge": "Halldor"
   },
-  "Blizzed, Defender of the Ice Barrier": {
-    "pack": "Tetsu Trudge Booster Pack",
-    "packUnlock": "Ready, Set, Duel",
-    "challenge": "Alexis Rhodes"
-  },
   "Blooming of the Darkest Rose": {
     "pack": "Varis Booster Pack",
     "packUnlock": "Anything to Win"
   },
-  "Blue Dragon Ninja": {
-    "pack": "Shay Booster Pack",
-    "packUnlock": "Obelisk Assault"
-  },
   "Blue Rose Dragon": {
     "pack": "Akiza Izinski Booster Pack",
     "packUnlock": "Welcome to the Fortune Cup"
+  },
+  "Blue Thunder T-45": {
+    "pack": "Jack Atlas Booster Pack",
+    "packUnlock": "Second Round Showdown"
   },
   "Blue-Eyes Alternative White Dragon": {
     "pack": "Seto Kaiba Booster Pack",
     "packUnlock": "A Duel of Tears"
   },
   "Blue-Eyes Chaos Dragon": {
-    "pack": "Seto Kaiba Booster Pack",
-    "packUnlock": "A Duel of Tears"
-  },
-  "Blue-Eyes Chaos MAX Dragon": {
-    "pack": "Seto Kaiba Booster Pack",
-    "packUnlock": "A Duel of Tears"
-  },
-  "Blue-Eyes Shining Dragon": {
-    "pack": "Seto Kaiba Booster Pack",
-    "packUnlock": "A Duel of Tears"
-  },
-  "Blue-Eyes Solid Dragon": {
     "pack": "Seto Kaiba Booster Pack",
     "packUnlock": "A Duel of Tears"
   },
@@ -1210,10 +1055,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Blue Angel Booster Pack",
     "packUnlock": "Once Upon a Time"
   },
-  "Book of Eclipse": {
-    "pack": "Yuya Sakaki Booster Pack",
-    "packUnlock": "Friendship Finale"
-  },
   "Book of Life": {
     "pack": "Bastion Misawa Booster Pack",
     "packUnlock": "The Shadow Duelist",
@@ -1224,18 +1065,13 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "packUnlock": "Friendship Finale",
     "challenge": "Ishizu (1)"
   },
-  "Book of Secret Arts": {
-    "pack": "Mai Valentine Booster Pack",
-    "packUnlock": "The Ultimate Great Moth",
-    "campaign": "The Final Duel · Yami"
-  },
-  "Book of Taiyou": {
-    "pack": "Yuya Sakaki Booster Pack",
-    "packUnlock": "Friendship Finale"
-  },
   "Boot Sector Launch": {
     "pack": "Playmaker Booster Pack",
     "packUnlock": "My Name is Playmaker"
+  },
+  "Boot-Up Soldier - Dread Dynamo": {
+    "pack": "Yugi Booster Pack",
+    "packUnlock": "Duel Identity"
   },
   "Borrel Cooling": {
     "pack": "Playmaker Booster Pack",
@@ -1272,15 +1108,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
   "Borrelsword Dragon": {
     "pack": "Playmaker Booster Pack",
     "packUnlock": "My Name is Playmaker"
-  },
-  "Bottomless Trap Hole": {
-    "pack": "Shay Booster Pack",
-    "packUnlock": "Obelisk Assault",
-    "challenge": "Arkana (1)"
-  },
-  "Break Off Trap Hole": {
-    "pack": "Shay Booster Pack",
-    "packUnlock": "Obelisk Assault"
   },
   "Breakthrough!": {
     "pack": "Tetsu Trudge Booster Pack",
@@ -1347,27 +1174,10 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "packUnlock": "Go with the Flow",
     "challenge": "Nistro"
   },
-  "Brotherhood of the Fire Fist - Rhino": {
-    "pack": "Cathy Katherine Booster Pack",
-    "packUnlock": "Go with the Flow"
-  },
   "Brotherhood of the Fire Fist - Rooster": {
     "pack": "Cathy Katherine Booster Pack",
     "packUnlock": "Go with the Flow",
     "challenge": "Nistro"
-  },
-  "Brotherhood of the Fire Fist - Snake": {
-    "pack": "Cathy Katherine Booster Pack",
-    "packUnlock": "Go with the Flow"
-  },
-  "Brotherhood of the Fire Fist - Spirit": {
-    "pack": "Cathy Katherine Booster Pack",
-    "packUnlock": "Go with the Flow",
-    "challenge": "Nistro"
-  },
-  "Brotherhood of the Fire Fist - Swallow": {
-    "pack": "Cathy Katherine Booster Pack",
-    "packUnlock": "Go with the Flow"
   },
   "Brotherhood of the Fire Fist - Tiger King": {
     "pack": "Cathy Katherine Booster Pack",
@@ -1387,10 +1197,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Bastion Misawa Booster Pack",
     "packUnlock": "The Shadow Duelist",
     "challenge": "Lester"
-  },
-  "Bubble Barrier": {
-    "pack": "Yuya Sakaki Booster Pack",
-    "packUnlock": "Friendship Finale"
   },
   "Bubble Blaster": {
     "pack": "Jaden Yuki Booster Pack",
@@ -1457,19 +1263,10 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Cathy Katherine Booster Pack",
     "packUnlock": "Go with the Flow"
   },
-  "Bujingi Centipede": {
-    "pack": "Cathy Katherine Booster Pack",
-    "packUnlock": "Go with the Flow",
-    "challenge": "ZEXAL 3"
-  },
   "Bujingi Crane": {
     "pack": "Cathy Katherine Booster Pack",
     "packUnlock": "Go with the Flow",
     "challenge": "ZEXAL 3"
-  },
-  "Bujingi Crow": {
-    "pack": "Cathy Katherine Booster Pack",
-    "packUnlock": "Go with the Flow"
   },
   "Bujingi Hare": {
     "pack": "Cathy Katherine Booster Pack",
@@ -1495,6 +1292,10 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Crow Booster Pack",
     "packUnlock": "Digging Deeper"
   },
+  "Burning Skull Head": {
+    "pack": "Gong Strong Booster Pack",
+    "packUnlock": "Swing Into Action"
+  },
   "Burst Return": {
     "pack": "Jaden Yuki Booster Pack",
     "packUnlock": "Magna Chum Laude"
@@ -1518,6 +1319,10 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "packUnlock": "Duel Identity",
     "challenge": "Alister (3)"
   },
+  "Buster Blaster": {
+    "pack": "Yusei Fudo Booster Pack",
+    "packUnlock": "A Score to Settle"
+  },
   "Buster Dragon": {
     "pack": "Yugi Booster Pack",
     "packUnlock": "Duel Identity",
@@ -1531,10 +1336,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Yugi Booster Pack",
     "packUnlock": "Duel Identity",
     "challenge": "Alister (3)"
-  },
-  "C-Crush Wyvern": {
-    "pack": "Seto Kaiba Booster Pack",
-    "packUnlock": "A Duel of Tears"
   },
   "Caam, Serenity of Gusto": {
     "pack": "Akiza Izinski Booster Pack",
@@ -1550,11 +1351,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "packUnlock": "Obelisk Assault",
     "challenge": "Kite Tenjo"
   },
-  "Call of the Atlanteans": {
-    "pack": "Shark Booster Pack",
-    "packUnlock": "Rockin’ and Rollin’",
-    "challenge": "Nash"
-  },
   "Call of the Haunted": {
     "pack": "Bakura Booster Pack",
     "packUnlock": "Attack from the Deep",
@@ -1568,10 +1364,9 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Mai Valentine Booster Pack",
     "packUnlock": "The Ultimate Great Moth"
   },
-  "Caravan of the Ice Barrier": {
-    "pack": "Tetsu Trudge Booster Pack",
-    "packUnlock": "Ready, Set, Duel",
-    "challenge": "Alexis Rhodes"
+  "Card Guard": {
+    "pack": "Jack Atlas Booster Pack",
+    "packUnlock": "Second Round Showdown"
   },
   "Card of Sanctity": {
     "pack": "Chazz Princeton Booster Pack",
@@ -1586,14 +1381,14 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Syrus Truesdale Booster Pack",
     "packUnlock": "Field of Screams"
   },
+  "Catoblepas, Familiar of the Evil Eye": {
+    "pack": "Ai Booster Pack",
+    "packUnlock": "Ai’s Conundrum"
+  },
   "Celestia, Lightsworn Angel": {
     "pack": "Akiza Izinski Booster Pack",
     "packUnlock": "Welcome to the Fortune Cup",
     "challenge": "Yubel"
-  },
-  "Celtic Guard of Noble Arms": {
-    "pack": "Yugi Booster Pack",
-    "packUnlock": "Duel Identity"
   },
   "Celtic Guardian": {
     "pack": "Yugi Booster Pack",
@@ -1607,13 +1402,9 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Bastion Misawa Booster Pack",
     "packUnlock": "The Shadow Duelist"
   },
-  "Chain Hole": {
-    "pack": "Blue Angel Booster Pack",
-    "packUnlock": "Once Upon a Time"
-  },
-  "Chamberlain of the Six Samurai": {
-    "pack": "Tetsu Trudge Booster Pack",
-    "packUnlock": "Ready, Set, Duel"
+  "Chainsaw Insect": {
+    "pack": "Mai Valentine Booster Pack",
+    "packUnlock": "The Ultimate Great Moth"
   },
   "Change of Hero - Reflector Ray": {
     "pack": "Jaden Yuki Booster Pack",
@@ -1643,7 +1434,7 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Yugi Booster Pack",
     "packUnlock": "Duel Identity"
   },
-  "Chaos Greed": {
+  "Chaos End": {
     "pack": "Chazz Princeton Booster Pack",
     "packUnlock": "Formula for Success"
   },
@@ -1691,6 +1482,14 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "packUnlock": "Friendship Finale",
     "challenge": "Yuya Sakaki"
   },
+  "Chronomaly Crystal Skull": {
+    "pack": "Quinton Booster Pack",
+    "packUnlock": "Feline Frenzy"
+  },
+  "Chronomaly Winged Sphinx": {
+    "pack": "Quinton Booster Pack",
+    "packUnlock": "Feline Frenzy"
+  },
   "Cipher Bit": {
     "pack": "Kite Tenjo Booster Pack",
     "packUnlock": "Double Jeopardy"
@@ -1716,10 +1515,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Kite Tenjo Booster Pack",
     "packUnlock": "Double Jeopardy"
   },
-  "Cipher Wing": {
-    "pack": "Kite Tenjo Booster Pack",
-    "packUnlock": "Double Jeopardy"
-  },
   "Cir, Malebranche of the Burning Abyss": {
     "pack": "Shay Booster Pack",
     "packUnlock": "Obelisk Assault",
@@ -1729,14 +1524,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Cathy Katherine Booster Pack",
     "packUnlock": "Go with the Flow",
     "challenge": "Hunter Pace"
-  },
-  "Citadel Whale": {
-    "pack": "Mai Valentine Booster Pack",
-    "packUnlock": "The Ultimate Great Moth"
-  },
-  "Clay Charge": {
-    "pack": "Jaden Yuki Booster Pack",
-    "packUnlock": "Magna Chum Laude"
   },
   "Clear Kuriboh": {
     "pack": "Yugi Booster Pack",
@@ -1811,9 +1598,10 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Mai Valentine Booster Pack",
     "packUnlock": "The Ultimate Great Moth"
   },
-  "Codarus": {
-    "pack": "Mai Valentine Booster Pack",
-    "packUnlock": "The Ultimate Great Moth"
+  "Code A Ancient Ruins": {
+    "pack": "Tetsu Trudge Booster Pack",
+    "packUnlock": "Ready, Set, Duel",
+    "challenge": "Amnael"
   },
   "Code Generator": {
     "pack": "Ai Booster Pack",
@@ -1831,6 +1619,10 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Ai Booster Pack",
     "packUnlock": "Ai’s Conundrum"
   },
+  "Collected Power": {
+    "pack": "Joey Wheeler Booster Pack",
+    "packUnlock": "PaniK Attack"
+  },
   "Colosseum - Cage of the Gladiator Beasts": {
     "pack": "Zuzu Boyle Booster Pack",
     "packUnlock": "A Date With Fate"
@@ -1842,10 +1634,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
   "Command Performance": {
     "pack": "Yuya Sakaki Booster Pack",
     "packUnlock": "Friendship Finale"
-  },
-  "Common Soul": {
-    "pack": "Jaden Yuki Booster Pack",
-    "packUnlock": "Magna Chum Laude"
   },
   "Constellar Acubens": {
     "pack": "Shay Booster Pack",
@@ -1924,19 +1712,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "packUnlock": "Obelisk Assault",
     "challenge": "Dipper O'rion"
   },
-  "Constellar Star Cradle": {
-    "pack": "Shay Booster Pack",
-    "packUnlock": "Obelisk Assault",
-    "challenge": "Dipper O'rion"
-  },
-  "Constellar Tempest": {
-    "pack": "Shay Booster Pack",
-    "packUnlock": "Obelisk Assault"
-  },
-  "Contact Gate": {
-    "pack": "Soulburner Booster Pack",
-    "packUnlock": "Blue Gal’s Here!"
-  },
   "Contact with Gusto": {
     "pack": "Akiza Izinski Booster Pack",
     "packUnlock": "Welcome to the Fortune Cup",
@@ -1962,14 +1737,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Jesse Anderson Booster Pack",
     "packUnlock": "A Reason to Win"
   },
-  "Core Overclock": {
-    "pack": "Jesse Anderson Booster Pack",
-    "packUnlock": "A Reason to Win"
-  },
-  "Core Reinforcement": {
-    "pack": "Jesse Anderson Booster Pack",
-    "packUnlock": "A Reason to Win"
-  },
   "Core Transport Unit": {
     "pack": "Jesse Anderson Booster Pack",
     "packUnlock": "A Reason to Win"
@@ -1986,10 +1753,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
   "Creeping Darkness": {
     "pack": "Chazz Princeton Booster Pack",
     "packUnlock": "Formula for Success"
-  },
-  "Crimson Ninja": {
-    "pack": "Shay Booster Pack",
-    "packUnlock": "Obelisk Assault"
   },
   "Crimson Nova the Dark Cubic Lord": {
     "pack": "Seto Kaiba Booster Pack",
@@ -2071,11 +1834,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Playmaker Booster Pack",
     "packUnlock": "My Name is Playmaker"
   },
-  "Cryomancer of the Ice Barrier": {
-    "pack": "Tetsu Trudge Booster Pack",
-    "packUnlock": "Ready, Set, Duel",
-    "challenge": "Alexis Rhodes"
-  },
   "Crystal Abundance": {
     "pack": "Jesse Anderson Booster Pack",
     "packUnlock": "A Reason to Win"
@@ -2117,22 +1875,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "packUnlock": "A Reason to Win"
   },
   "Crystal Bond": {
-    "pack": "Jesse Anderson Booster Pack",
-    "packUnlock": "A Reason to Win"
-  },
-  "Crystal Conclave": {
-    "pack": "Jesse Anderson Booster Pack",
-    "packUnlock": "A Reason to Win"
-  },
-  "Crystal Keeper": {
-    "pack": "Jesse Anderson Booster Pack",
-    "packUnlock": "A Reason to Win"
-  },
-  "Crystal Master": {
-    "pack": "Jesse Anderson Booster Pack",
-    "packUnlock": "A Reason to Win"
-  },
-  "Crystal Pair": {
     "pack": "Jesse Anderson Booster Pack",
     "packUnlock": "A Reason to Win"
   },
@@ -2238,18 +1980,10 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Seto Kaiba Booster Pack",
     "packUnlock": "A Duel of Tears"
   },
-  "Cunning of the Six Samurai": {
-    "pack": "Tetsu Trudge Booster Pack",
-    "packUnlock": "Ready, Set, Duel"
-  },
   "Curse of Dragon": {
     "pack": "Yugi Booster Pack",
     "packUnlock": "Duel Identity",
     "campaign": "The Final Duel · Little Yugi"
-  },
-  "Curse of the Masked Beast": {
-    "pack": "Joey Wheeler Booster Pack",
-    "packUnlock": "PaniK Attack"
   },
   "Curse of the Shadow Prison": {
     "pack": "Jesse Anderson Booster Pack",
@@ -2285,14 +2019,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "packUnlock": "The Next King of Games"
   },
   "Cyber Angel Idaten": {
-    "pack": "Alexis Rhodes Booster Pack",
-    "packUnlock": "The Next King of Games"
-  },
-  "Cyber Angel Izana": {
-    "pack": "Soulburner Booster Pack",
-    "packUnlock": "Blue Gal’s Here!"
-  },
-  "Cyber Angel Natasha": {
     "pack": "Alexis Rhodes Booster Pack",
     "packUnlock": "The Next King of Games"
   },
@@ -2346,27 +2072,10 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Syrus Truesdale Booster Pack",
     "packUnlock": "Field of Screams"
   },
-  "Cyber Network": {
-    "pack": "Syrus Truesdale Booster Pack",
-    "packUnlock": "Field of Screams"
-  },
-  "Cyber Pharos": {
-    "pack": "Syrus Truesdale Booster Pack",
-    "packUnlock": "Field of Screams"
-  },
   "Cyber Repair Plant": {
     "pack": "Syrus Truesdale Booster Pack",
     "packUnlock": "Field of Screams",
     "challenge": "Zane Truesdale"
-  },
-  "Cyber Revsystem": {
-    "pack": "Syrus Truesdale Booster Pack",
-    "packUnlock": "Field of Screams"
-  },
-  "Cyber Shield": {
-    "pack": "Mai Valentine Booster Pack",
-    "packUnlock": "The Ultimate Great Moth",
-    "campaign": "A New Evil · Mai · 1 copies"
   },
   "Cyberdark Cannon": {
     "pack": "Syrus Truesdale Booster Pack",
@@ -2404,17 +2113,13 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Syrus Truesdale Booster Pack",
     "packUnlock": "Field of Screams"
   },
-  "Cyberload Fusion": {
-    "pack": "Syrus Truesdale Booster Pack",
-    "packUnlock": "Field of Screams"
+  "Cyberse Gadget": {
+    "pack": "Playmaker Booster Pack",
+    "packUnlock": "My Name is Playmaker"
   },
-  "Cybernetic Hidden Technology": {
-    "pack": "Syrus Truesdale Booster Pack",
-    "packUnlock": "Field of Screams"
-  },
-  "Cybernetic Overflow": {
-    "pack": "Syrus Truesdale Booster Pack",
-    "packUnlock": "Field of Screams"
+  "Cyberse Magician": {
+    "pack": "Playmaker Booster Pack",
+    "packUnlock": "My Name is Playmaker"
   },
   "Cyberse Synchron": {
     "pack": "Varis Booster Pack",
@@ -2427,6 +2132,10 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
   "Cycroid": {
     "pack": "Syrus Truesdale Booster Pack",
     "packUnlock": "Field of Screams"
+  },
+  "Cynet Backdoor": {
+    "pack": "Playmaker Booster Pack",
+    "packUnlock": "My Name is Playmaker"
   },
   "Cynet Codec": {
     "pack": "Ai Booster Pack",
@@ -2448,37 +2157,9 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Jaden Yuki Booster Pack",
     "packUnlock": "Magna Chum Laude"
   },
-  "D - Counter": {
-    "pack": "Jaden Yuki Booster Pack",
-    "packUnlock": "Magna Chum Laude"
-  },
-  "D - Formation": {
-    "pack": "Jaden Yuki Booster Pack",
-    "packUnlock": "Magna Chum Laude"
-  },
-  "D - Fortune": {
-    "pack": "Jaden Yuki Booster Pack",
-    "packUnlock": "Magna Chum Laude"
-  },
-  "D - Shield": {
-    "pack": "Jaden Yuki Booster Pack",
-    "packUnlock": "Magna Chum Laude"
-  },
   "D - Spirit": {
     "pack": "Jaden Yuki Booster Pack",
     "packUnlock": "Magna Chum Laude"
-  },
-  "D - Tactics": {
-    "pack": "Soulburner Booster Pack",
-    "packUnlock": "Blue Gal’s Here!"
-  },
-  "D - Time": {
-    "pack": "Jaden Yuki Booster Pack",
-    "packUnlock": "Magna Chum Laude"
-  },
-  "D.D. Trap Hole": {
-    "pack": "Shay Booster Pack",
-    "packUnlock": "Obelisk Assault"
   },
   "D/D Berfomet": {
     "pack": "Declan Akaba Booster Pack",
@@ -2528,18 +2209,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Declan Akaba Booster Pack",
     "packUnlock": "Crow’s Crew"
   },
-  "D/D Reroll": {
-    "pack": "Declan Akaba Booster Pack",
-    "packUnlock": "Crow’s Crew"
-  },
-  "D/D Savant Copernicus": {
-    "pack": "Declan Akaba Booster Pack",
-    "packUnlock": "Crow’s Crew"
-  },
-  "D/D Savant Galilei": {
-    "pack": "Declan Akaba Booster Pack",
-    "packUnlock": "Crow’s Crew"
-  },
   "D/D Savant Kepler": {
     "pack": "Declan Akaba Booster Pack",
     "packUnlock": "Crow’s Crew"
@@ -2548,19 +2217,7 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Declan Akaba Booster Pack",
     "packUnlock": "Crow’s Crew"
   },
-  "D/D Savant Nikola": {
-    "pack": "Declan Akaba Booster Pack",
-    "packUnlock": "Crow’s Crew"
-  },
-  "D/D Savant Thomas": {
-    "pack": "Declan Akaba Booster Pack",
-    "packUnlock": "Crow’s Crew"
-  },
   "D/D Swirl Slime": {
-    "pack": "Declan Akaba Booster Pack",
-    "packUnlock": "Crow’s Crew"
-  },
-  "D/D Vice Typhon": {
     "pack": "Declan Akaba Booster Pack",
     "packUnlock": "Crow’s Crew"
   },
@@ -2609,11 +2266,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "packUnlock": "Field of Screams",
     "challenge": "Gong Strong"
   },
-  "Dai-sojo of the Ice Barrier": {
-    "pack": "Tetsu Trudge Booster Pack",
-    "packUnlock": "Ready, Set, Duel",
-    "challenge": "Alexis Rhodes"
-  },
   "Daigusto Falcos": {
     "pack": "Akiza Izinski Booster Pack",
     "packUnlock": "Welcome to the Fortune Cup",
@@ -2622,10 +2274,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
   "Dakki, the Graceful Mayakashi": {
     "pack": "Jack Atlas Booster Pack",
     "packUnlock": "Second Round Showdown"
-  },
-  "Dance Princess of the Ice Barrier": {
-    "pack": "Tetsu Trudge Booster Pack",
-    "packUnlock": "Ready, Set, Duel"
   },
   "Dance Princess of the Nekroz": {
     "pack": "Alexis Rhodes Booster Pack",
@@ -2724,6 +2372,11 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Yugi Booster Pack",
     "packUnlock": "Duel Identity"
   },
+  "Dark Eruption": {
+    "pack": "Jesse Anderson Booster Pack",
+    "packUnlock": "A Reason to Win",
+    "challenge": "Vector"
+  },
   "Dark Fusion": {
     "pack": "Jaden Yuki Booster Pack",
     "packUnlock": "Magna Chum Laude"
@@ -2731,6 +2384,11 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
   "Dark Garnex the Cubic Beast": {
     "pack": "Seto Kaiba Booster Pack",
     "packUnlock": "A Duel of Tears"
+  },
+  "Dark Grepher": {
+    "pack": "Jesse Anderson Booster Pack",
+    "packUnlock": "A Reason to Win",
+    "challenge": "Joey (1)"
   },
   "Dark Hole": {
     "pack": "Grandpa Muto Booster Pack",
@@ -2758,10 +2416,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "campaign": "The Final Duel · Yami"
   },
   "Dark Magic Expanded": {
-    "pack": "Yugi Booster Pack",
-    "packUnlock": "Duel Identity"
-  },
-  "Dark Magic Inheritance": {
     "pack": "Yugi Booster Pack",
     "packUnlock": "Duel Identity"
   },
@@ -2846,10 +2500,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Chazz Princeton Booster Pack",
     "packUnlock": "Formula for Success"
   },
-  "Dark Spirit Art - Greed": {
-    "pack": "Jesse Anderson Booster Pack",
-    "packUnlock": "A Reason to Win"
-  },
   "Dark Spirit of Malice": {
     "pack": "Blue Angel Booster Pack",
     "packUnlock": "Once Upon a Time"
@@ -2866,10 +2516,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Bastion Misawa Booster Pack",
     "packUnlock": "The Shadow Duelist",
     "challenge": "Bolt Tanner"
-  },
-  "Dark World Grimoire": {
-    "pack": "Bastion Misawa Booster Pack",
-    "packUnlock": "The Shadow Duelist"
   },
   "Dark World Lightning": {
     "pack": "Bastion Misawa Booster Pack",
@@ -2936,20 +2582,11 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Syrus Truesdale Booster Pack",
     "packUnlock": "Field of Screams"
   },
-  "Darklord Nurse Reficule": {
-    "pack": "Joey Wheeler Booster Pack",
-    "packUnlock": "PaniK Attack",
-    "challenge": "Blair Flannigan"
-  },
   "Darklord Rebellion": {
     "pack": "Syrus Truesdale Booster Pack",
     "packUnlock": "Field of Screams"
   },
   "Darklord Superbia": {
-    "pack": "Syrus Truesdale Booster Pack",
-    "packUnlock": "Field of Screams"
-  },
-  "Darklord Tezcatlipoca": {
     "pack": "Syrus Truesdale Booster Pack",
     "packUnlock": "Field of Screams"
   },
@@ -2961,10 +2598,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Chazz Princeton Booster Pack",
     "packUnlock": "Formula for Success",
     "challenge": "Nightshroud"
-  },
-  "Dawn of the Herald": {
-    "pack": "Seto Kaiba Booster Pack",
-    "packUnlock": "A Duel of Tears"
   },
   "Decode Destruction": {
     "pack": "Ai Booster Pack",
@@ -2978,10 +2611,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
   "Decoyroid": {
     "pack": "Syrus Truesdale Booster Pack",
     "packUnlock": "Field of Screams"
-  },
-  "Deep Dark Trap Hole": {
-    "pack": "Shay Booster Pack",
-    "packUnlock": "Obelisk Assault"
   },
   "Deep Sea Diva": {
     "pack": "Shark Booster Pack",
@@ -3001,6 +2630,15 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Yugi Booster Pack",
     "packUnlock": "Duel Identity",
     "challenge": "Obelisk Force"
+  },
+  "Demise, Agent of Armageddon": {
+    "pack": "Joey Wheeler Booster Pack",
+    "packUnlock": "PaniK Attack"
+  },
+  "Des Croaking": {
+    "pack": "Bastion Misawa Booster Pack",
+    "packUnlock": "The Shadow Duelist",
+    "challenge": "Rio Kastle"
   },
   "Des Frog": {
     "pack": "Bastion Misawa Booster Pack",
@@ -3076,31 +2714,15 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "packUnlock": "Duel Identity",
     "challenge": "Alister (3)"
   },
-  "Detonate": {
-    "pack": "Yugi Booster Pack",
-    "packUnlock": "Duel Identity"
-  },
   "Deus X-Krawler": {
     "pack": "Varis Booster Pack",
     "packUnlock": "Anything to Win"
-  },
-  "Dharma-Eye Magician": {
-    "pack": "Yuya Sakaki Booster Pack",
-    "packUnlock": "Friendship Finale"
   },
   "Dimension Shifter": {
     "pack": "Ai Booster Pack",
     "packUnlock": "Ai’s Conundrum"
   },
   "Dimension Sphinx": {
-    "pack": "Yugi Booster Pack",
-    "packUnlock": "Duel Identity"
-  },
-  "Dimension Wanderer": {
-    "pack": "Kite Tenjo Booster Pack",
-    "packUnlock": "Double Jeopardy"
-  },
-  "Dimensionhole": {
     "pack": "Yugi Booster Pack",
     "packUnlock": "Duel Identity"
   },
@@ -3116,28 +2738,12 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Joey Wheeler Booster Pack",
     "packUnlock": "PaniK Attack"
   },
-  "Divine Relic Mjollnir": {
-    "pack": "Crow Booster Pack",
-    "packUnlock": "Digging Deeper"
-  },
   "Divine Wind of Mist Valley": {
     "pack": "Crow Booster Pack",
     "packUnlock": "Digging Deeper",
     "challenge": "Nelson Andrews"
   },
-  "Dododo Bot": {
-    "pack": "Yuma Tsukumo Booster Pack",
-    "packUnlock": "Counter Offensive"
-  },
   "Dododo Buster": {
-    "pack": "Yuma Tsukumo Booster Pack",
-    "packUnlock": "Counter Offensive"
-  },
-  "Dododo Driver": {
-    "pack": "Yuma Tsukumo Booster Pack",
-    "packUnlock": "Counter Offensive"
-  },
-  "Dododo Swordsman": {
     "pack": "Yuma Tsukumo Booster Pack",
     "packUnlock": "Counter Offensive"
   },
@@ -3148,14 +2754,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
   "Dododo Witch": {
     "pack": "Yuma Tsukumo Booster Pack",
     "packUnlock": "Counter Offensive"
-  },
-  "Dodododraw": {
-    "pack": "Yuma Tsukumo Booster Pack",
-    "packUnlock": "Counter Offensive"
-  },
-  "Dodododwarf Gogogoglove": {
-    "pack": "Soulburner Booster Pack",
-    "packUnlock": "Blue Gal’s Here!"
   },
   "Don Zaloog": {
     "pack": "Alexis Rhodes Booster Pack",
@@ -3173,17 +2771,9 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Tetsu Trudge Booster Pack",
     "packUnlock": "Ready, Set, Duel"
   },
-  "Doomstar Magician": {
-    "pack": "Yuya Sakaki Booster Pack",
-    "packUnlock": "Friendship Finale"
-  },
   "Doshin @Ignister": {
     "pack": "Ai Booster Pack",
     "packUnlock": "Ai’s Conundrum"
-  },
-  "Double Cipher": {
-    "pack": "Kite Tenjo Booster Pack",
-    "packUnlock": "Double Jeopardy"
   },
   "Double Summon": {
     "pack": "Yusei Fudo Booster Pack",
@@ -3198,10 +2788,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "packUnlock": "The Lockdown Duel",
     "challenge": "Leo"
   },
-  "Double Trap Hole": {
-    "pack": "Shay Booster Pack",
-    "packUnlock": "Obelisk Assault"
-  },
   "Doyon @Ignister": {
     "pack": "Ai Booster Pack",
     "packUnlock": "Ai’s Conundrum"
@@ -3209,6 +2795,15 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
   "Draghig, Malebranche of the Burning Abyss": {
     "pack": "Shay Booster Pack",
     "packUnlock": "Obelisk Assault"
+  },
+  "Dragon Buster Destruction Sword": {
+    "pack": "Yugi Booster Pack",
+    "packUnlock": "Duel Identity",
+    "challenge": "Alister (3)"
+  },
+  "Dragon Ravine": {
+    "pack": "Leo/Luna Booster Pack",
+    "packUnlock": "The Lockdown Duel"
   },
   "Dragon Shrine": {
     "pack": "Seto Kaiba Booster Pack",
@@ -3219,9 +2814,10 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Seto Kaiba Booster Pack",
     "packUnlock": "A Duel of Tears"
   },
-  "Dragoncaller Magician": {
-    "pack": "Yuya Sakaki Booster Pack",
-    "packUnlock": "Friendship Finale"
+  "Dragon's Mirror": {
+    "pack": "Seto Kaiba Booster Pack",
+    "packUnlock": "A Duel of Tears",
+    "challenge": "Yugi Muto"
   },
   "Dragonmaid Changeover": {
     "pack": "Ai Booster Pack",
@@ -3305,10 +2901,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Crow Booster Pack",
     "packUnlock": "Digging Deeper"
   },
-  "Earth Armor Ninja": {
-    "pack": "Shay Booster Pack",
-    "packUnlock": "Obelisk Assault"
-  },
   "Earth Golem @Ignister": {
     "pack": "Ai Booster Pack",
     "packUnlock": "Ai’s Conundrum"
@@ -3342,6 +2934,11 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Yusei Fudo Booster Pack",
     "packUnlock": "A Score to Settle",
     "challenge": "Tyranno Hassleberry"
+  },
+  "Ehren, Lightsworn Monk": {
+    "pack": "Akiza Izinski Booster Pack",
+    "packUnlock": "Welcome to the Fortune Cup",
+    "challenge": "Yubel"
   },
   "El Shaddoll Anoyatyllis": {
     "pack": "Jesse Anderson Booster Pack",
@@ -3458,6 +3055,14 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Playmaker Booster Pack",
     "packUnlock": "My Name is Playmaker"
   },
+  "Enervating Mist": {
+    "pack": "Jesse Anderson Booster Pack",
+    "packUnlock": "A Reason to Win"
+  },
+  "Envoy of Chaos": {
+    "pack": "Yugi Booster Pack",
+    "packUnlock": "Duel Identity"
+  },
   "Escape of the Unchained": {
     "pack": "Ai Booster Pack",
     "packUnlock": "Ai’s Conundrum"
@@ -3465,6 +3070,22 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
   "Eternal Soul": {
     "pack": "Yugi Booster Pack",
     "packUnlock": "Duel Identity"
+  },
+  "Evil Eye Awakening": {
+    "pack": "Ai Booster Pack",
+    "packUnlock": "Ai’s Conundrum"
+  },
+  "Evil Eye Confrontation": {
+    "pack": "Ai Booster Pack",
+    "packUnlock": "Ai’s Conundrum"
+  },
+  "Evil Eye Defeat": {
+    "pack": "Ai Booster Pack",
+    "packUnlock": "Ai’s Conundrum"
+  },
+  "Evil Eye Domain - Pareidolia": {
+    "pack": "Ai Booster Pack",
+    "packUnlock": "Ai’s Conundrum"
   },
   "Evil HERO Dark Gaia": {
     "pack": "Jaden Yuki Booster Pack",
@@ -3530,37 +3151,9 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "packUnlock": "Go with the Flow",
     "challenge": "Rex (3)"
   },
-  "Evolsaur Darwino": {
-    "pack": "Cathy Katherine Booster Pack",
-    "packUnlock": "Go with the Flow",
-    "challenge": "Rex (2)"
-  },
-  "Evolsaur Diplo": {
-    "pack": "Cathy Katherine Booster Pack",
-    "packUnlock": "Go with the Flow",
-    "challenge": "Rex (2)"
-  },
-  "Evolsaur Elias": {
-    "pack": "Cathy Katherine Booster Pack",
-    "packUnlock": "Go with the Flow"
-  },
-  "Evolsaur Pelta": {
-    "pack": "Cathy Katherine Booster Pack",
-    "packUnlock": "Go with the Flow"
-  },
   "Evolsaur Terias": {
     "pack": "Cathy Katherine Booster Pack",
     "packUnlock": "Go with the Flow"
-  },
-  "Evolsaur Vulcano": {
-    "pack": "Cathy Katherine Booster Pack",
-    "packUnlock": "Go with the Flow",
-    "challenge": "Rex (3)"
-  },
-  "Evoltile Gephyro": {
-    "pack": "Cathy Katherine Booster Pack",
-    "packUnlock": "Go with the Flow",
-    "challenge": "Rex (1)"
   },
   "Evoltile Westlo": {
     "pack": "Cathy Katherine Booster Pack",
@@ -3585,6 +3178,10 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Varis Booster Pack",
     "packUnlock": "Anything to Win"
   },
+  "Exile of the Wicked": {
+    "pack": "Bakura Booster Pack",
+    "packUnlock": "Attack from the Deep"
+  },
   "Exodia Necross": {
     "pack": "Grandpa Muto Booster Pack",
     "packUnlock": "The Heart of the Cards"
@@ -3593,6 +3190,10 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Grandpa Muto Booster Pack",
     "packUnlock": "The Heart of the Cards",
     "challenge": "Seeker (1)"
+  },
+  "Exodia, the Legendary Defender": {
+    "pack": "Blue Angel Booster Pack",
+    "packUnlock": "Once Upon a Time"
   },
   "Exploderokket Dragon": {
     "pack": "Varis Booster Pack",
@@ -3655,10 +3256,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Crow Booster Pack",
     "packUnlock": "Digging Deeper"
   },
-  "Fabled Oltro": {
-    "pack": "Crow Booster Pack",
-    "packUnlock": "Digging Deeper"
-  },
   "Fabled Ragin": {
     "pack": "Crow Booster Pack",
     "packUnlock": "Digging Deeper",
@@ -3673,18 +3270,10 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Crow Booster Pack",
     "packUnlock": "Digging Deeper"
   },
-  "Fabled Topi": {
-    "pack": "Crow Booster Pack",
-    "packUnlock": "Digging Deeper"
-  },
   "Fabled Valkyrus": {
     "pack": "Crow Booster Pack",
     "packUnlock": "Digging Deeper",
     "challenge": "Bolt Tanner"
-  },
-  "Factory of 100 Machines": {
-    "pack": "Leo/Luna Booster Pack",
-    "packUnlock": "The Lockdown Duel"
   },
   "Farfa, Malebranche of the Burning Abyss": {
     "pack": "Shay Booster Pack",
@@ -3695,14 +3284,23 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Blue Angel Booster Pack",
     "packUnlock": "Once Upon a Time"
   },
-  "Fenrir the Nordic Wolf": {
-    "pack": "Crow Booster Pack",
-    "packUnlock": "Digging Deeper"
+  "Final Gesture": {
+    "pack": "Shark Booster Pack",
+    "packUnlock": "Rockin’ and Rollin’"
   },
   "Final Inzektion": {
     "pack": "Kite Tenjo Booster Pack",
     "packUnlock": "Double Jeopardy",
     "challenge": "Vector"
+  },
+  "Final Psychic Ogre": {
+    "pack": "Akiza Izinski Booster Pack",
+    "packUnlock": "Welcome to the Fortune Cup"
+  },
+  "Fire Formation - Gyokkou": {
+    "pack": "Cathy Katherine Booster Pack",
+    "packUnlock": "Go with the Flow",
+    "challenge": "Masked Atticus"
   },
   "Fire Formation - Kaiyo": {
     "pack": "Cathy Katherine Booster Pack",
@@ -3764,41 +3362,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Yugi Booster Pack",
     "packUnlock": "Duel Identity"
   },
-  "Flame Armor Ninja": {
-    "pack": "Shay Booster Pack",
-    "packUnlock": "Obelisk Assault"
-  },
-  "Flamvell Archer": {
-    "pack": "Jack Atlas Booster Pack",
-    "packUnlock": "Second Round Showdown",
-    "challenge": "Jack Atlas"
-  },
-  "Flamvell Baby": {
-    "pack": "Jack Atlas Booster Pack",
-    "packUnlock": "Second Round Showdown",
-    "challenge": "Jack Atlas"
-  },
-  "Flamvell Commando": {
-    "pack": "Jack Atlas Booster Pack",
-    "packUnlock": "Second Round Showdown"
-  },
-  "Flamvell Counter": {
-    "pack": "Jack Atlas Booster Pack",
-    "packUnlock": "Second Round Showdown"
-  },
-  "Flamvell Dragnov": {
-    "pack": "Jack Atlas Booster Pack",
-    "packUnlock": "Second Round Showdown"
-  },
-  "Flamvell Fiend": {
-    "pack": "Jack Atlas Booster Pack",
-    "packUnlock": "Second Round Showdown"
-  },
-  "Flamvell Firedog": {
-    "pack": "Jack Atlas Booster Pack",
-    "packUnlock": "Second Round Showdown",
-    "challenge": "Jack Atlas"
-  },
   "Flamvell Uruquizas": {
     "pack": "Jack Atlas Booster Pack",
     "packUnlock": "Second Round Showdown"
@@ -3807,10 +3370,10 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Akiza Izinski Booster Pack",
     "packUnlock": "Welcome to the Fortune Cup"
   },
-  "Floodgate Trap Hole": {
-    "pack": "Shay Booster Pack",
-    "packUnlock": "Obelisk Assault",
-    "challenge": "Aster Pheonix"
+  "Flip Flop Frog": {
+    "pack": "Bastion Misawa Booster Pack",
+    "packUnlock": "The Shadow Duelist",
+    "challenge": "Rio Kastle"
   },
   "Fluffal Angel": {
     "pack": "Soulburner Booster Pack",
@@ -3826,38 +3389,12 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "packUnlock": "A Date With Fate",
     "challenge": "Sora Perse"
   },
-  "Fluffal Crane": {
-    "pack": "Zuzu Boyle Booster Pack",
-    "packUnlock": "A Date With Fate"
-  },
   "Fluffal Dog": {
     "pack": "Zuzu Boyle Booster Pack",
     "packUnlock": "A Date With Fate",
     "challenge": "Sora Perse"
   },
-  "Fluffal Leo": {
-    "pack": "Zuzu Boyle Booster Pack",
-    "packUnlock": "A Date With Fate",
-    "challenge": "Sora Perse"
-  },
-  "Fluffal Mouse": {
-    "pack": "Zuzu Boyle Booster Pack",
-    "packUnlock": "A Date With Fate"
-  },
-  "Fluffal Octopus": {
-    "pack": "Zuzu Boyle Booster Pack",
-    "packUnlock": "A Date With Fate"
-  },
   "Fluffal Owl": {
-    "pack": "Zuzu Boyle Booster Pack",
-    "packUnlock": "A Date With Fate",
-    "challenge": "Sora Perse"
-  },
-  "Fluffal Penguin": {
-    "pack": "Zuzu Boyle Booster Pack",
-    "packUnlock": "A Date With Fate"
-  },
-  "Fluffal Rabbit": {
     "pack": "Zuzu Boyle Booster Pack",
     "packUnlock": "A Date With Fate",
     "challenge": "Sora Perse"
@@ -3884,6 +3421,10 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Mai Valentine Booster Pack",
     "packUnlock": "The Ultimate Great Moth"
   },
+  "Fortune Lady Calling": {
+    "pack": "Varis Booster Pack",
+    "packUnlock": "Anything to Win"
+  },
   "Fortune Lady Dark": {
     "pack": "Jack Atlas Booster Pack",
     "packUnlock": "Second Round Showdown",
@@ -3904,6 +3445,14 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "packUnlock": "Second Round Showdown",
     "challenge": "Carly Carmine"
   },
+  "Fortune Lady Past": {
+    "pack": "Varis Booster Pack",
+    "packUnlock": "Anything to Win"
+  },
+  "Fortune Lady Rewind": {
+    "pack": "Varis Booster Pack",
+    "packUnlock": "Anything to Win"
+  },
   "Fortune Lady Water": {
     "pack": "Jack Atlas Booster Pack",
     "packUnlock": "Second Round Showdown",
@@ -3913,6 +3462,10 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Jack Atlas Booster Pack",
     "packUnlock": "Second Round Showdown",
     "challenge": "Carly Carmine"
+  },
+  "Fortune Vision": {
+    "pack": "Varis Booster Pack",
+    "packUnlock": "Anything to Win"
   },
   "Fortune's Future": {
     "pack": "Jack Atlas Booster Pack",
@@ -3944,6 +3497,10 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "packUnlock": "A Date With Fate",
     "challenge": "Sora Perse"
   },
+  "Froggy Forcefield": {
+    "pack": "Bastion Misawa Booster Pack",
+    "packUnlock": "The Shadow Duelist"
+  },
   "Frozen Rose": {
     "pack": "Varis Booster Pack",
     "packUnlock": "Anything to Win"
@@ -3951,10 +3508,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
   "Fuh-Rin-Ka-Zan": {
     "pack": "Bastion Misawa Booster Pack",
     "packUnlock": "The Shadow Duelist"
-  },
-  "Fuhma Shuriken": {
-    "pack": "Shay Booster Pack",
-    "packUnlock": "Obelisk Assault"
   },
   "Fullmetalfoes Alkahest": {
     "pack": "Zuzu Boyle Booster Pack",
@@ -3968,9 +3521,31 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Soulburner Booster Pack",
     "packUnlock": "Blue Gal’s Here!"
   },
+  "Fusion Gate": {
+    "pack": "Alexis Rhodes Booster Pack",
+    "packUnlock": "The Next King of Games"
+  },
   "Fusion of Fire": {
     "pack": "Soulburner Booster Pack",
     "packUnlock": "Blue Gal’s Here!"
+  },
+  "Fusion Recovery": {
+    "pack": "Alexis Rhodes Booster Pack",
+    "packUnlock": "The Next King of Games",
+    "challenge": "Aster Phoenix"
+  },
+  "Fusion Recycling Plant": {
+    "pack": "Alexis Rhodes Booster Pack",
+    "packUnlock": "The Next King of Games"
+  },
+  "Fusion Sage": {
+    "pack": "Alexis Rhodes Booster Pack",
+    "packUnlock": "The Next King of Games",
+    "challenge": "Chumley Huffington"
+  },
+  "Fusion Substitute": {
+    "pack": "Zuzu Boyle Booster Pack",
+    "packUnlock": "A Date With Fate"
   },
   "Future Drive": {
     "pack": "Soulburner Booster Pack",
@@ -3984,6 +3559,10 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Jack Atlas Booster Pack",
     "packUnlock": "Second Round Showdown",
     "challenge": "Carly Carmine"
+  },
+  "Gadget Arms": {
+    "pack": "Leo/Luna Booster Pack",
+    "packUnlock": "The Lockdown Duel"
   },
   "Gagaga Academy Emergency Network": {
     "pack": "Yuma Tsukumo Booster Pack",
@@ -4052,19 +3631,19 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Yugi Booster Pack",
     "packUnlock": "Duel Identity"
   },
+  "Gaia, the Mid-Knight Sun": {
+    "pack": "Yugi Booster Pack",
+    "packUnlock": "Duel Identity"
+  },
+  "Gaia, the Polar Knight": {
+    "pack": "Yugi Booster Pack",
+    "packUnlock": "Duel Identity"
+  },
   "Galatea, the Orcust Automaton": {
     "pack": "Playmaker Booster Pack",
     "packUnlock": "My Name is Playmaker"
   },
-  "Galaxy Brave": {
-    "pack": "Kite Tenjo Booster Pack",
-    "packUnlock": "Double Jeopardy"
-  },
   "Galaxy Expedition": {
-    "pack": "Kite Tenjo Booster Pack",
-    "packUnlock": "Double Jeopardy"
-  },
-  "Galaxy Knight": {
     "pack": "Kite Tenjo Booster Pack",
     "packUnlock": "Double Jeopardy"
   },
@@ -4083,6 +3662,16 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
   "Galaxy-Eyes Photon Dragon": {
     "pack": "Kite Tenjo Booster Pack",
     "packUnlock": "Double Jeopardy"
+  },
+  "Gamma The Electromagnet Warrior": {
+    "pack": "Yugi Booster Pack",
+    "packUnlock": "Duel Identity",
+    "challenge": "Obelisk Force"
+  },
+  "Gamma the Magnet Warrior": {
+    "pack": "Yugi Booster Pack",
+    "packUnlock": "Duel Identity",
+    "campaign": "The Final Duel · Little Yugi"
   },
   "Gamma The Magnet Warrior": {
     "pack": "Yugi Booster Pack",
@@ -4111,11 +3700,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Tetsu Trudge Booster Pack",
     "packUnlock": "Ready, Set, Duel"
   },
-  "Gateway to Dark World": {
-    "pack": "Bastion Misawa Booster Pack",
-    "packUnlock": "The Shadow Duelist",
-    "challenge": "Lester"
-  },
   "Gearfried the Red-Eyes Iron Knight": {
     "pack": "Joey Wheeler Booster Pack",
     "packUnlock": "PaniK Attack"
@@ -4129,10 +3713,13 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Seto Kaiba Booster Pack",
     "packUnlock": "A Duel of Tears"
   },
-  "Gemini Trap Hole": {
-    "pack": "Alexis Rhodes Booster Pack",
-    "packUnlock": "The Next King of Games",
-    "challenge": "The Gore"
+  "Generation Next": {
+    "pack": "Soulburner Booster Pack",
+    "packUnlock": "Blue Gal’s Here!"
+  },
+  "Genex Power Planner": {
+    "pack": "Leo/Luna Booster Pack",
+    "packUnlock": "The Lockdown Duel"
   },
   "Ghost Meets Girl - A Mayakashi's Manuscript": {
     "pack": "Varis Booster Pack",
@@ -4190,14 +3777,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "packUnlock": "Go with the Flow",
     "challenge": "Titan"
   },
-  "Ghostrick Mummy": {
-    "pack": "Cathy Katherine Booster Pack",
-    "packUnlock": "Go with the Flow"
-  },
-  "Ghostrick Museum": {
-    "pack": "Cathy Katherine Booster Pack",
-    "packUnlock": "Go with the Flow"
-  },
   "Ghostrick Nekomusume": {
     "pack": "Cathy Katherine Booster Pack",
     "packUnlock": "Go with the Flow"
@@ -4231,11 +3810,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "packUnlock": "Go with the Flow",
     "challenge": "Titan"
   },
-  "Giant Rat": {
-    "pack": "Grandpa Muto Booster Pack",
-    "packUnlock": "The Heart of the Cards",
-    "challenge": "Dragan"
-  },
   "Gigantes": {
     "pack": "Bastion Misawa Booster Pack",
     "packUnlock": "The Shadow Duelist",
@@ -4248,15 +3822,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
   "Gladiator Beast Andal": {
     "pack": "Zuzu Boyle Booster Pack",
     "packUnlock": "A Date With Fate"
-  },
-  "Gladiator Beast Attorix": {
-    "pack": "Soulburner Booster Pack",
-    "packUnlock": "Blue Gal’s Here!"
-  },
-  "Gladiator Beast Augustus": {
-    "pack": "Zuzu Boyle Booster Pack",
-    "packUnlock": "A Date With Fate",
-    "challenge": "Jean"
   },
   "Gladiator Beast Bestiari": {
     "pack": "Zuzu Boyle Booster Pack",
@@ -4312,10 +3877,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "packUnlock": "Digging Deeper",
     "challenge": "Dragan"
   },
-  "Goblin of Greed": {
-    "pack": "Bakura Booster Pack",
-    "packUnlock": "Attack from the Deep"
-  },
   "Goblin Zombie": {
     "pack": "Bakura Booster Pack",
     "packUnlock": "Attack from the Deep",
@@ -4350,10 +3911,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Shay Booster Pack",
     "packUnlock": "Obelisk Assault"
   },
-  "Gotterdammerung": {
-    "pack": "Crow Booster Pack",
-    "packUnlock": "Digging Deeper"
-  },
   "Gottoms' Emergency Call": {
     "pack": "Gong Strong Booster Pack",
     "packUnlock": "Swing Into Action",
@@ -4373,6 +3930,10 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "packUnlock": "Ready, Set, Duel",
     "challenge": "Testu Trudge"
   },
+  "Grandsoil the Elemental Lord": {
+    "pack": "Bastion Misawa Booster Pack",
+    "packUnlock": "The Shadow Duelist"
+  },
   "Grapha, Dragon Lord of Dark World": {
     "pack": "Bastion Misawa Booster Pack",
     "packUnlock": "The Shadow Duelist",
@@ -4382,65 +3943,20 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Alexis Rhodes Booster Pack",
     "packUnlock": "The Next King of Games"
   },
-  "Greed Grado": {
-    "pack": "Yuya Sakaki Booster Pack",
-    "packUnlock": "Friendship Finale"
-  },
   "Green Gadget": {
     "pack": "Yugi Booster Pack",
     "packUnlock": "Duel Identity",
     "challenge": "Dr. Velian Crowler"
   },
-  "Gren, Tactician of Dark World": {
-    "pack": "Bastion Misawa Booster Pack",
-    "packUnlock": "The Shadow Duelist",
-    "challenge": "Nightshroud"
-  },
-  "Gryphon Wing": {
-    "pack": "Mai Valentine Booster Pack",
-    "packUnlock": "The Ultimate Great Moth"
-  },
   "Guardian Sphinx": {
     "pack": "Yugi Booster Pack",
     "packUnlock": "Duel Identity"
-  },
-  "Guardragon Andrake": {
-    "pack": "Varis Booster Pack",
-    "packUnlock": "Anything to Win"
-  },
-  "Guardragon Cataclysm": {
-    "pack": "Varis Booster Pack",
-    "packUnlock": "Anything to Win"
-  },
-  "Guardragon Corewakening": {
-    "pack": "Varis Booster Pack",
-    "packUnlock": "Anything to Win"
   },
   "Guardragon Elpy": {
     "pack": "Varis Booster Pack",
     "packUnlock": "Anything to Win"
   },
-  "Guardragon Garmides": {
-    "pack": "Varis Booster Pack",
-    "packUnlock": "Anything to Win"
-  },
-  "Guardragon Justicia": {
-    "pack": "Varis Booster Pack",
-    "packUnlock": "Anything to Win"
-  },
   "Guardragon Pisty": {
-    "pack": "Varis Booster Pack",
-    "packUnlock": "Anything to Win"
-  },
-  "Guardragon Promineses": {
-    "pack": "Varis Booster Pack",
-    "packUnlock": "Anything to Win"
-  },
-  "Guardragon Reincarnation": {
-    "pack": "Varis Booster Pack",
-    "packUnlock": "Anything to Win"
-  },
-  "Guardragon Shield": {
     "pack": "Varis Booster Pack",
     "packUnlock": "Anything to Win"
   },
@@ -4485,13 +4001,18 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "packUnlock": "Welcome to the Fortune Cup",
     "challenge": "Halldor"
   },
-  "Gyroid": {
-    "pack": "Syrus Truesdale Booster Pack",
-    "packUnlock": "Field of Screams"
-  },
   "Hajun, the Winged Mayakashi": {
     "pack": "Jack Atlas Booster Pack",
     "packUnlock": "Second Round Showdown"
+  },
+  "Halfway to Forever": {
+    "pack": "Yuma Tsukumo Booster Pack",
+    "packUnlock": "Counter Offensive"
+  },
+  "Hamon, Lord of Striking Thunder": {
+    "pack": "Jaden Yuki Booster Pack",
+    "packUnlock": "Magna Chum Laude",
+    "challenge": "PaniK (3)"
   },
   "Hand Destruction": {
     "pack": "Syrus Truesdale Booster Pack",
@@ -4538,10 +4059,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Mai Valentine Booster Pack",
     "packUnlock": "The Ultimate Great Moth"
   },
-  "Harpie Lady Elegance": {
-    "pack": "Blue Angel Booster Pack",
-    "packUnlock": "Once Upon a Time"
-  },
   "Harpie Lady Phoenix Formation": {
     "pack": "Mai Valentine Booster Pack",
     "packUnlock": "The Ultimate Great Moth",
@@ -4551,10 +4068,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Mai Valentine Booster Pack",
     "packUnlock": "The Ultimate Great Moth",
     "challenge": "Mai (2)"
-  },
-  "Harpie Oracle": {
-    "pack": "Blue Angel Booster Pack",
-    "packUnlock": "Once Upon a Time"
   },
   "Harpie Perfumer": {
     "pack": "Blue Angel Booster Pack",
@@ -4579,20 +4092,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "packUnlock": "The Ultimate Great Moth",
     "challenge": "Mai (3)"
   },
-  "Herald of Creation": {
-    "pack": "Seto Kaiba Booster Pack",
-    "packUnlock": "A Duel of Tears"
-  },
-  "Herald of Green Light": {
-    "pack": "Seto Kaiba Booster Pack",
-    "packUnlock": "A Duel of Tears",
-    "challenge": "Playmaker"
-  },
-  "Herald of Orange Light": {
-    "pack": "Seto Kaiba Booster Pack",
-    "packUnlock": "A Duel of Tears",
-    "challenge": "Tea Gardner (1)"
-  },
   "Herald of Perfection": {
     "pack": "Seto Kaiba Booster Pack",
     "packUnlock": "A Duel of Tears"
@@ -4602,23 +4101,9 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "packUnlock": "A Duel of Tears",
     "challenge": "Tea Gardner (3)"
   },
-  "Herald of Purple Light": {
-    "pack": "Seto Kaiba Booster Pack",
-    "packUnlock": "A Duel of Tears",
-    "challenge": "Playmaker"
-  },
-  "Herald of the Abyss": {
-    "pack": "Seto Kaiba Booster Pack",
-    "packUnlock": "A Duel of Tears"
-  },
-  "Herald of Ultimateness": {
-    "pack": "Seto Kaiba Booster Pack",
-    "packUnlock": "A Duel of Tears",
-    "challenge": "Tea Gardner (3)"
-  },
-  "Hi-Speed Re-Level": {
-    "pack": "Gong Strong Booster Pack",
-    "packUnlock": "Swing Into Action"
+  "Herculean Power": {
+    "pack": "Alexis Rhodes Booster Pack",
+    "packUnlock": "The Next King of Games"
   },
   "Hi-Speedroid Chanbara": {
     "pack": "Gong Strong Booster Pack",
@@ -4636,6 +4121,11 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
   "Hiyari @Ignister": {
     "pack": "Ai Booster Pack",
     "packUnlock": "Ai’s Conundrum"
+  },
+  "Honest": {
+    "pack": "Bakura Booster Pack",
+    "packUnlock": "Attack from the Deep",
+    "challenge": "Tea Gardner (1)"
   },
   "Hot Red Dragon Archfiend Abyss": {
     "pack": "Jack Atlas Booster Pack",
@@ -4658,10 +4148,19 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "packUnlock": "Welcome to the Fortune Cup",
     "challenge": "Dartz (3)"
   },
+  "Hushed Psychic Cleric": {
+    "pack": "Akiza Izinski Booster Pack",
+    "packUnlock": "Welcome to the Fortune Cup",
+    "challenge": "Sayer"
+  },
   "Hymn of Light": {
     "pack": "Joey Wheeler Booster Pack",
     "packUnlock": "PaniK Attack",
     "challenge": "Tea Gardner (1)"
+  },
+  "Hyper Psychic Blaster/Assault Mode": {
+    "pack": "Akiza Izinski Booster Pack",
+    "packUnlock": "Welcome to the Fortune Cup"
   },
   "Hyper Synchron": {
     "pack": "Akiza Izinski Booster Pack",
@@ -4688,6 +4187,10 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Yugi Booster Pack",
     "packUnlock": "Duel Identity"
   },
+  "Illusionist Faceless Magician": {
+    "pack": "Bakura Booster Pack",
+    "packUnlock": "Attack from the Deep"
+  },
   "Imduk the World Chalice Dragon": {
     "pack": "Playmaker Booster Pack",
     "packUnlock": "My Name is Playmaker"
@@ -4703,10 +4206,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
   "Infinite Cards": {
     "pack": "Seto Kaiba Booster Pack",
     "packUnlock": "A Duel of Tears"
-  },
-  "Infinite Impermanence": {
-    "pack": "Bastion Misawa Booster Pack",
-    "packUnlock": "The Shadow Duelist"
   },
   "Insect Imitation": {
     "pack": "Mai Valentine Booster Pack",
@@ -4741,20 +4240,42 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "packUnlock": "Double Jeopardy",
     "challenge": "Weevil (2)"
   },
+  "Inzektor Axe - Zektahawk": {
+    "pack": "Kite Tenjo Booster Pack",
+    "packUnlock": "Double Jeopardy",
+    "challenge": "Weevil (3)"
+  },
   "Inzektor Centipede": {
     "pack": "Kite Tenjo Booster Pack",
     "packUnlock": "Double Jeopardy",
     "challenge": "Weevil (3)"
+  },
+  "Inzektor Crossbow - Zektarrow": {
+    "pack": "Kite Tenjo Booster Pack",
+    "packUnlock": "Double Jeopardy"
   },
   "Inzektor Dragonfly": {
     "pack": "Kite Tenjo Booster Pack",
     "packUnlock": "Double Jeopardy",
     "challenge": "Weevil (1)"
   },
+  "Inzektor Earwig": {
+    "pack": "Kite Tenjo Booster Pack",
+    "packUnlock": "Double Jeopardy",
+    "challenge": "Weevil (3)"
+  },
   "Inzektor Exa-Beetle": {
     "pack": "Kite Tenjo Booster Pack",
     "packUnlock": "Double Jeopardy",
     "challenge": "Weevil (3)"
+  },
+  "Inzektor Firefly": {
+    "pack": "Kite Tenjo Booster Pack",
+    "packUnlock": "Double Jeopardy"
+  },
+  "Inzektor Gauntlet": {
+    "pack": "Kite Tenjo Booster Pack",
+    "packUnlock": "Double Jeopardy"
   },
   "Inzektor Giga-Mantis": {
     "pack": "Kite Tenjo Booster Pack",
@@ -4785,40 +4306,23 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Jesse Anderson Booster Pack",
     "packUnlock": "A Reason to Win"
   },
-  "Jar of Avarice": {
-    "pack": "Zuzu Boyle Booster Pack",
-    "packUnlock": "A Date With Fate"
-  },
-  "Jar of Greed": {
-    "pack": "Bakura Booster Pack",
-    "packUnlock": "Attack from the Deep",
-    "campaign": "Fighting for a Friend"
-  },
-  "Jar Turtle": {
-    "pack": "Bakura Booster Pack",
-    "packUnlock": "Attack from the Deep"
-  },
   "Jet Synchron": {
     "pack": "Yusei Fudo Booster Pack",
     "packUnlock": "A Score to Settle"
-  },
-  "Jetroid": {
-    "pack": "Syrus Truesdale Booster Pack",
-    "packUnlock": "Field of Screams"
   },
   "Jiaotu, Darkness of the Yang Zing": {
     "pack": "Jack Atlas Booster Pack",
     "packUnlock": "Second Round Showdown",
     "challenge": "Rex Goodwin"
   },
-  "Jormungardr the Nordic Serpent": {
-    "pack": "Crow Booster Pack",
-    "packUnlock": "Digging Deeper"
-  },
   "Judgment Dragon": {
     "pack": "Akiza Izinski Booster Pack",
     "packUnlock": "Welcome to the Fortune Cup",
     "challenge": "Yubel"
+  },
+  "Judgment of Thunder": {
+    "pack": "Jack Atlas Booster Pack",
+    "packUnlock": "Second Round Showdown"
   },
   "Jumbo Drill": {
     "pack": "Syrus Truesdale Booster Pack",
@@ -4848,35 +4352,11 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Yusei Fudo Booster Pack",
     "packUnlock": "A Score to Settle"
   },
-  "Junk Changer": {
-    "pack": "Yusei Fudo Booster Pack",
-    "packUnlock": "A Score to Settle"
-  },
-  "Junk Collector": {
-    "pack": "Yusei Fudo Booster Pack",
-    "packUnlock": "A Score to Settle"
-  },
   "Junk Converter": {
     "pack": "Varis Booster Pack",
     "packUnlock": "Anything to Win"
   },
-  "Junk Defender": {
-    "pack": "Yusei Fudo Booster Pack",
-    "packUnlock": "A Score to Settle"
-  },
   "Junk Destroyer": {
-    "pack": "Yusei Fudo Booster Pack",
-    "packUnlock": "A Score to Settle"
-  },
-  "Junk Forward": {
-    "pack": "Yusei Fudo Booster Pack",
-    "packUnlock": "A Score to Settle"
-  },
-  "Junk Giant": {
-    "pack": "Yusei Fudo Booster Pack",
-    "packUnlock": "A Score to Settle"
-  },
-  "Junk Servant": {
     "pack": "Yusei Fudo Booster Pack",
     "packUnlock": "A Score to Settle"
   },
@@ -4897,11 +4377,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
   "Just Desserts": {
     "pack": "Leo/Luna Booster Pack",
     "packUnlock": "The Lockdown Duel"
-  },
-  "Kahkki, Guerilla of Dark World": {
-    "pack": "Bastion Misawa Booster Pack",
-    "packUnlock": "The Shadow Duelist",
-    "challenge": "Nightshroud"
   },
   "Kaiser Sea Horse": {
     "pack": "Seto Kaiba Booster Pack",
@@ -4936,14 +4411,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Tetsu Trudge Booster Pack",
     "packUnlock": "Ready, Set, Duel",
     "challenge": "Trey"
-  },
-  "Karakuri Cash Inn": {
-    "pack": "Varis Booster Pack",
-    "packUnlock": "Anything to Win"
-  },
-  "Karakuri Cash Shed": {
-    "pack": "Tetsu Trudge Booster Pack",
-    "packUnlock": "Ready, Set, Duel"
   },
   "Karakuri Komachi mdl 224 Ninishi": {
     "pack": "Tetsu Trudge Booster Pack",
@@ -4994,6 +4461,15 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "packUnlock": "Ready, Set, Duel",
     "challenge": "Syrus Truesdale"
   },
+  "Karma of the Destruction Swordsman": {
+    "pack": "Yugi Booster Pack",
+    "packUnlock": "Duel Identity",
+    "challenge": "Alister (1)"
+  },
+  "Kayenn, the Master Magma Blacksmith": {
+    "pack": "Crow Booster Pack",
+    "packUnlock": "Digging Deeper"
+  },
   "Kazejin": {
     "pack": "Joey Wheeler Booster Pack",
     "packUnlock": "PaniK Attack"
@@ -5024,10 +4500,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
   "Knightmare Corruptor Iblee": {
     "pack": "Playmaker Booster Pack",
     "packUnlock": "My Name is Playmaker"
-  },
-  "Knightmare Incarnation Idlee": {
-    "pack": "Varis Booster Pack",
-    "packUnlock": "Anything to Win"
   },
   "Koa'ki Meiru Boulder": {
     "pack": "Jesse Anderson Booster Pack",
@@ -5069,10 +4541,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "packUnlock": "A Reason to Win",
     "challenge": "Jim Crocodile Cook"
   },
-  "Kozaky": {
-    "pack": "Crow Booster Pack",
-    "packUnlock": "Digging Deeper"
-  },
   "Krawler Axon": {
     "pack": "Playmaker Booster Pack",
     "packUnlock": "My Name is Playmaker"
@@ -5090,10 +4558,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "packUnlock": "My Name is Playmaker"
   },
   "Krawler Receptor": {
-    "pack": "Playmaker Booster Pack",
-    "packUnlock": "My Name is Playmaker"
-  },
-  "Krawler Spine": {
     "pack": "Playmaker Booster Pack",
     "packUnlock": "My Name is Playmaker"
   },
@@ -5123,10 +4587,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Yuya Sakaki Booster Pack",
     "packUnlock": "Friendship Finale"
   },
-  "Latinum, Exarch of Dark World": {
-    "pack": "Bastion Misawa Booster Pack",
-    "packUnlock": "The Shadow Duelist"
-  },
   "Laundry Dragonmaid": {
     "pack": "Ai Booster Pack",
     "packUnlock": "Ai’s Conundrum"
@@ -5140,6 +4600,10 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "packUnlock": "Digging Deeper"
   },
   "Laval Cannon": {
+    "pack": "Crow Booster Pack",
+    "packUnlock": "Digging Deeper"
+  },
+  "Laval Coatl": {
     "pack": "Crow Booster Pack",
     "packUnlock": "Digging Deeper"
   },
@@ -5168,6 +4632,10 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Crow Booster Pack",
     "packUnlock": "Digging Deeper"
   },
+  "Laval Phlogis": {
+    "pack": "Crow Booster Pack",
+    "packUnlock": "Digging Deeper"
+  },
   "Laval Stennon": {
     "pack": "Crow Booster Pack",
     "packUnlock": "Digging Deeper",
@@ -5180,6 +4648,11 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
   "Laval Volcano Handmaiden": {
     "pack": "Crow Booster Pack",
     "packUnlock": "Digging Deeper"
+  },
+  "Lector Pendulum, the Dracoverlord": {
+    "pack": "Declan Akaba Booster Pack",
+    "packUnlock": "Crow’s Crew",
+    "challenge": "Celina"
   },
   "Lee the World Chalice Fairy": {
     "pack": "Playmaker Booster Pack",
@@ -5199,11 +4672,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Yugi Booster Pack",
     "packUnlock": "Duel Identity",
     "campaign": "A Duel with Dartz!"
-  },
-  "Legendary Atlantean Tridon": {
-    "pack": "Shark Booster Pack",
-    "packUnlock": "Rockin’ and Rollin’",
-    "challenge": "Nash"
   },
   "Legendary Knight Critias": {
     "pack": "Yugi Booster Pack",
@@ -5264,6 +4732,10 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Ai Booster Pack",
     "packUnlock": "Ai’s Conundrum"
   },
+  "Light Wing Shield": {
+    "pack": "Yuma Tsukumo Booster Pack",
+    "packUnlock": "Counter Offensive"
+  },
   "Limit Code": {
     "pack": "Playmaker Booster Pack",
     "packUnlock": "My Name is Playmaker"
@@ -5276,6 +4748,10 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
   "Linguriboh": {
     "pack": "Ai Booster Pack",
     "packUnlock": "Ai’s Conundrum"
+  },
+  "Link Party": {
+    "pack": "Varis Booster Pack",
+    "packUnlock": "Anything to Win"
   },
   "Link Turret": {
     "pack": "Playmaker Booster Pack",
@@ -5324,6 +4800,11 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Akiza Izinski Booster Pack",
     "packUnlock": "Welcome to the Fortune Cup",
     "challenge": "Yubel"
+  },
+  "Luster Pendulum, the Dracoslayer": {
+    "pack": "Declan Akaba Booster Pack",
+    "packUnlock": "Crow’s Crew",
+    "challenge": "Celina"
   },
   "Lyla, Lightsworn Sorceress": {
     "pack": "Akiza Izinski Booster Pack",
@@ -5393,19 +4874,10 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "packUnlock": "Go with the Flow",
     "challenge": "Pegasus (3)"
   },
-  "Madolche Lesson": {
-    "pack": "Cathy Katherine Booster Pack",
-    "packUnlock": "Go with the Flow"
-  },
   "Madolche Magileine": {
     "pack": "Cathy Katherine Booster Pack",
     "packUnlock": "Go with the Flow",
     "challenge": "Pegasus (3)"
-  },
-  "Madolche Marmalmaide": {
-    "pack": "Cathy Katherine Booster Pack",
-    "packUnlock": "Go with the Flow",
-    "challenge": "Pegasus (2)"
   },
   "Madolche Messengelato": {
     "pack": "Cathy Katherine Booster Pack",
@@ -5416,10 +4888,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Cathy Katherine Booster Pack",
     "packUnlock": "Go with the Flow",
     "challenge": "Pegasus (2)"
-  },
-  "Madolche Nights": {
-    "pack": "Cathy Katherine Booster Pack",
-    "packUnlock": "Go with the Flow"
   },
   "Madolche Petingcessoeur": {
     "pack": "Varis Booster Pack",
@@ -5447,14 +4915,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Cathy Katherine Booster Pack",
     "packUnlock": "Go with the Flow",
     "challenge": "Pegasus (3)"
-  },
-  "Madolche Waltz": {
-    "pack": "Cathy Katherine Booster Pack",
-    "packUnlock": "Go with the Flow"
-  },
-  "Madolchepalooza": {
-    "pack": "Cathy Katherine Booster Pack",
-    "packUnlock": "Go with the Flow"
   },
   "Mage Power": {
     "pack": "Yugi Booster Pack",
@@ -5485,10 +4945,9 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "packUnlock": "Formula for Success",
     "challenge": "Yami Bakura (2)"
   },
-  "Magical Meltdown": {
-    "pack": "Zuzu Boyle Booster Pack",
-    "packUnlock": "A Date With Fate",
-    "challenge": "Yuri"
+  "Magicalized Fusion": {
+    "pack": "Blue Angel Booster Pack",
+    "packUnlock": "Once Upon a Time"
   },
   "Magician Navigation": {
     "pack": "Yuya Sakaki Booster Pack",
@@ -5647,20 +5106,11 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Blue Angel Booster Pack",
     "packUnlock": "Once Upon a Time"
   },
-  "Mermail Abyssbalaen": {
-    "pack": "Shark Booster Pack",
-    "packUnlock": "Rockin’ and Rollin’"
-  },
   "Mermail Abyssdine": {
     "pack": "Shark Booster Pack",
     "packUnlock": "Rockin’ and Rollin’"
   },
   "Mermail Abyssgunde": {
-    "pack": "Shark Booster Pack",
-    "packUnlock": "Rockin’ and Rollin’",
-    "challenge": "Reginald Kastle"
-  },
-  "Mermail Abysshilde": {
     "pack": "Shark Booster Pack",
     "packUnlock": "Rockin’ and Rollin’",
     "challenge": "Reginald Kastle"
@@ -5675,10 +5125,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "packUnlock": "Rockin’ and Rollin’",
     "challenge": "Reginald Kastle"
   },
-  "Mermail Abysslung": {
-    "pack": "Shark Booster Pack",
-    "packUnlock": "Rockin’ and Rollin’"
-  },
   "Mermail Abyssmander": {
     "pack": "Shark Booster Pack",
     "packUnlock": "Rockin’ and Rollin’"
@@ -5687,14 +5133,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Shark Booster Pack",
     "packUnlock": "Rockin’ and Rollin’",
     "challenge": "Reginald Kastle"
-  },
-  "Mermail Abyssnerei": {
-    "pack": "Shark Booster Pack",
-    "packUnlock": "Rockin’ and Rollin’"
-  },
-  "Mermail Abyssnose": {
-    "pack": "Shark Booster Pack",
-    "packUnlock": "Rockin’ and Rollin’"
   },
   "Mermail Abyssocea": {
     "pack": "Shark Booster Pack",
@@ -5772,10 +5210,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Yuya Sakaki Booster Pack",
     "packUnlock": "Friendship Finale"
   },
-  "Meteor Dragon Red-Eyes Impact": {
-    "pack": "Joey Wheeler Booster Pack",
-    "packUnlock": "PaniK Attack"
-  },
   "Mezuki": {
     "pack": "Bakura Booster Pack",
     "packUnlock": "Attack from the Deep",
@@ -5789,9 +5223,17 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Grandpa Muto Booster Pack",
     "packUnlock": "The Heart of the Cards"
   },
+  "Millennium-Eyes Illusionist": {
+    "pack": "Bakura Booster Pack",
+    "packUnlock": "Attack from the Deep"
+  },
   "Mimicat": {
     "pack": "Bakura Booster Pack",
     "packUnlock": "Attack from the Deep"
+  },
+  "Mimir of the Nordic Ascendant": {
+    "pack": "Crow Booster Pack",
+    "packUnlock": "Digging Deeper"
   },
   "Minerva, Lightsworn Maiden": {
     "pack": "Akiza Izinski Booster Pack",
@@ -5867,6 +5309,11 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Crow Booster Pack",
     "packUnlock": "Digging Deeper"
   },
+  "Mithra the Thunder Vassal": {
+    "pack": "Declan Akaba Booster Pack",
+    "packUnlock": "Crow’s Crew",
+    "challenge": "Sylvio Sawatari"
+  },
   "Monster Reborn": {
     "pack": "Yugi Booster Pack",
     "packUnlock": "Duel Identity",
@@ -5877,55 +5324,11 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "packUnlock": "Rockin’ and Rollin’",
     "challenge": "Nash"
   },
-  "Morphtransition": {
-    "pack": "Leo/Luna Booster Pack",
-    "packUnlock": "The Lockdown Duel"
-  },
-  "Morphtronic Accelerator": {
-    "pack": "Leo/Luna Booster Pack",
-    "packUnlock": "The Lockdown Duel"
-  },
-  "Morphtronic Bind": {
-    "pack": "Leo/Luna Booster Pack",
-    "packUnlock": "The Lockdown Duel"
-  },
-  "Morphtronic Boarden": {
-    "pack": "Leo/Luna Booster Pack",
-    "packUnlock": "The Lockdown Duel"
-  },
-  "Morphtronic Boomboxen": {
-    "pack": "Leo/Luna Booster Pack",
-    "packUnlock": "The Lockdown Duel"
-  },
-  "Morphtronic Cameran": {
-    "pack": "Leo/Luna Booster Pack",
-    "packUnlock": "The Lockdown Duel"
-  },
   "Morphtronic Celfon": {
     "pack": "Leo/Luna Booster Pack",
     "packUnlock": "The Lockdown Duel"
   },
   "Morphtronic Clocken": {
-    "pack": "Leo/Luna Booster Pack",
-    "packUnlock": "The Lockdown Duel"
-  },
-  "Morphtronic Cord": {
-    "pack": "Leo/Luna Booster Pack",
-    "packUnlock": "The Lockdown Duel"
-  },
-  "Morphtronic Datatron": {
-    "pack": "Leo/Luna Booster Pack",
-    "packUnlock": "The Lockdown Duel"
-  },
-  "Morphtronic Engine": {
-    "pack": "Leo/Luna Booster Pack",
-    "packUnlock": "The Lockdown Duel"
-  },
-  "Morphtronic Forcefield": {
-    "pack": "Leo/Luna Booster Pack",
-    "packUnlock": "The Lockdown Duel"
-  },
-  "Morphtronic Lantron": {
     "pack": "Leo/Luna Booster Pack",
     "packUnlock": "The Lockdown Duel"
   },
@@ -5955,11 +5358,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Alexis Rhodes Booster Pack",
     "packUnlock": "The Next King of Games"
   },
-  "Musto, Oracle of Gusto": {
-    "pack": "Akiza Izinski Booster Pack",
-    "packUnlock": "Welcome to the Fortune Cup",
-    "challenge": "Halldor"
-  },
   "Mystic Tomato": {
     "pack": "Grandpa Muto Booster Pack",
     "packUnlock": "The Heart of the Cards",
@@ -5969,11 +5367,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Bakura Booster Pack",
     "packUnlock": "Attack from the Deep",
     "challenge": "Andre"
-  },
-  "Mystical Space Typhoon": {
-    "pack": "Yugi Booster Pack",
-    "packUnlock": "Duel Identity",
-    "challenge": "Odion (3)"
   },
   "Naelshaddoll Ariel": {
     "pack": "Ai Booster Pack",
@@ -6029,14 +5422,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Crow Booster Pack",
     "packUnlock": "Digging Deeper",
     "challenge": "Ray Shadows"
-  },
-  "Naturia Dragonfly": {
-    "pack": "Crow Booster Pack",
-    "packUnlock": "Digging Deeper"
-  },
-  "Naturia Eggplant": {
-    "pack": "Crow Booster Pack",
-    "packUnlock": "Digging Deeper"
   },
   "Naturia Landoise": {
     "pack": "Crow Booster Pack",
@@ -6095,10 +5480,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "packUnlock": "The Next King of Games",
     "challenge": "Vetrix"
   },
-  "Nekroz of Sophia": {
-    "pack": "Alexis Rhodes Booster Pack",
-    "packUnlock": "The Next King of Games"
-  },
   "Nekroz of Trishula": {
     "pack": "Alexis Rhodes Booster Pack",
     "packUnlock": "The Next King of Games",
@@ -6143,6 +5524,10 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Soulburner Booster Pack",
     "packUnlock": "Blue Gal’s Here!"
   },
+  "Neos Wiseman": {
+    "pack": "Jaden Yuki Booster Pack",
+    "packUnlock": "Magna Chum Laude"
+  },
   "Nephe Shaddoll Fusion": {
     "pack": "Jesse Anderson Booster Pack",
     "packUnlock": "A Reason to Win"
@@ -6173,6 +5558,10 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Shay Booster Pack",
     "packUnlock": "Obelisk Assault",
     "challenge": "Kagemaru"
+  },
+  "Nordic Relic Brisingamen": {
+    "pack": "Crow Booster Pack",
+    "packUnlock": "Digging Deeper"
   },
   "Nordic Relic Gungnir": {
     "pack": "Crow Booster Pack",
@@ -6232,6 +5621,10 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
   "Nurse Dragonmaid": {
     "pack": "Ai Booster Pack",
     "packUnlock": "Ai’s Conundrum"
+  },
+  "Nuvia the Wicked": {
+    "pack": "Seto Kaiba Booster Pack",
+    "packUnlock": "A Duel of Tears"
   },
   "Obelisk the Tormentor": {
     "pack": "Seto Kaiba Booster Pack",
@@ -6320,10 +5713,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Yuya Sakaki Booster Pack",
     "packUnlock": "Friendship Finale"
   },
-  "Odd-Eyes Wizard Dragon": {
-    "pack": "Soulburner Booster Pack",
-    "packUnlock": "Blue Gal’s Here!"
-  },
   "Odin, Father of the Aesir": {
     "pack": "Crow Booster Pack",
     "packUnlock": "Digging Deeper"
@@ -6397,11 +5786,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Chazz Princeton Booster Pack",
     "packUnlock": "Formula for Success"
   },
-  "Omega Summon": {
-    "pack": "Zuzu Boyle Booster Pack",
-    "packUnlock": "A Date With Fate",
-    "challenge": "Yuri"
-  },
   "Onslaught of the Fire Kings": {
     "pack": "Cathy Katherine Booster Pack",
     "packUnlock": "Go with the Flow",
@@ -6451,25 +5835,34 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Playmaker Booster Pack",
     "packUnlock": "My Name is Playmaker"
   },
+  "Overlay Regen": {
+    "pack": "Kite Tenjo Booster Pack",
+    "packUnlock": "Double Jeopardy",
+    "challenge": "Alito"
+  },
   "Overwind": {
     "pack": "Quinton Booster Pack",
     "packUnlock": "Feline Frenzy"
   },
-  "Paladin of Dark Dragon": {
-    "pack": "Joey Wheeler Booster Pack",
-    "packUnlock": "PaniK Attack"
+  "Palace of the Elemental Lords": {
+    "pack": "Bastion Misawa Booster Pack",
+    "packUnlock": "The Shadow Duelist"
   },
   "Paladin of White Dragon": {
     "pack": "Seto Kaiba Booster Pack",
     "packUnlock": "A Duel of Tears"
   },
+  "Pandemonium": {
+    "pack": "Alexis Rhodes Booster Pack",
+    "packUnlock": "The Next King of Games"
+  },
   "Parlor Dragonmaid": {
     "pack": "Ai Booster Pack",
     "packUnlock": "Ai’s Conundrum"
   },
-  "Parrot Dragon": {
-    "pack": "Kite Tenjo Booster Pack",
-    "packUnlock": "Double Jeopardy"
+  "Pendulum Area": {
+    "pack": "Gong Strong Booster Pack",
+    "packUnlock": "Swing Into Action"
   },
   "Pendulum Call": {
     "pack": "Yuya Sakaki Booster Pack",
@@ -6478,6 +5871,18 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
   "Pendulum Dimension": {
     "pack": "Soulburner Booster Pack",
     "packUnlock": "Blue Gal’s Here!"
+  },
+  "Pendulum Fusion": {
+    "pack": "Zuzu Boyle Booster Pack",
+    "packUnlock": "A Date With Fate"
+  },
+  "Pendulum Paradox": {
+    "pack": "Declan Akaba Booster Pack",
+    "packUnlock": "Crow’s Crew"
+  },
+  "Pendulumucho": {
+    "pack": "Yuya Sakaki Booster Pack",
+    "packUnlock": "Friendship Finale"
   },
   "Perfectly Ultimate Great Moth": {
     "pack": "Mai Valentine Booster Pack",
@@ -6582,23 +5987,14 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Ai Booster Pack",
     "packUnlock": "Ai’s Conundrum"
   },
-  "Pilica, Descendant of Gusto": {
-    "pack": "Akiza Izinski Booster Pack",
-    "packUnlock": "Welcome to the Fortune Cup",
-    "challenge": "Halldor"
+  "Poison Draw Frog": {
+    "pack": "Bastion Misawa Booster Pack",
+    "packUnlock": "The Shadow Duelist"
   },
   "Polymerization": {
     "pack": "Alexis Rhodes Booster Pack",
     "packUnlock": "The Next King of Games",
     "challenge": "Arkana (3)"
-  },
-  "Pot of Acquisitiveness": {
-    "pack": "Chazz Princeton Booster Pack",
-    "packUnlock": "Formula for Success"
-  },
-  "Pot of Avarice": {
-    "pack": "Leo/Luna Booster Pack",
-    "packUnlock": "The Lockdown Duel"
   },
   "Pot of Desires": {
     "pack": "Yuma Tsukumo Booster Pack",
@@ -6633,9 +6029,22 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "packUnlock": "The Lockdown Duel",
     "challenge": "Leo"
   },
+  "Preparation of Rites": {
+    "pack": "Joey Wheeler Booster Pack",
+    "packUnlock": "PaniK Attack",
+    "challenge": "Vetrix"
+  },
   "Prologue of the Destruction Swordsman": {
     "pack": "Yugi Booster Pack",
     "packUnlock": "Duel Identity"
+  },
+  "Psychic Ace": {
+    "pack": "Akiza Izinski Booster Pack",
+    "packUnlock": "Welcome to the Fortune Cup"
+  },
+  "Psychic Blade": {
+    "pack": "Gong Strong Booster Pack",
+    "packUnlock": "Swing Into Action"
   },
   "Psychic Commander": {
     "pack": "Akiza Izinski Booster Pack",
@@ -6694,10 +6103,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Playmaker Booster Pack",
     "packUnlock": "My Name is Playmaker"
   },
-  "Raging Cloudian": {
-    "pack": "Syrus Truesdale Booster Pack",
-    "packUnlock": "Field of Screams"
-  },
   "Raiden, Hand of the Lightsworn": {
     "pack": "Akiza Izinski Booster Pack",
     "packUnlock": "Welcome to the Fortune Cup",
@@ -6708,11 +6113,7 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "packUnlock": "The Heart of the Cards",
     "challenge": "Alister (1)"
   },
-  "Rain Storm": {
-    "pack": "Syrus Truesdale Booster Pack",
-    "packUnlock": "Field of Screams"
-  },
-  "Rainbow Kuriboh": {
+  "Rank-Down-Magic Numeron Fall": {
     "pack": "Yuma Tsukumo Booster Pack",
     "packUnlock": "Counter Offensive"
   },
@@ -6720,6 +6121,11 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Kite Tenjo Booster Pack",
     "packUnlock": "Double Jeopardy",
     "challenge": "Titan"
+  },
+  "Rank-Up-Magic Barian's Force": {
+    "pack": "Kite Tenjo Booster Pack",
+    "packUnlock": "Double Jeopardy",
+    "challenge": "Astral"
   },
   "Raregold Armor": {
     "pack": "Alexis Rhodes Booster Pack",
@@ -6779,29 +6185,12 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Jack Atlas Booster Pack",
     "packUnlock": "Second Round Showdown"
   },
-  "Red-Eyes Alternative Black Dragon": {
-    "pack": "Blue Angel Booster Pack",
-    "packUnlock": "Once Upon a Time"
-  },
   "Red-Eyes B. Dragon": {
     "pack": "Joey Wheeler Booster Pack",
     "packUnlock": "PaniK Attack",
     "campaign": "Fighting for a Friend"
   },
-  "Red-Eyes Black Flare Dragon": {
-    "pack": "Joey Wheeler Booster Pack",
-    "packUnlock": "PaniK Attack",
-    "campaign": "Fighting for a Friend"
-  },
   "Red-Eyes Black Metal Dragon": {
-    "pack": "Joey Wheeler Booster Pack",
-    "packUnlock": "PaniK Attack"
-  },
-  "Red-Eyes Burn": {
-    "pack": "Joey Wheeler Booster Pack",
-    "packUnlock": "PaniK Attack"
-  },
-  "Red-Eyes Darkness Dragon": {
     "pack": "Joey Wheeler Booster Pack",
     "packUnlock": "PaniK Attack"
   },
@@ -6835,10 +6224,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "packUnlock": "PaniK Attack",
     "campaign": "Fighting for a Friend"
   },
-  "Red-Eyes Toon Dragon": {
-    "pack": "Bakura Booster Pack",
-    "packUnlock": "Attack from the Deep"
-  },
   "Red-Eyes Wyvern": {
     "pack": "Joey Wheeler Booster Pack",
     "packUnlock": "PaniK Attack"
@@ -6860,18 +6245,28 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Bastion Misawa Booster Pack",
     "packUnlock": "The Shadow Duelist"
   },
+  "Reinforcement of the Army": {
+    "pack": "Grandpa Muto Booster Pack",
+    "packUnlock": "The Heart of the Cards",
+    "challenge": "Arkana (3)"
+  },
   "Rekindling": {
     "pack": "Jack Atlas Booster Pack",
     "packUnlock": "Second Round Showdown",
     "challenge": "Tyranno Hassleberry"
   },
+  "Release from Stone": {
+    "pack": "Bastion Misawa Booster Pack",
+    "packUnlock": "The Shadow Duelist",
+    "challenge": "Jim Crocodile Cook"
+  },
   "Release Restraint": {
     "pack": "Joey Wheeler Booster Pack",
     "packUnlock": "PaniK Attack"
   },
-  "Relinkuriboh": {
-    "pack": "Shay Booster Pack",
-    "packUnlock": "Obelisk Assault"
+  "Release, Reverse, Burst": {
+    "pack": "Yuma Tsukumo Booster Pack",
+    "packUnlock": "Counter Offensive"
   },
   "Relinquished": {
     "pack": "Bakura Booster Pack",
@@ -6880,6 +6275,10 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
   "Relinquished Fusion": {
     "pack": "Bakura Booster Pack",
     "packUnlock": "Attack from the Deep"
+  },
+  "Relinquished Spider": {
+    "pack": "Yusei Fudo Booster Pack",
+    "packUnlock": "A Score to Settle"
   },
   "Reload": {
     "pack": "Jaden Yuki Booster Pack",
@@ -6905,6 +6304,10 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
   "Return of the Red-Eyes": {
     "pack": "Joey Wheeler Booster Pack",
     "packUnlock": "PaniK Attack"
+  },
+  "Reverse Breaker": {
+    "pack": "Yuma Tsukumo Booster Pack",
+    "packUnlock": "Counter Offensive"
   },
   "Revival Rose": {
     "pack": "Akiza Izinski Booster Pack",
@@ -6933,6 +6336,10 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
   "Rising Fire": {
     "pack": "Soulburner Booster Pack",
     "packUnlock": "Blue Gal’s Here!"
+  },
+  "Rising Sun Slash": {
+    "pack": "Yuma Tsukumo Booster Pack",
+    "packUnlock": "Counter Offensive"
   },
   "Ritual Beast Ambush": {
     "pack": "Syrus Truesdale Booster Pack",
@@ -7022,27 +6429,7 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "packUnlock": "The Shadow Duelist",
     "challenge": "Rio Kastle"
   },
-  "Rose Archer": {
-    "pack": "Akiza Izinski Booster Pack",
-    "packUnlock": "Welcome to the Fortune Cup"
-  },
-  "Rose Fairy": {
-    "pack": "Akiza Izinski Booster Pack",
-    "packUnlock": "Welcome to the Fortune Cup"
-  },
   "Rose Lover": {
-    "pack": "Akiza Izinski Booster Pack",
-    "packUnlock": "Welcome to the Fortune Cup"
-  },
-  "Rose Paladin": {
-    "pack": "Akiza Izinski Booster Pack",
-    "packUnlock": "Welcome to the Fortune Cup"
-  },
-  "Rose Tentacles": {
-    "pack": "Akiza Izinski Booster Pack",
-    "packUnlock": "Welcome to the Fortune Cup"
-  },
-  "Rose Witch": {
     "pack": "Akiza Izinski Booster Pack",
     "packUnlock": "Welcome to the Fortune Cup"
   },
@@ -7060,10 +6447,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Akiza Izinski Booster Pack",
     "packUnlock": "Welcome to the Fortune Cup",
     "challenge": "Yubel"
-  },
-  "Sabatiel - The Philosopher's Stone": {
-    "pack": "Jaden Yuki Booster Pack",
-    "packUnlock": "Magna Chum Laude"
   },
   "Saber Reflection": {
     "pack": "Gong Strong Booster Pack",
@@ -7116,26 +6499,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Soulburner Booster Pack",
     "packUnlock": "Blue Gal’s Here!"
   },
-  "Salamangreat Emerald Eagle": {
-    "pack": "Playmaker Booster Pack",
-    "packUnlock": "My Name is Playmaker"
-  },
-  "Salamangreat Falco": {
-    "pack": "Playmaker Booster Pack",
-    "packUnlock": "My Name is Playmaker"
-  },
-  "Salamangreat Fennec": {
-    "pack": "Soulburner Booster Pack",
-    "packUnlock": "Blue Gal’s Here!"
-  },
-  "Salamangreat Fowl": {
-    "pack": "Soulburner Booster Pack",
-    "packUnlock": "Blue Gal’s Here!"
-  },
-  "Salamangreat Foxer": {
-    "pack": "Soulburner Booster Pack",
-    "packUnlock": "Blue Gal’s Here!"
-  },
   "Salamangreat Foxy": {
     "pack": "Playmaker Booster Pack",
     "packUnlock": "My Name is Playmaker"
@@ -7143,10 +6506,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
   "Salamangreat Gazelle": {
     "pack": "Soulburner Booster Pack",
     "packUnlock": "Blue Gal’s Here!"
-  },
-  "Salamangreat Gift": {
-    "pack": "Playmaker Booster Pack",
-    "packUnlock": "My Name is Playmaker"
   },
   "Salamangreat Heatleo": {
     "pack": "Playmaker Booster Pack",
@@ -7180,13 +6539,18 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Soulburner Booster Pack",
     "packUnlock": "Blue Gal’s Here!"
   },
+  "Salvage": {
+    "pack": "Shark Booster Pack",
+    "packUnlock": "Rockin’ and Rollin’",
+    "challenge": "Mako (3)"
+  },
   "Sanga of the Thunder": {
     "pack": "Joey Wheeler Booster Pack",
     "packUnlock": "PaniK Attack"
   },
-  "Sangan": {
-    "pack": "Bakura Booster Pack",
-    "packUnlock": "Attack from the Deep"
+  "Scapeghost": {
+    "pack": "Chazz Princeton Booster Pack",
+    "packUnlock": "Formula for Success"
   },
   "Scarlight Red Dragon Archfiend": {
     "pack": "Jack Atlas Booster Pack",
@@ -7202,12 +6566,25 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "packUnlock": "Swing Into Action",
     "challenge": "Bandit Keith (3)"
   },
+  "Scrap Breaker": {
+    "pack": "Gong Strong Booster Pack",
+    "packUnlock": "Swing Into Action"
+  },
   "Scrap Chimera": {
     "pack": "Gong Strong Booster Pack",
     "packUnlock": "Swing Into Action",
     "challenge": "Bandit Keith (2)"
   },
+  "Scrap Crash": {
+    "pack": "Gong Strong Booster Pack",
+    "packUnlock": "Swing Into Action"
+  },
   "Scrap Dragon": {
+    "pack": "Gong Strong Booster Pack",
+    "packUnlock": "Swing Into Action",
+    "challenge": "Bandit Keith (3)"
+  },
+  "Scrap Factory": {
     "pack": "Gong Strong Booster Pack",
     "packUnlock": "Swing Into Action",
     "challenge": "Bandit Keith (3)"
@@ -7222,10 +6599,18 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "packUnlock": "Swing Into Action",
     "challenge": "Bandit Keith (2)"
   },
+  "Scrap Hunter": {
+    "pack": "Gong Strong Booster Pack",
+    "packUnlock": "Swing Into Action"
+  },
   "Scrap Kong": {
     "pack": "Gong Strong Booster Pack",
     "packUnlock": "Swing Into Action",
     "challenge": "Bandit Keith (2)"
+  },
+  "Scrap Lube": {
+    "pack": "Gong Strong Booster Pack",
+    "packUnlock": "Swing Into Action"
   },
   "Scrap Orthros": {
     "pack": "Gong Strong Booster Pack",
@@ -7301,42 +6686,22 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "packUnlock": "A Reason to Win",
     "challenge": "Quattro"
   },
-  "Shaddoll Hound": {
-    "pack": "Jesse Anderson Booster Pack",
-    "packUnlock": "A Reason to Win",
-    "challenge": "Quattro"
-  },
-  "Shaddoll Squamata": {
-    "pack": "Jesse Anderson Booster Pack",
-    "packUnlock": "A Reason to Win",
-    "challenge": "Quattro"
-  },
-  "Shaddoll Zefracore": {
-    "pack": "Declan Akaba Booster Pack",
-    "packUnlock": "Crow’s Crew",
-    "challenge": "Declan Akaba"
-  },
-  "Shaddoll Zefranaga": {
-    "pack": "Declan Akaba Booster Pack",
-    "packUnlock": "Crow’s Crew",
-    "challenge": "Declan Akaba"
-  },
-  "Shadow Toon": {
-    "pack": "Bakura Booster Pack",
-    "packUnlock": "Attack from the Deep"
-  },
   "Shafu, the Wheeled Mayakashi": {
     "pack": "Jack Atlas Booster Pack",
     "packUnlock": "Second Round Showdown"
-  },
-  "Shelrokket Dragon": {
-    "pack": "Playmaker Booster Pack",
-    "packUnlock": "My Name is Playmaker"
   },
   "Shien's Smoke Signal": {
     "pack": "Tetsu Trudge Booster Pack",
     "packUnlock": "Ready, Set, Duel",
     "challenge": "Testu Trudge"
+  },
+  "Shining Draw": {
+    "pack": "Soulburner Booster Pack",
+    "packUnlock": "Blue Gal’s Here!"
+  },
+  "Shining Hope Road": {
+    "pack": "Yuma Tsukumo Booster Pack",
+    "packUnlock": "Counter Offensive"
   },
   "Shiranui Samurai": {
     "pack": "Gong Strong Booster Pack",
@@ -7449,6 +6814,11 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "packUnlock": "Duel Identity",
     "challenge": "Chazz Princeton"
   },
+  "Silent Paladin": {
+    "pack": "Yugi Booster Pack",
+    "packUnlock": "Duel Identity",
+    "challenge": "Knight of Hanoi"
+  },
   "Silent Sword Slash": {
     "pack": "Yugi Booster Pack",
     "packUnlock": "Duel Identity",
@@ -7487,10 +6857,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "packUnlock": "A Duel of Tears",
     "challenge": "Seto (3)"
   },
-  "Silverrokket Dragon": {
-    "pack": "Varis Booster Pack",
-    "packUnlock": "Anything to Win"
-  },
   "Six Samurai United": {
     "pack": "Tetsu Trudge Booster Pack",
     "packUnlock": "Ready, Set, Duel",
@@ -7513,6 +6879,10 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
   "Sky Galloping Gaia the Dragon Champion": {
     "pack": "Yugi Booster Pack",
     "packUnlock": "Duel Identity"
+  },
+  "Sky Iris": {
+    "pack": "Yuya Sakaki Booster Pack",
+    "packUnlock": "Friendship Finale"
   },
   "Sky Striker Ace - Hayate": {
     "pack": "Shay Booster Pack",
@@ -7587,6 +6957,10 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "packUnlock": "Duel Identity",
     "campaign": "The Final Duel · Yami"
   },
+  "Slime Toad": {
+    "pack": "Bastion Misawa Booster Pack",
+    "packUnlock": "The Shadow Duelist"
+  },
   "Snoww, Unlight of Dark World": {
     "pack": "Bastion Misawa Booster Pack",
     "packUnlock": "The Shadow Duelist",
@@ -7596,29 +6970,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Akiza Izinski Booster Pack",
     "packUnlock": "Welcome to the Fortune Cup",
     "challenge": "Yubel"
-  },
-  "Solemn Authority": {
-    "pack": "Crow Booster Pack",
-    "packUnlock": "Digging Deeper"
-  },
-  "Solemn Judgment": {
-    "pack": "Alexis Rhodes Booster Pack",
-    "packUnlock": "The Next King of Games",
-    "challenge": "Yami Bakura (1)"
-  },
-  "Solemn Scolding": {
-    "pack": "Alexis Rhodes Booster Pack",
-    "packUnlock": "The Next King of Games"
-  },
-  "Solemn Strike": {
-    "pack": "Alexis Rhodes Booster Pack",
-    "packUnlock": "The Next King of Games",
-    "challenge": "Lulu"
-  },
-  "Solemn Warning": {
-    "pack": "Alexis Rhodes Booster Pack",
-    "packUnlock": "The Next King of Games",
-    "challenge": "Odion (1)"
   },
   "Solemn Wishes": {
     "pack": "Jesse Anderson Booster Pack",
@@ -7706,11 +7057,21 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Yugi Booster Pack",
     "packUnlock": "Duel Identity"
   },
-  "Sphere Kuriboh": {
-    "pack": "Gong Strong Booster Pack",
-    "packUnlock": "Swing Into Action"
+  "Spellbook of Power": {
+    "pack": "Yuma Tsukumo Booster Pack",
+    "packUnlock": "Counter Offensive",
+    "challenge": "Ishizu (3)"
+  },
+  "Spellbook of Secrets": {
+    "pack": "Yuma Tsukumo Booster Pack",
+    "packUnlock": "Counter Offensive",
+    "challenge": "Ishizu (3)"
   },
   "Sphinx Teleia": {
+    "pack": "Yugi Booster Pack",
+    "packUnlock": "Duel Identity"
+  },
+  "Spiral Spear Strike": {
     "pack": "Yugi Booster Pack",
     "packUnlock": "Duel Identity"
   },
@@ -7741,18 +7102,26 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Syrus Truesdale Booster Pack",
     "packUnlock": "Field of Screams"
   },
+  "Spiritual Fire Art - Kurenai": {
+    "pack": "Jesse Anderson Booster Pack",
+    "packUnlock": "A Reason to Win"
+  },
   "Spiritual Water Art - Aoi": {
     "pack": "Jesse Anderson Booster Pack",
     "packUnlock": "A Reason to Win"
+  },
+  "Spool Code": {
+    "pack": "Ai Booster Pack",
+    "packUnlock": "Ai’s Conundrum"
   },
   "Spore": {
     "pack": "Akiza Izinski Booster Pack",
     "packUnlock": "Welcome to the Fortune Cup",
     "challenge": "Dextra"
   },
-  "Squib Draw": {
-    "pack": "Playmaker Booster Pack",
-    "packUnlock": "My Name is Playmaker"
+  "SPYRAL Super Agent": {
+    "pack": "Tetsu Trudge Booster Pack",
+    "packUnlock": "Ready, Set, Duel"
   },
   "Stardust Assault Warrior": {
     "pack": "Yusei Fudo Booster Pack",
@@ -7793,10 +7162,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Joey Wheeler Booster Pack",
     "packUnlock": "PaniK Attack"
   },
-  "Summon Cloud": {
-    "pack": "Syrus Truesdale Booster Pack",
-    "packUnlock": "Field of Screams"
-  },
   "Super Polymerization": {
     "pack": "Jaden Yuki Booster Pack",
     "packUnlock": "Magna Chum Laude",
@@ -7813,6 +7178,10 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
   "Supreme King Dragon Darkwurm": {
     "pack": "Yuya Sakaki Booster Pack",
     "packUnlock": "Friendship Finale"
+  },
+  "Supreme King's Castle": {
+    "pack": "Soulburner Booster Pack",
+    "packUnlock": "Blue Gal’s Here!"
   },
   "Swap Frog": {
     "pack": "Bastion Misawa Booster Pack",
@@ -7841,6 +7210,10 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
   "Synkron Resonator": {
     "pack": "Jack Atlas Booster Pack",
     "packUnlock": "Second Round Showdown"
+  },
+  "SZW - Fenrir Sword": {
+    "pack": "Yuma Tsukumo Booster Pack",
+    "packUnlock": "Counter Offensive"
   },
   "T.A.D.P.O.L.E.": {
     "pack": "Bastion Misawa Booster Pack",
@@ -7918,9 +7291,9 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "packUnlock": "A Score to Settle",
     "challenge": "Antinomy"
   },
-  "Tactical Exchanger": {
-    "pack": "Varis Booster Pack",
-    "packUnlock": "Anything to Win"
+  "TA.I. Strike": {
+    "pack": "Ai Booster Pack",
+    "packUnlock": "Ai’s Conundrum"
   },
   "Tanngnjostr of the Nordic Beasts": {
     "pack": "Crow Booster Pack",
@@ -7931,6 +7304,10 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Crow Booster Pack",
     "packUnlock": "Digging Deeper",
     "challenge": "Dragan"
+  },
+  "Tao the Chanter": {
+    "pack": "Shark Booster Pack",
+    "packUnlock": "Rockin’ and Rollin’"
   },
   "Taotie, Shadow of the Yang Zing": {
     "pack": "Jack Atlas Booster Pack",
@@ -7954,18 +7331,14 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "packUnlock": "A Score to Settle",
     "challenge": "Antinomy"
   },
-  "TGX1-HL": {
-    "pack": "Yusei Fudo Booster Pack",
-    "packUnlock": "A Score to Settle"
-  },
-  "TGX3-DX2": {
-    "pack": "Yusei Fudo Booster Pack",
-    "packUnlock": "A Score to Settle"
-  },
   "The Agent of Creation - Venus": {
     "pack": "Bakura Booster Pack",
     "packUnlock": "Attack from the Deep",
     "challenge": "Andre"
+  },
+  "The Agent of Entropy - Uranus": {
+    "pack": "Bakura Booster Pack",
+    "packUnlock": "Attack from the Deep"
   },
   "The Agent of Force - Mars": {
     "pack": "Bakura Booster Pack",
@@ -7975,10 +7348,38 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Bakura Booster Pack",
     "packUnlock": "Attack from the Deep"
   },
+  "The Agent of Miracles - Jupiter": {
+    "pack": "Bakura Booster Pack",
+    "packUnlock": "Attack from the Deep",
+    "challenge": "Tea Gardner (3)"
+  },
+  "The Agent of Mystery - Earth": {
+    "pack": "Bakura Booster Pack",
+    "packUnlock": "Attack from the Deep",
+    "challenge": "Tea Gardner (3)"
+  },
   "The Agent of Wisdom - Mercury": {
     "pack": "Bakura Booster Pack",
     "packUnlock": "Attack from the Deep",
     "challenge": "Tea Gardner (2)"
+  },
+  "The Black Stone of Legend": {
+    "pack": "Joey Wheeler Booster Pack",
+    "packUnlock": "PaniK Attack"
+  },
+  "The Claw of Hermos": {
+    "pack": "Joey Wheeler Booster Pack",
+    "packUnlock": "PaniK Attack",
+    "campaign": "A Duel with Dartz!"
+  },
+  "The Dark Creator": {
+    "pack": "Jaden Yuki Booster Pack",
+    "packUnlock": "Magna Chum Laude",
+    "challenge": "Titan"
+  },
+  "The Door of Destiny": {
+    "pack": "Yuma Tsukumo Booster Pack",
+    "packUnlock": "Counter Offensive"
   },
   "The Dragon Dwelling in the Deep": {
     "pack": "Jack Atlas Booster Pack",
@@ -8008,6 +7409,11 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Crow Booster Pack",
     "packUnlock": "Digging Deeper"
   },
+  "The Fang of Critias": {
+    "pack": "Seto Kaiba Booster Pack",
+    "packUnlock": "A Duel of Tears",
+    "campaign": "A Duel with Dartz!"
+  },
   "The First Sarcophagus": {
     "pack": "Yugi Booster Pack",
     "packUnlock": "Duel Identity"
@@ -8015,10 +7421,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
   "The Flute of Summoning Dragon": {
     "pack": "Seto Kaiba Booster Pack",
     "packUnlock": "A Duel of Tears"
-  },
-  "The Flute of Summoning Kuriboh": {
-    "pack": "Jaden Yuki Booster Pack",
-    "packUnlock": "Magna Chum Laude"
   },
   "The Gates of Dark World": {
     "pack": "Bastion Misawa Booster Pack",
@@ -8094,10 +7496,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Shay Booster Pack",
     "packUnlock": "Obelisk Assault"
   },
-  "The Phantom Knights of Wrong Magnetring": {
-    "pack": "Shay Booster Pack",
-    "packUnlock": "Obelisk Assault"
-  },
   "The Phantom Knights' Rank-Up-Magic Launch": {
     "pack": "Shay Booster Pack",
     "packUnlock": "Obelisk Assault"
@@ -8165,6 +7563,10 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "packUnlock": "Attack from the Deep",
     "campaign": "The Final Face Off"
   },
+  "The Winged Dragon of Ra - Immortal Phoenix": {
+    "pack": "Bakura Booster Pack",
+    "packUnlock": "Attack from the Deep"
+  },
   "The Winged Dragon of Ra - Sphere Mode": {
     "pack": "Bakura Booster Pack",
     "packUnlock": "Attack from the Deep"
@@ -8182,9 +7584,9 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "packUnlock": "Digging Deeper",
     "challenge": "Dragan"
   },
-  "Thorn of Malice": {
-    "pack": "Akiza Izinski Booster Pack",
-    "packUnlock": "Welcome to the Fortune Cup"
+  "Thousand-Eyes Idol": {
+    "pack": "Bakura Booster Pack",
+    "packUnlock": "Attack from the Deep"
   },
   "Thousand-Eyes Restrict": {
     "pack": "Bakura Booster Pack",
@@ -8242,11 +7644,7 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "packUnlock": "Friendship Finale",
     "challenge": "Yuya Sakaki"
   },
-  "Toon Ancient Gear Golem": {
-    "pack": "Bakura Booster Pack",
-    "packUnlock": "Attack from the Deep"
-  },
-  "Toon Barrel Dragon": {
+  "Toon Briefcase": {
     "pack": "Bakura Booster Pack",
     "packUnlock": "Attack from the Deep"
   },
@@ -8304,10 +7702,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "packUnlock": "A Duel of Tears",
     "challenge": "Vetrix"
   },
-  "Transcendent Wings": {
-    "pack": "Jaden Yuki Booster Pack",
-    "packUnlock": "Magna Chum Laude"
-  },
   "Transcode Talker": {
     "pack": "Playmaker Booster Pack",
     "packUnlock": "My Name is Playmaker"
@@ -8325,6 +7719,15 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Yugi Booster Pack",
     "packUnlock": "Duel Identity",
     "challenge": "Playmaker"
+  },
+  "Triamid Sphinx": {
+    "pack": "Gong Strong Booster Pack",
+    "packUnlock": "Swing Into Action",
+    "challenge": "The Sledgehammer"
+  },
+  "Triangle Ecstasy Spark": {
+    "pack": "Mai Valentine Booster Pack",
+    "packUnlock": "The Ultimate Great Moth"
   },
   "Trickstar Band Sweet Guitar": {
     "pack": "Blue Angel Booster Pack",
@@ -8421,10 +7824,9 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Jack Atlas Booster Pack",
     "packUnlock": "Second Round Showdown"
   },
-  "Twin Twisters": {
-    "pack": "Zuzu Boyle Booster Pack",
-    "packUnlock": "A Date With Fate",
-    "challenge": "Yugi Muto"
+  "Tuning": {
+    "pack": "Yusei Fudo Booster Pack",
+    "packUnlock": "A Score to Settle"
   },
   "Twin-Headed Thunder Dragon": {
     "pack": "Seto Kaiba Booster Pack",
@@ -8504,6 +7906,23 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "packUnlock": "The Ultimate Great Moth",
     "challenge": "Seeker (3)"
   },
+  "Urgent Tuning": {
+    "pack": "Yusei Fudo Booster Pack",
+    "packUnlock": "A Score to Settle"
+  },
+  "Utopia Buster": {
+    "pack": "Yuma Tsukumo Booster Pack",
+    "packUnlock": "Counter Offensive",
+    "challenge": "Astral"
+  },
+  "Utopic Onomatopoeia": {
+    "pack": "Soulburner Booster Pack",
+    "packUnlock": "Blue Gal’s Here!"
+  },
+  "V Salamander": {
+    "pack": "Yuma Tsukumo Booster Pack",
+    "packUnlock": "Counter Offensive"
+  },
   "V-Tiger Jet": {
     "pack": "Seto Kaiba Booster Pack",
     "packUnlock": "A Duel of Tears"
@@ -8517,14 +7936,15 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "packUnlock": "Duel Identity",
     "campaign": "The Final Duel · Little Yugi"
   },
+  "Vector Pendulum, the Dracoverlord": {
+    "pack": "Declan Akaba Booster Pack",
+    "packUnlock": "Crow’s Crew",
+    "challenge": "Celina"
+  },
   "Verdant Sanctuary": {
     "pack": "Leo/Luna Booster Pack",
     "packUnlock": "The Lockdown Duel",
     "challenge": "Weevil (2)"
-  },
-  "Vijam the Cubic Seed": {
-    "pack": "Seto Kaiba Booster Pack",
-    "packUnlock": "A Duel of Tears"
   },
   "Virgil, Rock Star of the Burning Abyss": {
     "pack": "Shay Booster Pack",
@@ -8535,6 +7955,20 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Jaden Yuki Booster Pack",
     "packUnlock": "Magna Chum Laude"
   },
+  "Volcanic Blaster": {
+    "pack": "Syrus Truesdale Booster Pack",
+    "packUnlock": "Field of Screams"
+  },
+  "Volcanic Counter": {
+    "pack": "Syrus Truesdale Booster Pack",
+    "packUnlock": "Field of Screams",
+    "challenge": "Axel Brodie"
+  },
+  "Volcanic Doomfire": {
+    "pack": "Syrus Truesdale Booster Pack",
+    "packUnlock": "Field of Screams",
+    "challenge": "Axel Brodie"
+  },
   "Volcanic Eruption": {
     "pack": "Bastion Misawa Booster Pack",
     "packUnlock": "The Shadow Duelist"
@@ -8544,6 +7978,10 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "packUnlock": "Field of Screams"
   },
   "Volcanic Queen": {
+    "pack": "Syrus Truesdale Booster Pack",
+    "packUnlock": "Field of Screams"
+  },
+  "Volcanic Rat": {
     "pack": "Syrus Truesdale Booster Pack",
     "packUnlock": "Field of Screams"
   },
@@ -8612,11 +8050,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "packUnlock": "A Duel of Tears",
     "challenge": "Strings (3)"
   },
-  "Whirlwind of Gusto": {
-    "pack": "Akiza Izinski Booster Pack",
-    "packUnlock": "Welcome to the Fortune Cup",
-    "challenge": "Halldor"
-  },
   "Wightmare": {
     "pack": "Yugi Booster Pack",
     "packUnlock": "Duel Identity",
@@ -8674,11 +8107,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "packUnlock": "Feline Frenzy",
     "challenge": "Cathy Katherine"
   },
-  "Wind-Up Knight": {
-    "pack": "Quinton Booster Pack",
-    "packUnlock": "Feline Frenzy",
-    "challenge": "Cathy Katherine"
-  },
   "Wind-Up Magician": {
     "pack": "Quinton Booster Pack",
     "packUnlock": "Feline Frenzy",
@@ -8699,10 +8127,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "packUnlock": "Feline Frenzy",
     "challenge": "Cathy Katherine"
   },
-  "Wind-Up Snail": {
-    "pack": "Quinton Booster Pack",
-    "packUnlock": "Feline Frenzy"
-  },
   "Wind-Up Soldier": {
     "pack": "Quinton Booster Pack",
     "packUnlock": "Feline Frenzy",
@@ -8718,20 +8142,7 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "packUnlock": "Welcome to the Fortune Cup",
     "challenge": "Halldor"
   },
-  "Windaar, Sage of Gusto": {
-    "pack": "Akiza Izinski Booster Pack",
-    "packUnlock": "Welcome to the Fortune Cup",
-    "challenge": "Halldor"
-  },
   "Winged Kuriboh": {
-    "pack": "Jaden Yuki Booster Pack",
-    "packUnlock": "Magna Chum Laude"
-  },
-  "Winged Kuriboh LV10": {
-    "pack": "Jaden Yuki Booster Pack",
-    "packUnlock": "Magna Chum Laude"
-  },
-  "Winged Kuriboh LV9": {
     "pack": "Jaden Yuki Booster Pack",
     "packUnlock": "Magna Chum Laude"
   },
@@ -8795,6 +8206,11 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Ai Booster Pack",
     "packUnlock": "Ai’s Conundrum"
   },
+  "Wizard Buster Destruction Sword": {
+    "pack": "Yugi Booster Pack",
+    "packUnlock": "Duel Identity",
+    "challenge": "Alister (1)"
+  },
   "Wonder Wand": {
     "pack": "Yuma Tsukumo Booster Pack",
     "packUnlock": "Counter Offensive",
@@ -8840,39 +8256,27 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Playmaker Booster Pack",
     "packUnlock": "My Name is Playmaker"
   },
-  "World Legacy Awakens": {
-    "pack": "Playmaker Booster Pack",
-    "packUnlock": "My Name is Playmaker"
-  },
-  "World Legacy Bestowal": {
-    "pack": "Varis Booster Pack",
-    "packUnlock": "Anything to Win"
-  },
-  "World Legacy Clash": {
-    "pack": "Playmaker Booster Pack",
-    "packUnlock": "My Name is Playmaker"
-  },
-  "World Legacy Cliffhanger": {
-    "pack": "Varis Booster Pack",
-    "packUnlock": "Anything to Win"
-  },
   "World Legacy Guardragon Mardark": {
     "pack": "Varis Booster Pack",
     "packUnlock": "Anything to Win"
   },
-  "World Legacy in Shadow": {
+  "World Legacy Key": {
     "pack": "Playmaker Booster Pack",
     "packUnlock": "My Name is Playmaker"
   },
-  "World Legacy Pawns": {
+  "World Legacy Scars": {
     "pack": "Playmaker Booster Pack",
     "packUnlock": "My Name is Playmaker"
   },
-  "World Legacy Survivor": {
+  "World Legacy Whispers": {
     "pack": "Playmaker Booster Pack",
     "packUnlock": "My Name is Playmaker"
   },
-  "World Legacy's Mind Meld": {
+  "World Legacy's Memory": {
+    "pack": "Playmaker Booster Pack",
+    "packUnlock": "My Name is Playmaker"
+  },
+  "World Legacy's Secret": {
     "pack": "Playmaker Booster Pack",
     "packUnlock": "My Name is Playmaker"
   },
@@ -8890,14 +8294,6 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Gong Strong Booster Pack",
     "packUnlock": "Swing Into Action",
     "challenge": "Kit Blade"
-  },
-  "X-Saber Anu Piranha": {
-    "pack": "Gong Strong Booster Pack",
-    "packUnlock": "Swing Into Action"
-  },
-  "X-Saber Axel": {
-    "pack": "Gong Strong Booster Pack",
-    "packUnlock": "Swing Into Action"
   },
   "X-Saber Pashuul": {
     "pack": "Gong Strong Booster Pack",
@@ -9054,37 +8450,10 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "packUnlock": "Crow’s Crew",
     "challenge": "Declan Akaba"
   },
-  "Zefrasaber, Swordmaster of the Nekroz": {
-    "pack": "Declan Akaba Booster Pack",
-    "packUnlock": "Crow’s Crew"
-  },
-  "Zefraxa, Flame Beast of the Nekroz": {
-    "pack": "Declan Akaba Booster Pack",
-    "packUnlock": "Crow’s Crew",
-    "challenge": "Declan Akaba"
-  },
   "Zefraxi, Treasure of the Yang Zing": {
     "pack": "Declan Akaba Booster Pack",
     "packUnlock": "Crow’s Crew",
     "challenge": "Declan Akaba"
-  },
-  "Zenmaiday": {
-    "pack": "Quinton Booster Pack",
-    "packUnlock": "Feline Frenzy"
-  },
-  "Zenmailfunction": {
-    "pack": "Quinton Booster Pack",
-    "packUnlock": "Feline Frenzy",
-    "challenge": "Cathy Katherine"
-  },
-  "Zenmailstrom": {
-    "pack": "Quinton Booster Pack",
-    "packUnlock": "Feline Frenzy",
-    "challenge": "Cathy Katherine"
-  },
-  "Zenmairch": {
-    "pack": "Quinton Booster Pack",
-    "packUnlock": "Feline Frenzy"
   },
   "Zombie Master": {
     "pack": "Bakura Booster Pack",
