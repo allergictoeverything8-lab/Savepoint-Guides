@@ -25,6 +25,7 @@ import type { GuideSection, SideQuestWalkthrough } from "../types";
 import { classifyQuest, questTypeLabel } from "../quest-classification";
 import { getBanStatus2020 } from "../data/banlist-2020";
 import { getCardAcquisition } from "../data/yugioh-card-acquisition";
+import { getDeckRecipe } from "../data/yugioh-deck-recipes";
 
 function ProseBlock({
   block,
@@ -414,20 +415,29 @@ function SideQuestCard({ sideQuest }: { sideQuest: SideQuestWalkthrough }) {
   );
 }
 
-function deckCardLabel(card: string): string {
+function deckCardLabel(card: string, copies?: number): string {
   const status = getBanStatus2020(card);
+  const prefix = copies ?? (status === "limited" ? 1 : status === "semi-limited" ? 2 : 3);
   if (status === "forbidden") return `0× ${card} (Forbidden)`;
-  if (status === "limited") return `1× ${card} (Limited)`;
-  if (status === "semi-limited") return `2× ${card} (Semi-Limited)`;
-  return `Up to 3× ${card}`;
+  if (status === "limited") return `${prefix}× ${card} (Limited)`;
+  if (status === "semi-limited") return `${prefix}× ${card} (Semi-Limited)`;
+  return copies === undefined ? `Up to 3× ${card}` : `${prefix}× ${card}`;
 }
 
-function DeckCardListItem({ card }: { card: string }) {
+function DeckCardListItem({
+  card,
+  copies,
+}: {
+  card: string;
+  copies?: number;
+}) {
   const acquisition = getCardAcquisition(card);
 
   return (
     <li className="deck-card-source">
-      <span className="deck-card-source__name">{deckCardLabel(card)}</span>
+      <span className="deck-card-source__name">
+        {deckCardLabel(card, copies)}
+      </span>
       {acquisition ? (
         <span className="deck-card-source__locations">
           <span>
@@ -495,7 +505,9 @@ function DeckBlock({
         {block.summary && <p>{block.summary}</p>}
       </header>
       <div className="deck-builds">
-        {block.builds.map((deck) => (
+        {block.builds.map((deck) => {
+          const recipe = getDeckRecipe(deck.name);
+          return (
           <article className="deck-build" key={deck.name}>
             <header className="deck-build__header">
               <div className="deck-build__badges">
@@ -527,24 +539,82 @@ function DeckBlock({
                 </span>
               </p>
             )}
-            <div className="deck-build__lists">
-              <div>
-                <h5>Core engine</h5>
-                <ul>
-                  {deck.core.map((card) => (
-                    <DeckCardListItem card={card} key={card} />
-                  ))}
-                </ul>
+            {recipe ? (
+              <div className="deck-recipe">
+                <div className="deck-recipe__header">
+                  <h5>Main Deck · 40 cards</h5>
+                  <span>Exact recipe · April 2020 legal</span>
+                </div>
+                {(
+                  [
+                    ["monster", "Monsters"],
+                    ["spell", "Spells"],
+                    ["trap", "Traps"],
+                  ] as const
+                ).map(([kind, label]) => {
+                  const cards = recipe.main.filter(
+                    (card) => card.kind === kind,
+                  );
+                  if (cards.length === 0) return null;
+                  const count = cards.reduce(
+                    (sum, card) => sum + card.count,
+                    0,
+                  );
+                  return (
+                    <div className="deck-recipe__group" key={kind}>
+                      <h6>
+                        {label} · {count}
+                      </h6>
+                      <ul>
+                        {cards.map((card) => (
+                          <DeckCardListItem
+                            card={card.name}
+                            copies={card.count}
+                            key={card.name}
+                          />
+                        ))}
+                      </ul>
+                    </div>
+                  );
+                })}
+                {recipe.extra.length > 0 && (
+                  <div className="deck-recipe__group deck-recipe__group--extra">
+                    <h6>
+                      Extra Deck · {recipe.extra.length} card
+                      {recipe.extra.length === 1 ? "" : "s"}
+                    </h6>
+                    <ul>
+                      {recipe.extra.map((card) => (
+                        <DeckCardListItem
+                          card={card.name}
+                          copies={card.count}
+                          key={card.name}
+                        />
+                      ))}
+                    </ul>
+                  </div>
+                )}
               </div>
-              <div>
-                <h5>Flex / tech</h5>
-                <ul>
-                  {deck.flex.map((card) => (
-                    <DeckCardListItem card={card} key={card} />
-                  ))}
-                </ul>
+            ) : (
+              <div className="deck-build__lists">
+                <div>
+                  <h5>Core engine</h5>
+                  <ul>
+                    {deck.core.map((card) => (
+                      <DeckCardListItem card={card} key={card} />
+                    ))}
+                  </ul>
+                </div>
+                <div>
+                  <h5>Flex / tech</h5>
+                  <ul>
+                    {deck.flex.map((card) => (
+                      <DeckCardListItem card={card} key={card} />
+                    ))}
+                  </ul>
+                </div>
               </div>
-            </div>
+            )}
             <div className="deck-build__plan">
               <h5>How it plays</h5>
               <ol>
@@ -557,7 +627,8 @@ function DeckBlock({
               </ol>
             </div>
           </article>
-        ))}
+          );
+        })}
       </div>
     </section>
   );
