@@ -754,6 +754,13 @@ const yuGiOhGuideBase: Guide = {
       icon: "gem",
       blocks: [
         {
+          type: "callout",
+          tone: "warning",
+          title: "Pack contents are not an online-legal deck list",
+          body:
+            "Some cards listed here are Forbidden under the April 2020 Advanced Format list used for online play—for example Pot of Greed, Harpie’s Feather Duster, Graceful Charity, and Heavy Storm. They can remain collection or PvE curiosities, but do not put them into an online deck. Use 1 copy of each Limited card, 2 of each Semi-Limited card, and up to 3 of an Unlimited card.",
+        },
+        {
           type: "table",
           title: "Duel Monsters packs",
           columns: ["Pack", "Scenario to clear"],

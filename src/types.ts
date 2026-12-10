@@ -40,6 +40,7 @@ export interface DeckBuild {
   flex: string[];
   plan: string[];
   source: string;
+  legalityNote?: string;
 }
 
 export interface TreasurePickup {

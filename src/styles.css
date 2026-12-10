@@ -2389,6 +2389,34 @@ tbody tr:hover {
   text-transform: uppercase;
 }
 
+.deck-build__legality {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  margin: 0 0 15px;
+  border: 1px solid rgba(210, 247, 120, 0.16);
+  border-radius: 10px;
+  background: rgba(210, 247, 120, 0.035);
+  color: var(--muted);
+  padding: 10px 12px;
+  font-size: 9px;
+  line-height: 1.65;
+}
+
+.deck-build__legality svg {
+  flex: 0 0 auto;
+  margin-top: 2px;
+  color: var(--accent);
+}
+
+.deck-build__legality strong {
+  display: block;
+  color: var(--accent);
+  font-size: 8px;
+  letter-spacing: 0.7px;
+  text-transform: uppercase;
+}
+
 .deck-build__lists {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
