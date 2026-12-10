@@ -4,18 +4,18 @@ export const deckRecipes: Record<string, DeckRecipe> = {
   "Exodia the Forbidden One": {
     "main": [
       {
-        "name": "Avatar of The Pot",
-        "count": 2,
-        "kind": "monster"
-      },
-      {
         "name": "Exodia Necross",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
         "name": "Exodia the Forbidden One",
         "count": 1,
+        "kind": "monster"
+      },
+      {
+        "name": "Kuriboh",
+        "count": 3,
         "kind": "monster"
       },
       {
@@ -39,38 +39,13 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "monster"
       },
       {
-        "name": "Book of Eclipse",
-        "count": 2,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Life",
-        "count": 2,
-        "kind": "spell"
-      },
-      {
         "name": "Book of Moon",
         "count": 3,
         "kind": "spell"
       },
       {
-        "name": "Book of Secret Arts",
-        "count": 2,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Taiyou",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Chaos Greed",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
         "name": "Contract with Exodia",
-        "count": 1,
+        "count": 3,
         "kind": "spell"
       },
       {
@@ -109,18 +84,13 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "spell"
       },
       {
-        "name": "Dark Spirit Art - Greed",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
         "name": "Solemn Strike",
-        "count": 1,
+        "count": 3,
         "kind": "trap"
       },
       {
         "name": "Solemn Warning",
-        "count": 1,
+        "count": 3,
         "kind": "trap"
       }
     ],
@@ -129,27 +99,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
   "Dark Magician Spellcaster Control": {
     "main": [
       {
-        "name": "Acrobatic Magician",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Ancient Sorcerer",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
         "name": "Apprentice Illusion Magician",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Apprentice Magician",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Black Fang Magician",
         "count": 1,
         "kind": "monster"
       },
@@ -165,23 +115,18 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Dark Magician Knight",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
         "name": "Dark Magician of Chaos",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
         "name": "Magician's Rod",
         "count": 3,
         "kind": "monster"
-      },
-      {
-        "name": "Amazing Pendulum",
-        "count": 1,
-        "kind": "spell"
       },
       {
         "name": "Black Magic Ritual",
@@ -194,28 +139,18 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "spell"
       },
       {
-        "name": "Book of Eclipse",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Life",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
         "name": "Book of Moon",
         "count": 2,
         "kind": "spell"
       },
       {
         "name": "Dark Burning Attack",
-        "count": 2,
+        "count": 3,
         "kind": "spell"
       },
       {
         "name": "Dark Magic Attack",
-        "count": 1,
+        "count": 3,
         "kind": "spell"
       },
       {
@@ -260,11 +195,6 @@ export const deckRecipes: Record<string, DeckRecipe> = {
   "Dark Magician Girl Dragon Knight": {
     "main": [
       {
-        "name": "Ancient Sorcerer",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
         "name": "Apprentice Illusion Magician",
         "count": 3,
         "kind": "monster"
@@ -300,28 +230,8 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "spell"
       },
       {
-        "name": "Book of Eclipse",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Life",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
         "name": "Book of Moon",
         "count": 2,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Secret Arts",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Taiyou",
-        "count": 1,
         "kind": "spell"
       },
       {
@@ -341,7 +251,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Dark Magic Expanded",
-        "count": 2,
+        "count": 3,
         "kind": "spell"
       },
       {
@@ -351,7 +261,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Knight's Title",
-        "count": 1,
+        "count": 3,
         "kind": "spell"
       },
       {
@@ -366,7 +276,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Eternal Soul",
-        "count": 1,
+        "count": 3,
         "kind": "trap"
       },
       {
@@ -396,11 +306,6 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "monster"
       },
       {
-        "name": "Apprentice Illusion Magician",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
         "name": "Berry Magician Girl",
         "count": 3,
         "kind": "monster"
@@ -427,7 +332,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Magical Exemplar",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
@@ -436,53 +341,13 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "monster"
       },
       {
-        "name": "Black Magic Ritual",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Bond Between Teacher and Student",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Eclipse",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Life",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
         "name": "Book of Moon",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Secret Arts",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Taiyou",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Chaos Scepter Blast",
-        "count": 1,
+        "count": 2,
         "kind": "spell"
       },
       {
         "name": "Dark Burning Attack",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Dark Burning Magic",
-        "count": 1,
+        "count": 3,
         "kind": "spell"
       },
       {
@@ -492,12 +357,12 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Spell Power Grasp",
-        "count": 1,
+        "count": 3,
         "kind": "spell"
       },
       {
         "name": "Magician's Circle",
-        "count": 1,
+        "count": 3,
         "kind": "trap"
       },
       {
@@ -516,43 +381,8 @@ export const deckRecipes: Record<string, DeckRecipe> = {
   "Fortune Lady Level Control": {
     "main": [
       {
-        "name": "Avatar of The Pot",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
         "name": "Effect Veiler",
         "count": 3,
-        "kind": "monster"
-      },
-      {
-        "name": "Flamvell Archer",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Flamvell Baby",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Flamvell Commando",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Flamvell Dragnov",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Flamvell Fiend",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Flamvell Firedog",
-        "count": 1,
         "kind": "monster"
       },
       {
@@ -567,7 +397,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Fortune Lady Fire",
-        "count": 2,
+        "count": 3,
         "kind": "monster"
       },
       {
@@ -586,13 +416,13 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "monster"
       },
       {
-        "name": "Chaos Greed",
+        "name": "Kuriboh",
         "count": 1,
-        "kind": "spell"
+        "kind": "monster"
       },
       {
         "name": "Fortune's Future",
-        "count": 1,
+        "count": 3,
         "kind": "spell"
       },
       {
@@ -602,12 +432,12 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Pot of Desires",
-        "count": 1,
+        "count": 3,
         "kind": "spell"
       },
       {
         "name": "Pot of Duality",
-        "count": 1,
+        "count": 3,
         "kind": "spell"
       },
       {
@@ -617,17 +447,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Bending Destiny",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
-        "name": "Dark Spirit Art - Greed",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
-        "name": "Flamvell Counter",
-        "count": 1,
+        "count": 3,
         "kind": "trap"
       }
     ],
@@ -646,21 +466,6 @@ export const deckRecipes: Record<string, DeckRecipe> = {
   },
   "Blue-Eyes Stone Dragon Beatdown": {
     "main": [
-      {
-        "name": "Avatar of The Pot",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Black Dragon's Chick",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Black Metal Dragon",
-        "count": 1,
-        "kind": "monster"
-      },
       {
         "name": "Blue-Eyes Alternative White Dragon",
         "count": 3,
@@ -743,12 +548,12 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Silver's Cry",
-        "count": 2,
+        "count": 3,
         "kind": "spell"
       },
       {
         "name": "The Flute of Summoning Dragon",
-        "count": 1,
+        "count": 3,
         "kind": "spell"
       },
       {
@@ -1279,33 +1084,8 @@ export const deckRecipes: Record<string, DeckRecipe> = {
   "Agent Fairy Sanctuary": {
     "main": [
       {
-        "name": "Herald of Creation",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Herald of Green Light",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Herald of Orange Light",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
         "name": "Herald of Perfection",
         "count": 3,
-        "kind": "monster"
-      },
-      {
-        "name": "Herald of Purple Light",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Herald of Ultimateness",
-        "count": 1,
         "kind": "monster"
       },
       {
@@ -1325,12 +1105,12 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "The Agent of Force - Mars",
-        "count": 2,
+        "count": 3,
         "kind": "monster"
       },
       {
         "name": "The Agent of Judgment - Saturn",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
@@ -1339,47 +1119,17 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "monster"
       },
       {
-        "name": "Book of Eclipse",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Life",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
         "name": "Book of Moon",
-        "count": 2,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Secret Arts",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Taiyou",
-        "count": 1,
+        "count": 3,
         "kind": "spell"
       },
       {
         "name": "Cosmic Cyclone",
-        "count": 2,
-        "kind": "spell"
-      },
-      {
-        "name": "Dawn of the Herald",
-        "count": 1,
+        "count": 3,
         "kind": "spell"
       },
       {
         "name": "Foolish Burial",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Herald of the Abyss",
         "count": 1,
         "kind": "spell"
       },
@@ -1390,17 +1140,17 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Infinite Impermanence",
-        "count": 1,
+        "count": 3,
         "kind": "trap"
       },
       {
         "name": "Solemn Strike",
-        "count": 1,
+        "count": 3,
         "kind": "trap"
       },
       {
         "name": "Solemn Warning",
-        "count": 1,
+        "count": 3,
         "kind": "trap"
       }
     ],
@@ -1415,13 +1165,8 @@ export const deckRecipes: Record<string, DeckRecipe> = {
   "Zombie World Attrition": {
     "main": [
       {
-        "name": "Avatar of The Pot",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Goblin of Greed",
-        "count": 1,
+        "name": "Effect Veiler",
+        "count": 3,
         "kind": "monster"
       },
       {
@@ -1430,8 +1175,8 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "monster"
       },
       {
-        "name": "Jar Turtle",
-        "count": 1,
+        "name": "Kuriboh",
+        "count": 3,
         "kind": "monster"
       },
       {
@@ -1451,7 +1196,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Uni-Zombie",
-        "count": 2,
+        "count": 3,
         "kind": "monster"
       },
       {
@@ -1465,64 +1210,29 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "monster"
       },
       {
-        "name": "Book of Eclipse",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
         "name": "Book of Life",
         "count": 3,
         "kind": "spell"
       },
       {
         "name": "Book of Moon",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Secret Arts",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Taiyou",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Chaos Greed",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Greed Grado",
-        "count": 1,
+        "count": 3,
         "kind": "spell"
       },
       {
         "name": "Pot of Desires",
-        "count": 2,
+        "count": 3,
+        "kind": "spell"
+      },
+      {
+        "name": "Pot of Duality",
+        "count": 1,
         "kind": "spell"
       },
       {
         "name": "Zombie World",
         "count": 3,
         "kind": "spell"
-      },
-      {
-        "name": "Dark Spirit Art - Greed",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
-        "name": "Jar of Avarice",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
-        "name": "Jar of Greed",
-        "count": 1,
-        "kind": "trap"
       }
     ],
     "extra": [
@@ -1546,12 +1256,12 @@ export const deckRecipes: Record<string, DeckRecipe> = {
   "Gate Guardian Three-Piece Ritual": {
     "main": [
       {
-        "name": "Avatar of The Pot",
-        "count": 1,
+        "name": "Dark-Eyes Illusionist",
+        "count": 3,
         "kind": "monster"
       },
       {
-        "name": "Dark-Eyes Illusionist",
+        "name": "Effect Veiler",
         "count": 3,
         "kind": "monster"
       },
@@ -1571,6 +1281,11 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "monster"
       },
       {
+        "name": "Kuriboh",
+        "count": 3,
+        "kind": "monster"
+      },
+      {
         "name": "Sanga of the Thunder",
         "count": 3,
         "kind": "monster"
@@ -1581,33 +1296,8 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "monster"
       },
       {
-        "name": "Book of Eclipse",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Life",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
         "name": "Book of Moon",
         "count": 3,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Secret Arts",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Taiyou",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Chaos Greed",
-        "count": 1,
         "kind": "spell"
       },
       {
@@ -1626,33 +1316,18 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "spell"
       },
       {
+        "name": "Pot of Duality",
+        "count": 2,
+        "kind": "spell"
+      },
+      {
         "name": "Raigeki",
         "count": 1,
         "kind": "spell"
       },
       {
-        "name": "Acid Trap Hole",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
-        "name": "Adhesion Trap Hole",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
         "name": "Bottomless Trap Hole",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
-        "name": "Break Off Trap Hole",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
-        "name": "Chain Hole",
-        "count": 1,
+        "count": 3,
         "kind": "trap"
       }
     ],
@@ -1661,11 +1336,6 @@ export const deckRecipes: Record<string, DeckRecipe> = {
   "Insect Swarm Moth Evolution": {
     "main": [
       {
-        "name": "Avatar of The Pot",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
         "name": "Cocoon of Evolution",
         "count": 3,
         "kind": "monster"
@@ -1673,11 +1343,6 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       {
         "name": "Doom Dozer",
         "count": 3,
-        "kind": "monster"
-      },
-      {
-        "name": "Goblin of Greed",
-        "count": 1,
         "kind": "monster"
       },
       {
@@ -1691,7 +1356,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "monster"
       },
       {
-        "name": "Jar Turtle",
+        "name": "Kuriboh",
         "count": 1,
         "kind": "monster"
       },
@@ -1712,32 +1377,17 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Petit Moth",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
-        "name": "Chaos Greed",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Greed Grado",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
         "name": "Insect Imitation",
-        "count": 2,
-        "kind": "spell"
-      },
-      {
-        "name": "Moray of Greed",
-        "count": 1,
+        "count": 3,
         "kind": "spell"
       },
       {
         "name": "Pot of Desires",
-        "count": 1,
+        "count": 3,
         "kind": "spell"
       },
       {
@@ -1746,28 +1396,13 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "spell"
       },
       {
-        "name": "Dark Spirit Art - Greed",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
-        "name": "Jar of Avarice",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
-        "name": "Jar of Greed",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
         "name": "Mirror Force",
-        "count": 2,
+        "count": 3,
         "kind": "trap"
       },
       {
         "name": "Sakuretsu Armor",
-        "count": 1,
+        "count": 3,
         "kind": "trap"
       }
     ],
@@ -1775,21 +1410,6 @@ export const deckRecipes: Record<string, DeckRecipe> = {
   },
   "Buster Blader Destruction Sword": {
     "main": [
-      {
-        "name": "Beiige, Vanguard of Dark World",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Broww, Huntsman of Dark World",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Brron, Mad King of Dark World",
-        "count": 1,
-        "kind": "monster"
-      },
       {
         "name": "Buster Blader",
         "count": 3,
@@ -1806,53 +1426,28 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "monster"
       },
       {
-        "name": "Ceruli, Guru of Dark World",
-        "count": 1,
+        "name": "Dark Blade",
+        "count": 3,
         "kind": "monster"
       },
       {
-        "name": "Dark Blade",
-        "count": 2,
+        "name": "Effect Veiler",
+        "count": 3,
+        "kind": "monster"
+      },
+      {
+        "name": "Kuriboh",
+        "count": 3,
         "kind": "monster"
       },
       {
         "name": "Robot Buster Destruction Sword",
-        "count": 2,
+        "count": 3,
         "kind": "monster"
-      },
-      {
-        "name": "Book of Eclipse",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Life",
-        "count": 1,
-        "kind": "spell"
       },
       {
         "name": "Book of Moon",
         "count": 3,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Secret Arts",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Taiyou",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Dark World Dealings",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Dark World Grimoire",
-        "count": 1,
         "kind": "spell"
       },
       {
@@ -1866,9 +1461,9 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "spell"
       },
       {
-        "name": "Dark World Brainwashing",
-        "count": 1,
-        "kind": "trap"
+        "name": "Pot of Duality",
+        "count": 3,
+        "kind": "spell"
       },
       {
         "name": "Destruction Sword Flash",
@@ -1928,27 +1523,17 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Black Luster Soldier - Sacred Soldier",
-        "count": 2,
+        "count": 3,
         "kind": "monster"
       },
       {
         "name": "Black Luster Soldier - Super Soldier",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Celtic Guard of Noble Arms",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
         "name": "Celtic Guardian",
         "count": 3,
-        "kind": "monster"
-      },
-      {
-        "name": "Chaos Betrayer",
-        "count": 1,
         "kind": "monster"
       },
       {
@@ -1967,33 +1552,13 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "spell"
       },
       {
-        "name": "Book of Eclipse",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Life",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
         "name": "Book of Moon",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Secret Arts",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Taiyou",
-        "count": 1,
+        "count": 3,
         "kind": "spell"
       },
       {
         "name": "Chaos Zone",
-        "count": 1,
+        "count": 3,
         "kind": "spell"
       },
       {
@@ -2007,11 +1572,6 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "trap"
       },
       {
-        "name": "Chaos Burst",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
         "name": "Solemn Strike",
         "count": 1,
         "kind": "trap"
@@ -2021,36 +1581,6 @@ export const deckRecipes: Record<string, DeckRecipe> = {
   },
   "Chaos Dragon Tribute Control": {
     "main": [
-      {
-        "name": "Acrobatic Magician",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Apprentice Magician",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Armed Dragon LV10",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Armed Dragon LV3",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Armed Dragon LV5",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Armed Dragon LV7",
-        "count": 1,
-        "kind": "monster"
-      },
       {
         "name": "Black Luster Soldier - Envoy of the Beginning",
         "count": 3,
@@ -2073,7 +1603,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Dark Armed Dragon",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
@@ -2087,18 +1617,13 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "monster"
       },
       {
-        "name": "Amazing Pendulum",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
         "name": "Book of Moon",
-        "count": 2,
+        "count": 3,
         "kind": "spell"
       },
       {
         "name": "Card of Sanctity",
-        "count": 1,
+        "count": 3,
         "kind": "spell"
       },
       {
@@ -2113,7 +1638,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Dark Hole",
-        "count": 1,
+        "count": 3,
         "kind": "spell"
       },
       {
@@ -2122,18 +1647,8 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "spell"
       },
       {
-        "name": "Acid Trap Hole",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
-        "name": "Adhesion Trap Hole",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
         "name": "Solemn Strike",
-        "count": 1,
+        "count": 3,
         "kind": "trap"
       }
     ],
@@ -2162,22 +1677,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "monster"
       },
       {
-        "name": "Giant Rat",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
         "name": "Kuriboh",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Mystic Tomato",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Sangan",
         "count": 1,
         "kind": "monster"
       },
@@ -2218,7 +1718,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Sparks",
-        "count": 2,
+        "count": 3,
         "kind": "spell"
       },
       {
@@ -2238,12 +1738,12 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Fuh-Rin-Ka-Zan",
-        "count": 2,
+        "count": 3,
         "kind": "trap"
       },
       {
         "name": "Just Desserts",
-        "count": 2,
+        "count": 3,
         "kind": "trap"
       },
       {
@@ -2263,22 +1763,17 @@ export const deckRecipes: Record<string, DeckRecipe> = {
   "Egyptian God Tribute": {
     "main": [
       {
-        "name": "Avatar of The Pot",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Goblin of Greed",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Jar Turtle",
-        "count": 1,
+        "name": "Effect Veiler",
+        "count": 3,
         "kind": "monster"
       },
       {
         "name": "Kaiser Sea Horse",
+        "count": 3,
+        "kind": "monster"
+      },
+      {
+        "name": "Kuriboh",
         "count": 3,
         "kind": "monster"
       },
@@ -2303,11 +1798,6 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "monster"
       },
       {
-        "name": "Chaos Greed",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
         "name": "Creature Swap",
         "count": 3,
         "kind": "spell"
@@ -2318,13 +1808,8 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "spell"
       },
       {
-        "name": "Greed Grado",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
         "name": "Megamorph",
-        "count": 2,
+        "count": 3,
         "kind": "spell"
       },
       {
@@ -2333,44 +1818,19 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "spell"
       },
       {
-        "name": "Moray of Greed",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Pot of Acquisitiveness",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Pot of Avarice",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
         "name": "Pot of Desires",
-        "count": 2,
+        "count": 3,
+        "kind": "spell"
+      },
+      {
+        "name": "Pot of Duality",
+        "count": 3,
         "kind": "spell"
       },
       {
         "name": "Soul Exchange",
         "count": 3,
         "kind": "spell"
-      },
-      {
-        "name": "Dark Spirit Art - Greed",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
-        "name": "Jar of Avarice",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
-        "name": "Jar of Greed",
-        "count": 1,
-        "kind": "trap"
       }
     ],
     "extra": []
@@ -2389,7 +1849,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Curse of Dragon",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
@@ -2399,7 +1859,12 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Gaia The Fierce Knight",
-        "count": 1,
+        "count": 3,
+        "kind": "monster"
+      },
+      {
+        "name": "Kuriboh",
+        "count": 2,
         "kind": "monster"
       },
       {
@@ -2423,11 +1888,6 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "spell"
       },
       {
-        "name": "Dimensionhole",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
         "name": "Gaia Power",
         "count": 3,
         "kind": "spell"
@@ -2439,7 +1899,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Pot of Duality",
-        "count": 1,
+        "count": 3,
         "kind": "spell"
       },
       {
@@ -2448,48 +1908,8 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "spell"
       },
       {
-        "name": "Acid Trap Hole",
-        "count": 2,
-        "kind": "trap"
-      },
-      {
-        "name": "Adhesion Trap Hole",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
         "name": "Bottomless Trap Hole",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
-        "name": "Break Off Trap Hole",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
-        "name": "Chain Hole",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
-        "name": "D.D. Trap Hole",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
-        "name": "Deep Dark Trap Hole",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
-        "name": "Double Trap Hole",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
-        "name": "Floodgate Trap Hole",
-        "count": 1,
+        "count": 3,
         "kind": "trap"
       }
     ],
@@ -2509,8 +1929,8 @@ export const deckRecipes: Record<string, DeckRecipe> = {
   "Kuriboh Token Mischief": {
     "main": [
       {
-        "name": "Clear Kuriboh",
-        "count": 2,
+        "name": "Effect Veiler",
+        "count": 3,
         "kind": "monster"
       },
       {
@@ -2534,48 +1954,13 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "monster"
       },
       {
-        "name": "Rainbow Kuriboh",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Relinkuriboh",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Sphere Kuriboh",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
         "name": "Winged Kuriboh",
         "count": 3,
         "kind": "monster"
       },
       {
-        "name": "Winged Kuriboh LV10",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Winged Kuriboh LV9",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Berserker Crush",
-        "count": 2,
-        "kind": "spell"
-      },
-      {
         "name": "Dark Room of Nightmare",
         "count": 3,
-        "kind": "spell"
-      },
-      {
-        "name": "Detonate",
-        "count": 1,
         "kind": "spell"
       },
       {
@@ -2584,8 +1969,13 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "spell"
       },
       {
-        "name": "Sabatiel - The Philosopher's Stone",
+        "name": "Pot of Desires",
         "count": 1,
+        "kind": "spell"
+      },
+      {
+        "name": "Pot of Duality",
+        "count": 3,
         "kind": "spell"
       },
       {
@@ -2594,28 +1984,18 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "spell"
       },
       {
-        "name": "The Flute of Summoning Kuriboh",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Transcendent Wings",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
         "name": "Infinite Impermanence",
-        "count": 1,
+        "count": 3,
         "kind": "trap"
       },
       {
         "name": "Solemn Strike",
-        "count": 1,
+        "count": 3,
         "kind": "trap"
       },
       {
         "name": "Solemn Warning",
-        "count": 1,
+        "count": 3,
         "kind": "trap"
       }
     ],
@@ -2624,23 +2004,8 @@ export const deckRecipes: Record<string, DeckRecipe> = {
   "Legendary Knight Ritual": {
     "main": [
       {
-        "name": "Apprentice Illusion Magician",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Arisen Gaia the Fierce Knight",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
         "name": "Beaver Warrior",
         "count": 3,
-        "kind": "monster"
-      },
-      {
-        "name": "Celtic Guard of Noble Arms",
-        "count": 1,
         "kind": "monster"
       },
       {
@@ -2649,27 +2014,12 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "monster"
       },
       {
-        "name": "Charging Gaia the Fierce Knight",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Clear Kuriboh",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Curse of Dragon",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Dark Eradicator Warlock",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
         "name": "Dark Magician",
+        "count": 3,
+        "kind": "monster"
+      },
+      {
+        "name": "Effect Veiler",
         "count": 3,
         "kind": "monster"
       },
@@ -2680,7 +2030,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Kuriboh",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
@@ -2699,53 +2049,28 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "monster"
       },
       {
-        "name": "Berserker Crush",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Black Magic Ritual",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Bond Between Teacher and Student",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Chaos Scepter Blast",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Dark Burning Attack",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Dark Burning Magic",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
         "name": "Legend of Heart",
-        "count": 2,
+        "count": 3,
+        "kind": "spell"
+      },
+      {
+        "name": "Pot of Duality",
+        "count": 1,
         "kind": "spell"
       },
       {
         "name": "Infinite Impermanence",
-        "count": 1,
+        "count": 3,
         "kind": "trap"
       },
       {
         "name": "Solemn Strike",
-        "count": 1,
+        "count": 3,
         "kind": "trap"
       },
       {
         "name": "Solemn Warning",
-        "count": 1,
+        "count": 3,
         "kind": "trap"
       }
     ],
@@ -2780,7 +2105,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Deep Sea Diva",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
@@ -2814,28 +2139,8 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "spell"
       },
       {
-        "name": "Book of Eclipse",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Life",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
         "name": "Book of Moon",
         "count": 2,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Secret Arts",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Taiyou",
-        "count": 1,
         "kind": "spell"
       },
       {
@@ -2860,7 +2165,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Spiritual Water Art - Aoi",
-        "count": 1,
+        "count": 3,
         "kind": "trap"
       }
     ],
@@ -2870,7 +2175,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
     "main": [
       {
         "name": "Alpha The Electromagnet Warrior",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
@@ -2910,22 +2215,17 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Dark Hole",
-        "count": 2,
-        "kind": "spell"
-      },
-      {
-        "name": "Dimensionhole",
-        "count": 1,
+        "count": 3,
         "kind": "spell"
       },
       {
         "name": "Gaia Power",
-        "count": 1,
+        "count": 3,
         "kind": "spell"
       },
       {
         "name": "Magnet Reverse",
-        "count": 1,
+        "count": 3,
         "kind": "spell"
       },
       {
@@ -2939,37 +2239,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "spell"
       },
       {
-        "name": "Acid Trap Hole",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
-        "name": "Adhesion Trap Hole",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
         "name": "Bottomless Trap Hole",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
-        "name": "Break Off Trap Hole",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
-        "name": "Chain Hole",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
-        "name": "D.D. Trap Hole",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
-        "name": "Deep Dark Trap Hole",
         "count": 1,
         "kind": "trap"
       },
@@ -2989,12 +2259,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
   "Silent Magician Draw Engine": {
     "main": [
       {
-        "name": "Apprentice Illusion Magician",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Avatar of The Pot",
+        "name": "Kuriboh",
         "count": 1,
         "kind": "monster"
       },
@@ -3019,43 +2284,18 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "monster"
       },
       {
-        "name": "Black Magic Ritual",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Bond Between Teacher and Student",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Eclipse",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Life",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
         "name": "Book of Moon",
-        "count": 2,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Secret Arts",
-        "count": 1,
+        "count": 3,
         "kind": "spell"
       },
       {
         "name": "Dark Burning Attack",
-        "count": 2,
+        "count": 3,
         "kind": "spell"
       },
       {
         "name": "Dark Hole",
-        "count": 1,
+        "count": 3,
         "kind": "spell"
       },
       {
@@ -3070,7 +2310,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Pot of Desires",
-        "count": 1,
+        "count": 3,
         "kind": "spell"
       },
       {
@@ -3084,18 +2324,8 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "spell"
       },
       {
-        "name": "Acid Trap Hole",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
-        "name": "Adhesion Trap Hole",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
         "name": "Magician's Circle",
-        "count": 1,
+        "count": 3,
         "kind": "trap"
       }
     ],
@@ -3124,48 +2354,28 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "monster"
       },
       {
-        "name": "Book of Eclipse",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Life",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
         "name": "Book of Moon",
-        "count": 2,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Secret Arts",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Taiyou",
-        "count": 1,
+        "count": 3,
         "kind": "spell"
       },
       {
         "name": "Dark Hole",
-        "count": 2,
+        "count": 3,
         "kind": "spell"
       },
       {
         "name": "Mage Power",
-        "count": 1,
+        "count": 3,
         "kind": "spell"
       },
       {
         "name": "Magical Dimension",
-        "count": 1,
+        "count": 3,
         "kind": "spell"
       },
       {
         "name": "Magical Mallet",
-        "count": 1,
+        "count": 3,
         "kind": "spell"
       },
       {
@@ -3189,27 +2399,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "spell"
       },
       {
-        "name": "Acid Trap Hole",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
-        "name": "Adhesion Trap Hole",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
         "name": "Bottomless Trap Hole",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
-        "name": "Break Off Trap Hole",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
-        "name": "Chain Hole",
         "count": 1,
         "kind": "trap"
       }
@@ -3249,27 +2439,12 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "monster"
       },
       {
-        "name": "Book of Eclipse",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
         "name": "Book of Life",
         "count": 2,
         "kind": "spell"
       },
       {
         "name": "Book of Moon",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Secret Arts",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Taiyou",
         "count": 1,
         "kind": "spell"
       },
@@ -3310,7 +2485,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Zombie World",
-        "count": 1,
+        "count": 3,
         "kind": "spell"
       },
       {
@@ -3320,7 +2495,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Skull Lair",
-        "count": 2,
+        "count": 3,
         "kind": "trap"
       },
       {
@@ -3360,11 +2535,6 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Kuriboh",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Sangan",
         "count": 1,
         "kind": "monster"
       },
@@ -3425,7 +2595,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Wonder Wand",
-        "count": 2,
+        "count": 3,
         "kind": "spell"
       },
       {
@@ -3449,28 +2619,23 @@ export const deckRecipes: Record<string, DeckRecipe> = {
   "Relinquished Ritual Control": {
     "main": [
       {
-        "name": "Apprentice Illusion Magician",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Avatar of The Pot",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
         "name": "Dark Eradicator Warlock",
-        "count": 2,
+        "count": 3,
+        "kind": "monster"
+      },
+      {
+        "name": "Kuriboh",
+        "count": 1,
         "kind": "monster"
       },
       {
         "name": "Magician of Faith",
-        "count": 2,
+        "count": 3,
         "kind": "monster"
       },
       {
         "name": "Mask of Darkness",
-        "count": 2,
+        "count": 3,
         "kind": "monster"
       },
       {
@@ -3494,58 +2659,13 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "spell"
       },
       {
-        "name": "Black Magic Ritual",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Bond Between Teacher and Student",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Eclipse",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Life",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
         "name": "Book of Moon",
         "count": 3,
         "kind": "spell"
       },
       {
-        "name": "Book of Secret Arts",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Taiyou",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Chaos Greed",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Chaos Scepter Blast",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Curse of the Masked Beast",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
         "name": "Pot of Desires",
-        "count": 1,
+        "count": 3,
         "kind": "spell"
       },
       {
@@ -3555,17 +2675,17 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Mask of Restrict",
-        "count": 2,
+        "count": 3,
         "kind": "trap"
       },
       {
         "name": "Solemn Strike",
-        "count": 1,
+        "count": 3,
         "kind": "trap"
       },
       {
         "name": "Solemn Warning",
-        "count": 1,
+        "count": 3,
         "kind": "trap"
       }
     ],
@@ -3580,13 +2700,8 @@ export const deckRecipes: Record<string, DeckRecipe> = {
   "Wicked Gods Ritual": {
     "main": [
       {
-        "name": "Avatar of The Pot",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
         "name": "Dark Spirit of Malice",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
@@ -3615,28 +2730,8 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "spell"
       },
       {
-        "name": "Book of Eclipse",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Life",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
         "name": "Book of Moon",
-        "count": 2,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Secret Arts",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Taiyou",
-        "count": 1,
+        "count": 3,
         "kind": "spell"
       },
       {
@@ -3646,7 +2741,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Dark Hole",
-        "count": 2,
+        "count": 3,
         "kind": "spell"
       },
       {
@@ -3656,7 +2751,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Pot of Desires",
-        "count": 1,
+        "count": 3,
         "kind": "spell"
       },
       {
@@ -3665,23 +2760,8 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "spell"
       },
       {
-        "name": "Acid Trap Hole",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
-        "name": "Adhesion Trap Hole",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
         "name": "Bottomless Trap Hole",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
-        "name": "Break Off Trap Hole",
-        "count": 1,
+        "count": 3,
         "kind": "trap"
       },
       {
@@ -3716,7 +2796,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Infinite Cards",
-        "count": 2,
+        "count": 3,
         "kind": "spell"
       },
       {
@@ -3760,17 +2840,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "trap"
       },
       {
-        "name": "Solemn Authority",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
         "name": "Solemn Judgment",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
-        "name": "Solemn Scolding",
         "count": 1,
         "kind": "trap"
       },
@@ -3796,7 +2866,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Staunch Defender",
-        "count": 1,
+        "count": 2,
         "kind": "trap"
       },
       {
@@ -3815,43 +2885,13 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "monster"
       },
       {
-        "name": "Avatar of The Pot",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
         "name": "Beelze Frog",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Blizzed, Defender of the Ice Barrier",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Caravan of the Ice Barrier",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
         "name": "Centerfrog",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Cryomancer of the Ice Barrier",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Dai-sojo of the Ice Barrier",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Dance Princess of the Ice Barrier",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
@@ -3880,38 +2920,13 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "monster"
       },
       {
-        "name": "Book of Eclipse",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Life",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
         "name": "Book of Moon",
-        "count": 2,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Secret Arts",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Taiyou",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Chaos Greed",
-        "count": 1,
+        "count": 3,
         "kind": "spell"
       },
       {
         "name": "Pot of Desires",
-        "count": 1,
+        "count": 3,
         "kind": "spell"
       },
       {
@@ -3921,12 +2936,12 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Infinite Impermanence",
-        "count": 1,
+        "count": 3,
         "kind": "trap"
       },
       {
         "name": "Solemn Strike",
-        "count": 1,
+        "count": 3,
         "kind": "trap"
       },
       {
@@ -3950,26 +2965,6 @@ export const deckRecipes: Record<string, DeckRecipe> = {
   },
   "Gadget Machine Toolbox": {
     "main": [
-      {
-        "name": "Ancient Gear Beast",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Ancient Gear Box",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Ancient Gear Cannon",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Ancient Gear Engineer",
-        "count": 1,
-        "kind": "monster"
-      },
       {
         "name": "Ancient Gear Gadjiltron Dragon",
         "count": 3,
@@ -3997,7 +2992,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Machina Peacekeeper",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
@@ -4011,28 +3006,13 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "monster"
       },
       {
-        "name": "Ancient Gear Castle",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Ancient Gear Catapult",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Ancient Gear Drill",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
         "name": "Book of Moon",
-        "count": 2,
+        "count": 3,
         "kind": "spell"
       },
       {
         "name": "Dark Hole",
-        "count": 1,
+        "count": 3,
         "kind": "spell"
       },
       {
@@ -4042,7 +3022,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Machine Duplication",
-        "count": 1,
+        "count": 3,
         "kind": "spell"
       },
       {
@@ -4051,18 +3031,8 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "spell"
       },
       {
-        "name": "Acid Trap Hole",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
-        "name": "Adhesion Trap Hole",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
         "name": "Solemn Strike",
-        "count": 1,
+        "count": 3,
         "kind": "trap"
       }
     ],
@@ -4072,7 +3042,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
     "main": [
       {
         "name": "Elemental HERO Honest Neos",
-        "count": 2,
+        "count": 3,
         "kind": "monster"
       },
       {
@@ -4106,33 +3076,13 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "spell"
       },
       {
-        "name": "Book of Eclipse",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Life",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
         "name": "Book of Moon",
         "count": 3,
         "kind": "spell"
       },
       {
-        "name": "Book of Secret Arts",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Taiyou",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
         "name": "Bubble Blaster",
-        "count": 1,
+        "count": 3,
         "kind": "spell"
       },
       {
@@ -4152,7 +3102,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Forbidden Lance",
-        "count": 2,
+        "count": 3,
         "kind": "spell"
       },
       {
@@ -4312,11 +3262,6 @@ export const deckRecipes: Record<string, DeckRecipe> = {
   "Neo-Spacian Brave Neos": {
     "main": [
       {
-        "name": "Avatar of The Pot",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
         "name": "Elemental HERO Captain Gold",
         "count": 2,
         "kind": "monster"
@@ -4338,12 +3283,12 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Neo-Spacian Dark Panther",
-        "count": 2,
+        "count": 3,
         "kind": "monster"
       },
       {
         "name": "Neo-Spacian Glow Moss",
-        "count": 2,
+        "count": 3,
         "kind": "monster"
       },
       {
@@ -4373,11 +3318,6 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Burst Return",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Chaos Greed",
         "count": 1,
         "kind": "spell"
       },
@@ -4569,51 +3509,6 @@ export const deckRecipes: Record<string, DeckRecipe> = {
   "Cyberdark Future Fusion": {
     "main": [
       {
-        "name": "Acrobatic Magician",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Apprentice Magician",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Armored Cybern",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Black Fang Magician",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Chronograph Sorcerer",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Cyber Dragon",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Cyber Dragon Core",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Cyber Dragon Drei",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Cyber Dragon Herz",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
         "name": "Cyberdark Cannon",
         "count": 3,
         "kind": "monster"
@@ -4639,13 +3534,13 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "monster"
       },
       {
-        "name": "Amazing Pendulum",
+        "name": "Kuriboh",
         "count": 1,
-        "kind": "spell"
+        "kind": "monster"
       },
       {
         "name": "Cyber Repair Plant",
-        "count": 2,
+        "count": 3,
         "kind": "spell"
       },
       {
@@ -4655,37 +3550,32 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Cyberdark Inferno",
-        "count": 2,
+        "count": 3,
         "kind": "spell"
       },
       {
         "name": "Future Fusion",
-        "count": 2,
+        "count": 3,
         "kind": "spell"
       },
       {
         "name": "Machine Duplication",
-        "count": 2,
+        "count": 3,
         "kind": "spell"
       },
       {
         "name": "Recycle",
-        "count": 1,
+        "count": 3,
         "kind": "spell"
       },
       {
-        "name": "Attack Reflector Unit",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
         "name": "Solemn Strike",
-        "count": 1,
+        "count": 3,
         "kind": "trap"
       },
       {
         "name": "Solemn Warning",
-        "count": 1,
+        "count": 3,
         "kind": "trap"
       }
     ],
@@ -4704,11 +3594,6 @@ export const deckRecipes: Record<string, DeckRecipe> = {
   },
   "Crystal Beast Rainbow Control": {
     "main": [
-      {
-        "name": "Avatar of The Pot",
-        "count": 1,
-        "kind": "monster"
-      },
       {
         "name": "Crystal Beast Amber Mammoth",
         "count": 3,
@@ -4765,11 +3650,6 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "spell"
       },
       {
-        "name": "Chaos Greed",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
         "name": "Crystal Abundance",
         "count": 3,
         "kind": "spell"
@@ -4781,7 +3661,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Crystal Blessing",
-        "count": 1,
+        "count": 3,
         "kind": "spell"
       },
       {
@@ -4821,12 +3701,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
     "main": [
       {
         "name": "Aurkus, Lightsworn Druid",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Avatar of The Pot",
-        "count": 1,
+        "count": 2,
         "kind": "monster"
       },
       {
@@ -4856,7 +3731,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Minerva, Lightsworn Maiden",
-        "count": 2,
+        "count": 3,
         "kind": "monster"
       },
       {
@@ -4875,33 +3750,8 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "monster"
       },
       {
-        "name": "Book of Eclipse",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Life",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
         "name": "Book of Moon",
-        "count": 2,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Secret Arts",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Taiyou",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Chaos Greed",
-        "count": 1,
+        "count": 3,
         "kind": "spell"
       },
       {
@@ -4916,18 +3766,13 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Pot of Desires",
-        "count": 1,
+        "count": 3,
         "kind": "spell"
       },
       {
         "name": "Solar Recharge",
-        "count": 1,
+        "count": 3,
         "kind": "spell"
-      },
-      {
-        "name": "Dark Spirit Art - Greed",
-        "count": 1,
-        "kind": "trap"
       },
       {
         "name": "Solemn Strike",
@@ -4945,17 +3790,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
   "Ojama Country King": {
     "main": [
       {
-        "name": "Avatar of The Pot",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Goblin of Greed",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Jar Turtle",
+        "name": "Kuriboh",
         "count": 1,
         "kind": "monster"
       },
@@ -4966,7 +3801,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Ojama Blue",
-        "count": 2,
+        "count": 3,
         "kind": "monster"
       },
       {
@@ -4976,7 +3811,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Ojama Red",
-        "count": 2,
+        "count": 3,
         "kind": "monster"
       },
       {
@@ -4985,28 +3820,13 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "monster"
       },
       {
-        "name": "Chaos Greed",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Greed Grado",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Moray of Greed",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
         "name": "Ojama Country",
         "count": 3,
         "kind": "spell"
       },
       {
         "name": "Ojama Delta Hurricane!!",
-        "count": 2,
+        "count": 3,
         "kind": "spell"
       },
       {
@@ -5016,7 +3836,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Ojamassimilation",
-        "count": 1,
+        "count": 3,
         "kind": "spell"
       },
       {
@@ -5026,23 +3846,8 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Pot of Desires",
-        "count": 2,
+        "count": 3,
         "kind": "spell"
-      },
-      {
-        "name": "Dark Spirit Art - Greed",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
-        "name": "Jar of Avarice",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
-        "name": "Jar of Greed",
-        "count": 1,
-        "kind": "trap"
       },
       {
         "name": "Ojama Duo",
@@ -5051,7 +3856,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Ojama Trio",
-        "count": 1,
+        "count": 3,
         "kind": "trap"
       }
     ],
@@ -5071,13 +3876,8 @@ export const deckRecipes: Record<string, DeckRecipe> = {
   "Armed Dragon VWXYZ": {
     "main": [
       {
-        "name": "A-Assault Core",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
         "name": "Armed Dragon LV10",
-        "count": 2,
+        "count": 3,
         "kind": "monster"
       },
       {
@@ -5096,18 +3896,8 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "monster"
       },
       {
-        "name": "B-Buster Drake",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "C-Crush Wyvern",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
         "name": "Dark Armed Dragon",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
@@ -5212,18 +4002,13 @@ export const deckRecipes: Record<string, DeckRecipe> = {
   "Yubel Yubel - Terror Incarnate": {
     "main": [
       {
-        "name": "Avatar of The Pot",
-        "count": 1,
+        "name": "Effect Veiler",
+        "count": 3,
         "kind": "monster"
       },
       {
-        "name": "Beiige, Vanguard of Dark World",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Broww, Huntsman of Dark World",
-        "count": 1,
+        "name": "Kuriboh",
+        "count": 3,
         "kind": "monster"
       },
       {
@@ -5242,28 +4027,8 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "monster"
       },
       {
-        "name": "Book of Eclipse",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Life",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
         "name": "Book of Moon",
         "count": 3,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Secret Arts",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Taiyou",
-        "count": 1,
         "kind": "spell"
       },
       {
@@ -5292,6 +4057,11 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "spell"
       },
       {
+        "name": "Pot of Duality",
+        "count": 2,
+        "kind": "spell"
+      },
+      {
         "name": "Raigeki",
         "count": 1,
         "kind": "spell"
@@ -5302,23 +4072,8 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "spell"
       },
       {
-        "name": "Acid Trap Hole",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
-        "name": "Adhesion Trap Hole",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
         "name": "Bottomless Trap Hole",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
-        "name": "Break Off Trap Hole",
-        "count": 1,
+        "count": 3,
         "kind": "trap"
       }
     ],
@@ -5589,7 +4344,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Karakuri Barrel mdl 96 Shinkuro",
-        "count": 2,
+        "count": 3,
         "kind": "monster"
       },
       {
@@ -5619,7 +4374,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Karakuri Ninja mdl 7749 Nanashick",
-        "count": 2,
+        "count": 3,
         "kind": "monster"
       },
       {
@@ -5629,7 +4384,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Karakuri Strategist mdl 248 Nishipachi",
-        "count": 2,
+        "count": 3,
         "kind": "monster"
       },
       {
@@ -5638,28 +4393,8 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "monster"
       },
       {
-        "name": "Book of Eclipse",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Life",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
         "name": "Book of Moon",
         "count": 2,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Secret Arts",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Taiyou",
-        "count": 1,
         "kind": "spell"
       },
       {
@@ -5679,7 +4414,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Karakuri Showdown Castle",
-        "count": 2,
+        "count": 3,
         "kind": "spell"
       },
       {
@@ -5730,7 +4465,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Arcana Force I - The Magician",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
@@ -5755,7 +4490,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Arcana Force XIV - Temperance",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
@@ -5769,32 +4504,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "monster"
       },
       {
-        "name": "Avatar of The Pot",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Book of Eclipse",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Life",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
         "name": "Book of Moon",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Secret Arts",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Taiyou",
         "count": 1,
         "kind": "spell"
       },
@@ -5815,7 +4525,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Arcana Call",
-        "count": 2,
+        "count": 3,
         "kind": "trap"
       },
       {
@@ -5885,12 +4595,12 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Divine Knight Ishzark",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
         "name": "Herald of Perfection",
-        "count": 1,
+        "count": 2,
         "kind": "monster"
       },
       {
@@ -5904,27 +4614,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "monster"
       },
       {
-        "name": "Book of Eclipse",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Life",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
         "name": "Book of Moon",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Secret Arts",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Taiyou",
         "count": 1,
         "kind": "spell"
       },
@@ -5940,7 +4630,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Machine Angel Ritual",
-        "count": 2,
+        "count": 3,
         "kind": "spell"
       },
       {
@@ -6000,23 +4690,8 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Kuriboh",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
-      },
-      {
-        "name": "Sangan",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Book of Eclipse",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Life",
-        "count": 1,
-        "kind": "spell"
       },
       {
         "name": "Book of Moon",
@@ -6024,23 +4699,13 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "spell"
       },
       {
-        "name": "Book of Secret Arts",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Taiyou",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
         "name": "Cosmic Cyclone",
-        "count": 1,
+        "count": 3,
         "kind": "spell"
       },
       {
         "name": "Mustering of the Dark Scorpions",
-        "count": 1,
+        "count": 2,
         "kind": "spell"
       },
       {
@@ -6105,7 +4770,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Darklord Marie",
-        "count": 2,
+        "count": 3,
         "kind": "monster"
       },
       {
@@ -6115,7 +4780,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Darklord Nasten",
-        "count": 2,
+        "count": 3,
         "kind": "monster"
       },
       {
@@ -6135,7 +4800,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Darklord Zerato",
-        "count": 2,
+        "count": 3,
         "kind": "monster"
       },
       {
@@ -6144,28 +4809,8 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "spell"
       },
       {
-        "name": "Book of Eclipse",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Life",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
         "name": "Book of Moon",
-        "count": 2,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Secret Arts",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Taiyou",
-        "count": 1,
+        "count": 3,
         "kind": "spell"
       },
       {
@@ -6195,7 +4840,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
     "main": [
       {
         "name": "Gladiator Beast Alexander",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
@@ -6245,7 +4890,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Gladiator Beast Retiari",
-        "count": 2,
+        "count": 3,
         "kind": "monster"
       },
       {
@@ -6254,28 +4899,8 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "monster"
       },
       {
-        "name": "Book of Eclipse",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Life",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
         "name": "Book of Moon",
         "count": 3,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Secret Arts",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Taiyou",
-        "count": 1,
         "kind": "spell"
       },
       {
@@ -6300,7 +4925,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Gladiator Beast War Chariot",
-        "count": 2,
+        "count": 3,
         "kind": "trap"
       }
     ],
@@ -6351,7 +4976,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Secret Six Samurai - Doji",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
@@ -6375,28 +5000,8 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "spell"
       },
       {
-        "name": "Book of Eclipse",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Life",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
         "name": "Book of Moon",
         "count": 2,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Secret Arts",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Taiyou",
-        "count": 1,
         "kind": "spell"
       },
       {
@@ -6416,7 +5021,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Six Samurai United",
-        "count": 1,
+        "count": 3,
         "kind": "spell"
       },
       {
@@ -6446,7 +5051,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Armoroid",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
@@ -6495,11 +5100,6 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "monster"
       },
       {
-        "name": "Kuribandit",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
         "name": "Rescueroid",
         "count": 3,
         "kind": "monster"
@@ -6508,16 +5108,6 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "name": "UFOroid",
         "count": 3,
         "kind": "monster"
-      },
-      {
-        "name": "Berserker Crush",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Detonate",
-        "count": 1,
-        "kind": "spell"
       },
       {
         "name": "Hi-Speed Re-Level",
@@ -6546,7 +5136,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Roll Out!",
-        "count": 2,
+        "count": 3,
         "kind": "trap"
       },
       {
@@ -6582,7 +5172,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Volcanic Queen",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
@@ -6592,7 +5182,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Volcanic Scattershot",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
@@ -6606,44 +5196,24 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "monster"
       },
       {
-        "name": "Blaze Accelerator",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
         "name": "Dark Hole",
-        "count": 2,
-        "kind": "spell"
-      },
-      {
-        "name": "Dimensionhole",
-        "count": 1,
+        "count": 3,
         "kind": "spell"
       },
       {
         "name": "Pot of Desires",
-        "count": 1,
+        "count": 3,
         "kind": "spell"
       },
       {
         "name": "Pot of Duality",
-        "count": 1,
+        "count": 3,
         "kind": "spell"
       },
       {
         "name": "Tri-Blaze Accelerator",
         "count": 3,
         "kind": "spell"
-      },
-      {
-        "name": "Acid Trap Hole",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
-        "name": "Adhesion Trap Hole",
-        "count": 1,
-        "kind": "trap"
       },
       {
         "name": "Blaze Accelerator Reload",
@@ -6656,38 +5226,8 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "trap"
       },
       {
-        "name": "Break Off Trap Hole",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
-        "name": "Chain Hole",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
-        "name": "D.D. Trap Hole",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
-        "name": "Deep Dark Trap Hole",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
-        "name": "Double Trap Hole",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
-        "name": "Floodgate Trap Hole",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
         "name": "Volcanic Eruption",
-        "count": 2,
+        "count": 3,
         "kind": "trap"
       },
       {
@@ -6722,7 +5262,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Koa'ki Meiru Overload",
-        "count": 2,
+        "count": 3,
         "kind": "monster"
       },
       {
@@ -6732,7 +5272,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Koa'ki Meiru Rooklord",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
@@ -6742,32 +5282,12 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Koa'ki Meiru Wall",
-        "count": 1,
+        "count": 2,
         "kind": "monster"
-      },
-      {
-        "name": "Book of Eclipse",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Life",
-        "count": 1,
-        "kind": "spell"
       },
       {
         "name": "Book of Moon",
         "count": 2,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Secret Arts",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Taiyou",
-        "count": 1,
         "kind": "spell"
       },
       {
@@ -6816,43 +5336,8 @@ export const deckRecipes: Record<string, DeckRecipe> = {
   "Elementsaber Ninja Transformation": {
     "main": [
       {
-        "name": "Air Armor Ninja",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Aqua Armor Ninja",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Armed Ninja",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Black Dragon Ninja",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Blue Dragon Ninja",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Crimson Ninja",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Earth Armor Ninja",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
         "name": "Elementsaber Aina",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
@@ -6886,18 +5371,13 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "monster"
       },
       {
-        "name": "Flame Armor Ninja",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
         "name": "Ninja Grandmaster Hanzo",
         "count": 3,
         "kind": "monster"
       },
       {
         "name": "Ninja Grandmaster Sasuke",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
@@ -6931,13 +5411,8 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "spell"
       },
       {
-        "name": "Armor Ninjitsu Art of Freezing",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
         "name": "Armor Ninjitsu Art of Rust Mist",
-        "count": 1,
+        "count": 2,
         "kind": "trap"
       },
       {
@@ -6947,12 +5422,12 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Ninjitsu Art of Duplication",
-        "count": 1,
+        "count": 3,
         "kind": "trap"
       },
       {
         "name": "Ninjitsu Art of Super-Transformation",
-        "count": 1,
+        "count": 3,
         "kind": "trap"
       }
     ],
@@ -7076,33 +5551,8 @@ export const deckRecipes: Record<string, DeckRecipe> = {
   "Evil HERO Infernal Gainer": {
     "main": [
       {
-        "name": "Avatar of The Pot",
-        "count": 2,
-        "kind": "monster"
-      },
-      {
-        "name": "Beiige, Vanguard of Dark World",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Broww, Huntsman of Dark World",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Brron, Mad King of Dark World",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Ceruli, Guru of Dark World",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Dark Blade",
-        "count": 1,
+        "name": "Effect Veiler",
+        "count": 3,
         "kind": "monster"
       },
       {
@@ -7122,16 +5572,16 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Evil HERO Sinister Necrom",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
-        "name": "Goblin of Greed",
-        "count": 1,
+        "name": "Kuriboh",
+        "count": 3,
         "kind": "monster"
       },
       {
-        "name": "Chaos Greed",
+        "name": "Book of Moon",
         "count": 1,
         "kind": "spell"
       },
@@ -7151,23 +5601,8 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "spell"
       },
       {
-        "name": "Dark World Grimoire",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Dark World Lightning",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
         "name": "Evil Mind",
         "count": 3,
-        "kind": "spell"
-      },
-      {
-        "name": "Gateway to Dark World",
-        "count": 1,
         "kind": "spell"
       },
       {
@@ -7176,18 +5611,13 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "spell"
       },
       {
-        "name": "Dark Spirit Art - Greed",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
-        "name": "Dark World Brainwashing",
-        "count": 1,
-        "kind": "trap"
+        "name": "Pot of Duality",
+        "count": 3,
+        "kind": "spell"
       },
       {
         "name": "Solemn Strike",
-        "count": 1,
+        "count": 3,
         "kind": "trap"
       }
     ],
@@ -7223,7 +5653,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
     "main": [
       {
         "name": "Naturia Antjaw",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
@@ -7233,7 +5663,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Naturia Beans",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
@@ -7287,28 +5717,8 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "spell"
       },
       {
-        "name": "Book of Eclipse",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Life",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
         "name": "Book of Moon",
         "count": 3,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Secret Arts",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Taiyou",
-        "count": 1,
         "kind": "spell"
       },
       {
@@ -7560,7 +5970,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Fabled Raven",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
@@ -7590,31 +6000,11 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "The Fabled Rubyruda",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
-        "name": "Book of Eclipse",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Life",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
         "name": "Book of Moon",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Secret Arts",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Taiyou",
         "count": 1,
         "kind": "spell"
       },
@@ -7661,17 +6051,17 @@ export const deckRecipes: Record<string, DeckRecipe> = {
     "main": [
       {
         "name": "Laval Blaster",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
         "name": "Laval Burner",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
         "name": "Laval Cannon",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
@@ -7716,12 +6106,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Dark Hole",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Dimensionhole",
-        "count": 1,
+        "count": 3,
         "kind": "spell"
       },
       {
@@ -7740,47 +6125,12 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "spell"
       },
       {
-        "name": "Acid Trap Hole",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
-        "name": "Adhesion Trap Hole",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
         "name": "Bottomless Trap Hole",
         "count": 1,
         "kind": "trap"
       },
       {
-        "name": "Break Off Trap Hole",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
         "name": "Burgeoning Whirlflame",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
-        "name": "Chain Hole",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
-        "name": "D.D. Trap Hole",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
-        "name": "Deep Dark Trap Hole",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
-        "name": "Double Trap Hole",
         "count": 1,
         "kind": "trap"
       },
@@ -7822,7 +6172,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Mist Valley Executor",
-        "count": 2,
+        "count": 3,
         "kind": "monster"
       },
       {
@@ -7847,7 +6197,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Mist Valley Watcher",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
@@ -7856,28 +6206,8 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "monster"
       },
       {
-        "name": "Book of Eclipse",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Life",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
         "name": "Book of Moon",
         "count": 3,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Secret Arts",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Taiyou",
-        "count": 1,
         "kind": "spell"
       },
       {
@@ -7897,7 +6227,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Shrine of Mist Valley",
-        "count": 2,
+        "count": 3,
         "kind": "spell"
       },
       {
@@ -8280,7 +6610,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Scrap Kong",
-        "count": 2,
+        "count": 3,
         "kind": "monster"
       },
       {
@@ -8290,32 +6620,27 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Scrap Soldier",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
         "name": "Dark Hole",
-        "count": 2,
-        "kind": "spell"
-      },
-      {
-        "name": "Dimensionhole",
-        "count": 1,
+        "count": 3,
         "kind": "spell"
       },
       {
         "name": "Pot of Desires",
-        "count": 1,
+        "count": 3,
         "kind": "spell"
       },
       {
         "name": "Pot of Duality",
-        "count": 1,
+        "count": 3,
         "kind": "spell"
       },
       {
         "name": "Scrap Sheen",
-        "count": 2,
+        "count": 3,
         "kind": "spell"
       },
       {
@@ -8324,58 +6649,13 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "spell"
       },
       {
-        "name": "Acid Trap Hole",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
-        "name": "Adhesion Trap Hole",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
         "name": "Bottomless Trap Hole",
         "count": 1,
         "kind": "trap"
       },
       {
-        "name": "Break Off Trap Hole",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
-        "name": "Chain Hole",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
-        "name": "D.D. Trap Hole",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
-        "name": "Deep Dark Trap Hole",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
-        "name": "Double Trap Hole",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
-        "name": "Floodgate Trap Hole",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
-        "name": "Gemini Trap Hole",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
         "name": "Scrap Rage",
-        "count": 2,
+        "count": 3,
         "kind": "trap"
       }
     ],
@@ -8390,18 +6670,13 @@ export const deckRecipes: Record<string, DeckRecipe> = {
   "Power Tool Machine Toolbox": {
     "main": [
       {
-        "name": "Morphtronic Boarden",
-        "count": 1,
+        "name": "Effect Veiler",
+        "count": 3,
         "kind": "monster"
       },
       {
-        "name": "Morphtronic Boomboxen",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Morphtronic Cameran",
-        "count": 1,
+        "name": "Kuriboh",
+        "count": 3,
         "kind": "monster"
       },
       {
@@ -8412,16 +6687,6 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       {
         "name": "Morphtronic Clocken",
         "count": 3,
-        "kind": "monster"
-      },
-      {
-        "name": "Morphtronic Datatron",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Morphtronic Lantron",
-        "count": 1,
         "kind": "monster"
       },
       {
@@ -8436,7 +6701,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Morphtronic Smartfon",
-        "count": 2,
+        "count": 3,
         "kind": "monster"
       },
       {
@@ -8445,28 +6710,18 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "spell"
       },
       {
-        "name": "Factory of 100 Machines",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
         "name": "Limiter Removal",
         "count": 3,
         "kind": "spell"
       },
       {
-        "name": "Morphtronic Accelerator",
+        "name": "Pot of Desires",
         "count": 1,
         "kind": "spell"
       },
       {
-        "name": "Morphtronic Cord",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Morphtronic Engine",
-        "count": 1,
+        "name": "Pot of Duality",
+        "count": 3,
         "kind": "spell"
       },
       {
@@ -8480,23 +6735,8 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "spell"
       },
       {
-        "name": "Morphtransition",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
-        "name": "Morphtronic Bind",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
-        "name": "Morphtronic Forcefield",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
         "name": "Power Break",
-        "count": 2,
+        "count": 3,
         "kind": "trap"
       }
     ],
@@ -8517,7 +6757,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
     "main": [
       {
         "name": "Kuriboh",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
@@ -8551,28 +6791,8 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "monster"
       },
       {
-        "name": "Book of Eclipse",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Life",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
         "name": "Book of Moon",
         "count": 3,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Secret Arts",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Taiyou",
-        "count": 1,
         "kind": "spell"
       },
       {
@@ -8582,7 +6802,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Cosmic Cyclone",
-        "count": 1,
+        "count": 3,
         "kind": "spell"
       },
       {
@@ -8637,12 +6857,12 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "X-Saber Anu Piranha",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
         "name": "X-Saber Axel",
-        "count": 1,
+        "count": 2,
         "kind": "monster"
       },
       {
@@ -8677,32 +6897,12 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "XX-Saber Gardestrike",
-        "count": 2,
+        "count": 3,
         "kind": "monster"
-      },
-      {
-        "name": "Book of Eclipse",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Life",
-        "count": 1,
-        "kind": "spell"
       },
       {
         "name": "Book of Moon",
         "count": 3,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Secret Arts",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Taiyou",
-        "count": 1,
         "kind": "spell"
       },
       {
@@ -8773,32 +6973,22 @@ export const deckRecipes: Record<string, DeckRecipe> = {
     "main": [
       {
         "name": "Alviss of the Nordic Alfar",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
         "name": "Dverg of the Nordic Alfar",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Fenrir the Nordic Wolf",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
         "name": "Garmr of the Nordic Beasts",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
         "name": "Guldfaxe of the Nordic Beasts",
         "count": 3,
-        "kind": "monster"
-      },
-      {
-        "name": "Jormungardr the Nordic Serpent",
-        "count": 1,
         "kind": "monster"
       },
       {
@@ -8823,23 +7013,13 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Tyr of the Nordic Champions",
-        "count": 2,
+        "count": 3,
         "kind": "monster"
       },
       {
         "name": "Valkyrie of the Nordic Ascendant",
-        "count": 2,
+        "count": 3,
         "kind": "monster"
-      },
-      {
-        "name": "Book of Eclipse",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Life",
-        "count": 1,
-        "kind": "spell"
       },
       {
         "name": "Book of Moon",
@@ -8847,29 +7027,9 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "spell"
       },
       {
-        "name": "Book of Secret Arts",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Taiyou",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Gotterdammerung",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
         "name": "The Nordic Lights",
         "count": 3,
         "kind": "spell"
-      },
-      {
-        "name": "Divine Relic Mjollnir",
-        "count": 1,
-        "kind": "trap"
       },
       {
         "name": "Gleipnir, the Fetters of Fenrir",
@@ -9030,7 +7190,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
     "main": [
       {
         "name": "T.G. Booster Raptor",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
@@ -9040,12 +7200,12 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "T.G. Cyber Magician",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
         "name": "T.G. Drill Fish",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
@@ -9089,28 +7249,8 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "monster"
       },
       {
-        "name": "Book of Eclipse",
-        "count": 2,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Life",
-        "count": 2,
-        "kind": "spell"
-      },
-      {
         "name": "Book of Moon",
         "count": 3,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Secret Arts",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Taiyou",
-        "count": 1,
         "kind": "spell"
       },
       {
@@ -9488,23 +7628,13 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Bujingi Hare",
-        "count": 2,
+        "count": 3,
         "kind": "monster"
       },
       {
         "name": "Bujingi Turtle",
-        "count": 2,
+        "count": 3,
         "kind": "monster"
-      },
-      {
-        "name": "Book of Eclipse",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Life",
-        "count": 1,
-        "kind": "spell"
       },
       {
         "name": "Book of Moon",
@@ -9512,18 +7642,8 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "spell"
       },
       {
-        "name": "Book of Secret Arts",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Taiyou",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
         "name": "Bujin Regalia - The Mirror",
-        "count": 2,
+        "count": 3,
         "kind": "spell"
       },
       {
@@ -9538,7 +7658,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Bujin Regalia - The Sword",
-        "count": 2,
+        "count": 3,
         "kind": "trap"
       },
       {
@@ -9567,11 +7687,6 @@ export const deckRecipes: Record<string, DeckRecipe> = {
   },
   "Brotherhood Fire Fist Formation": {
     "main": [
-      {
-        "name": "Avatar of The Pot",
-        "count": 1,
-        "kind": "monster"
-      },
       {
         "name": "Brotherhood of the Fire Fist - Bear",
         "count": 3,
@@ -9649,16 +7764,11 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Brotherhood of the Fire Fist - Wolf",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
         "name": "Book of Moon",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Chaos Greed",
         "count": 1,
         "kind": "spell"
       },
@@ -9715,7 +7825,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
     "main": [
       {
         "name": "Fire King Avatar Arvata",
-        "count": 2,
+        "count": 3,
         "kind": "monster"
       },
       {
@@ -9744,18 +7854,18 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "monster"
       },
       {
+        "name": "Kuriboh",
+        "count": 3,
+        "kind": "monster"
+      },
+      {
         "name": "Circle of the Fire Kings",
         "count": 3,
         "kind": "spell"
       },
       {
         "name": "Dark Hole",
-        "count": 2,
-        "kind": "spell"
-      },
-      {
-        "name": "Dimensionhole",
-        "count": 1,
+        "count": 3,
         "kind": "spell"
       },
       {
@@ -9775,52 +7885,12 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Rekindling",
-        "count": 1,
+        "count": 3,
         "kind": "spell"
       },
       {
-        "name": "Acid Trap Hole",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
-        "name": "Adhesion Trap Hole",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
         "name": "Bottomless Trap Hole",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
-        "name": "Break Off Trap Hole",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
-        "name": "Chain Hole",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
-        "name": "D.D. Trap Hole",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
-        "name": "Deep Dark Trap Hole",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
-        "name": "Double Trap Hole",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
-        "name": "Floodgate Trap Hole",
-        "count": 1,
+        "count": 3,
         "kind": "trap"
       }
     ],
@@ -9870,7 +7940,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Ghostrick Nekomusume",
-        "count": 2,
+        "count": 3,
         "kind": "monster"
       },
       {
@@ -9884,28 +7954,8 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "monster"
       },
       {
-        "name": "Book of Eclipse",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Life",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
         "name": "Book of Moon",
         "count": 3,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Secret Arts",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Taiyou",
-        "count": 1,
         "kind": "spell"
       },
       {
@@ -9920,12 +7970,12 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Ghostrick Break",
-        "count": 2,
+        "count": 3,
         "kind": "trap"
       },
       {
         "name": "Ghostrick Night",
-        "count": 2,
+        "count": 3,
         "kind": "trap"
       },
       {
@@ -9935,7 +7985,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Ghostrick Vanish",
-        "count": 2,
+        "count": 3,
         "kind": "trap"
       }
     ],
@@ -10211,69 +8261,14 @@ export const deckRecipes: Record<string, DeckRecipe> = {
   "Number Utopia Rank-Up Beatdown": {
     "main": [
       {
-        "name": "Air Armor Ninja",
-        "count": 2,
+        "name": "Effect Veiler",
+        "count": 3,
         "kind": "monster"
       },
       {
-        "name": "Aqua Armor Ninja",
-        "count": 2,
+        "name": "Kuriboh",
+        "count": 3,
         "kind": "monster"
-      },
-      {
-        "name": "Armed Ninja",
-        "count": 2,
-        "kind": "monster"
-      },
-      {
-        "name": "Black Dragon Ninja",
-        "count": 2,
-        "kind": "monster"
-      },
-      {
-        "name": "Blue Dragon Ninja",
-        "count": 2,
-        "kind": "monster"
-      },
-      {
-        "name": "Crimson Ninja",
-        "count": 2,
-        "kind": "monster"
-      },
-      {
-        "name": "Earth Armor Ninja",
-        "count": 2,
-        "kind": "monster"
-      },
-      {
-        "name": "Flame Armor Ninja",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Gagaga Caesar",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Gagaga Child",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Gagaga Clerk",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Book of Eclipse",
-        "count": 2,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Life",
-        "count": 2,
-        "kind": "spell"
       },
       {
         "name": "Book of Moon",
@@ -10281,28 +8276,43 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "spell"
       },
       {
-        "name": "Book of Secret Arts",
-        "count": 2,
+        "name": "Called by the Grave",
+        "count": 3,
         "kind": "spell"
       },
       {
-        "name": "Book of Taiyou",
-        "count": 2,
+        "name": "Cosmic Cyclone",
+        "count": 3,
         "kind": "spell"
       },
       {
-        "name": "Fuhma Shuriken",
-        "count": 1,
+        "name": "Dark Hole",
+        "count": 3,
         "kind": "spell"
       },
       {
         "name": "Future Drive",
+        "count": 3,
+        "kind": "spell"
+      },
+      {
+        "name": "Monster Reborn",
         "count": 1,
         "kind": "spell"
       },
       {
-        "name": "Gagaga Academy Emergency Network",
-        "count": 1,
+        "name": "Mystical Space Typhoon",
+        "count": 3,
+        "kind": "spell"
+      },
+      {
+        "name": "Pot of Desires",
+        "count": 3,
+        "kind": "spell"
+      },
+      {
+        "name": "Pot of Duality",
+        "count": 3,
         "kind": "spell"
       },
       {
@@ -10311,18 +8321,13 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "spell"
       },
       {
-        "name": "Armor Ninjitsu Art of Freezing",
-        "count": 2,
-        "kind": "trap"
-      },
-      {
-        "name": "Armor Ninjitsu Art of Rust Mist",
-        "count": 2,
-        "kind": "trap"
+        "name": "Twin Twisters",
+        "count": 3,
+        "kind": "spell"
       },
       {
         "name": "Solemn Strike",
-        "count": 1,
+        "count": 3,
         "kind": "trap"
       }
     ],
@@ -10387,23 +8392,8 @@ export const deckRecipes: Record<string, DeckRecipe> = {
   "Gagaga Gogogo Rank-4 Party": {
     "main": [
       {
-        "name": "Dododo Bot",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
         "name": "Dododo Buster",
         "count": 3,
-        "kind": "monster"
-      },
-      {
-        "name": "Dododo Driver",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Dododo Swordsman",
-        "count": 1,
         "kind": "monster"
       },
       {
@@ -10413,11 +8403,6 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Dododo Witch",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Dodododwarf Gogogoglove",
         "count": 1,
         "kind": "monster"
       },
@@ -10438,7 +8423,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Gagaga Gardna",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
@@ -10468,31 +8453,21 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Gogogo Ghost",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
         "name": "Gogogo Giant",
-        "count": 2,
+        "count": 3,
         "kind": "monster"
       },
       {
         "name": "Gogogo Golem",
-        "count": 2,
+        "count": 3,
         "kind": "monster"
       },
       {
         "name": "Book of Moon",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Dodododraw",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Future Drive",
         "count": 1,
         "kind": "spell"
       },
@@ -10695,12 +8670,12 @@ export const deckRecipes: Record<string, DeckRecipe> = {
     "main": [
       {
         "name": "Constellar Acubens",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
         "name": "Constellar Aldebaran",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
@@ -10754,28 +8729,8 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "monster"
       },
       {
-        "name": "Book of Eclipse",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Life",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
         "name": "Book of Moon",
         "count": 3,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Secret Arts",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Taiyou",
-        "count": 1,
         "kind": "spell"
       },
       {
@@ -10962,7 +8917,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
     "main": [
       {
         "name": "Inzektor Ant",
-        "count": 2,
+        "count": 3,
         "kind": "monster"
       },
       {
@@ -10996,8 +8951,13 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "monster"
       },
       {
-        "name": "Armor Blast",
+        "name": "Kuriboh",
         "count": 1,
+        "kind": "monster"
+      },
+      {
+        "name": "Armor Blast",
+        "count": 3,
         "kind": "spell"
       },
       {
@@ -11006,13 +8966,8 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "spell"
       },
       {
-        "name": "Dimensionhole",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
         "name": "Final Inzektion",
-        "count": 1,
+        "count": 3,
         "kind": "spell"
       },
       {
@@ -11022,57 +8977,12 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Pot of Duality",
-        "count": 1,
+        "count": 3,
         "kind": "spell"
       },
       {
-        "name": "Acid Trap Hole",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
-        "name": "Adhesion Trap Hole",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
         "name": "Bottomless Trap Hole",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
-        "name": "Break Off Trap Hole",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
-        "name": "Chain Hole",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
-        "name": "D.D. Trap Hole",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
-        "name": "Deep Dark Trap Hole",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
-        "name": "Double Trap Hole",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
-        "name": "Floodgate Trap Hole",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
-        "name": "Gemini Trap Hole",
-        "count": 1,
+        "count": 3,
         "kind": "trap"
       }
     ],
@@ -11088,7 +8998,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
     "main": [
       {
         "name": "Aroma Jar",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
@@ -11098,7 +9008,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Aromage Cananga",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
@@ -11137,28 +9047,8 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "spell"
       },
       {
-        "name": "Book of Eclipse",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Life",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
         "name": "Book of Moon",
         "count": 3,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Secret Arts",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Book of Taiyou",
-        "count": 1,
         "kind": "spell"
       },
       {
@@ -11769,51 +9659,6 @@ export const deckRecipes: Record<string, DeckRecipe> = {
   "Performapal Odd-Eyes Pendulum Circus": {
     "main": [
       {
-        "name": "Acrobatic Magician",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "All-Eyes Phantom Dragon",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Apprentice Magician",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Black Fang Magician",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Chronograph Sorcerer",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Dark Magician of Chaos",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Dharma-Eye Magician",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Doomstar Magician",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Dragoncaller Magician",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
         "name": "Odd-Eyes Pendulum Dragon",
         "count": 3,
         "kind": "monster"
@@ -11840,33 +9685,28 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Performapal Salutiger",
-        "count": 2,
+        "count": 3,
         "kind": "monster"
       },
       {
         "name": "Performapal Secondonkey",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
         "name": "Performapal Trump Witch",
-        "count": 2,
+        "count": 3,
         "kind": "monster"
       },
       {
         "name": "Stargazer Magician",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
         "name": "Supreme King Dragon Darkwurm",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
-      },
-      {
-        "name": "Amazing Pendulum",
-        "count": 1,
-        "kind": "spell"
       },
       {
         "name": "Book of Moon",
@@ -11880,7 +9720,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Pendulum Call",
-        "count": 1,
+        "count": 3,
         "kind": "spell"
       },
       {
@@ -11926,17 +9766,17 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Naelshaddoll Ariel",
-        "count": 2,
+        "count": 3,
         "kind": "monster"
       },
       {
         "name": "Qadshaddoll Keios",
-        "count": 2,
+        "count": 3,
         "kind": "monster"
       },
       {
         "name": "Reeshaddoll Wendi",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
@@ -11995,11 +9835,6 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "spell"
       },
       {
-        "name": "Magical Meltdown",
-        "count": 2,
-        "kind": "spell"
-      },
-      {
         "name": "Nephe Shaddoll Fusion",
         "count": 2,
         "kind": "spell"
@@ -12008,11 +9843,6 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "name": "Shaddoll Fusion",
         "count": 3,
         "kind": "spell"
-      },
-      {
-        "name": "Omega Summon",
-        "count": 2,
-        "kind": "trap"
       },
       {
         "name": "Purushaddoll Aeon",
@@ -12937,12 +10767,12 @@ export const deckRecipes: Record<string, DeckRecipe> = {
     "main": [
       {
         "name": "All-Eyes Phantom Dragon",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
         "name": "Odd-Eyes Advance Dragon",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
@@ -13001,24 +10831,14 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "monster"
       },
       {
-        "name": "Performapal Ballad",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
         "name": "Performapal Salutiger",
         "count": 3,
         "kind": "monster"
       },
       {
         "name": "Performapal Trump Girl",
-        "count": 2,
+        "count": 3,
         "kind": "monster"
-      },
-      {
-        "name": "Illusion Balloons",
-        "count": 1,
-        "kind": "spell"
       },
       {
         "name": "Odd-Eyes Advent",
@@ -13031,11 +10851,6 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "spell"
       },
       {
-        "name": "Performance Hurricane",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
         "name": "Pot of Desires",
         "count": 1,
         "kind": "spell"
@@ -13044,16 +10859,6 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "name": "Pot of Duality",
         "count": 1,
         "kind": "spell"
-      },
-      {
-        "name": "Command Performance",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
-        "name": "Last Minute Cancel",
-        "count": 1,
-        "kind": "trap"
       },
       {
         "name": "Solemn Strike",
@@ -13092,43 +10897,8 @@ export const deckRecipes: Record<string, DeckRecipe> = {
   "Pendulum Magician Scale Toolbox": {
     "main": [
       {
-        "name": "Acrobatic Magician",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Apprentice Magician",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Black Fang Magician",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
         "name": "Chronograph Sorcerer",
         "count": 3,
-        "kind": "monster"
-      },
-      {
-        "name": "Dark Magician of Chaos",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Dharma-Eye Magician",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Doomstar Magician",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Dragoncaller Magician",
-        "count": 1,
         "kind": "monster"
       },
       {
@@ -13147,6 +10917,11 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "monster"
       },
       {
+        "name": "Kuriboh",
+        "count": 1,
+        "kind": "monster"
+      },
+      {
         "name": "Performapal Celestial Magician",
         "count": 3,
         "kind": "monster"
@@ -13158,7 +10933,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Supreme King Dragon Darkwurm",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
@@ -13167,48 +10942,28 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "monster"
       },
       {
-        "name": "Amazing Pendulum",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Bubble Barrier",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
         "name": "Duelist Alliance",
-        "count": 2,
-        "kind": "spell"
-      },
-      {
-        "name": "Future Fusion",
-        "count": 1,
+        "count": 3,
         "kind": "spell"
       },
       {
         "name": "Pendulum Call",
-        "count": 2,
+        "count": 3,
         "kind": "spell"
       },
       {
         "name": "Pot of Duality",
-        "count": 1,
+        "count": 3,
         "kind": "spell"
       },
       {
-        "name": "Command Performance",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
         "name": "Pendulum Dimension",
-        "count": 1,
+        "count": 3,
         "kind": "trap"
       },
       {
         "name": "Solemn Strike",
-        "count": 1,
+        "count": 3,
         "kind": "trap"
       }
     ],
@@ -13223,13 +10978,8 @@ export const deckRecipes: Record<string, DeckRecipe> = {
   "Metalfoes Fusion Pendulum": {
     "main": [
       {
-        "name": "Giant Rat",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
         "name": "Kuriboh",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
@@ -13253,18 +11003,8 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "monster"
       },
       {
-        "name": "Mystic Tomato",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
         "name": "Raremetalfoes Bismugear",
-        "count": 2,
-        "kind": "monster"
-      },
-      {
-        "name": "Sangan",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
@@ -13914,12 +11654,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
     "main": [
       {
         "name": "Kuriboh",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Sangan",
-        "count": 1,
+        "count": 2,
         "kind": "monster"
       },
       {
@@ -14332,42 +12067,22 @@ export const deckRecipes: Record<string, DeckRecipe> = {
     "main": [
       {
         "name": "Avida, Rebuilder of Worlds",
-        "count": 2,
+        "count": 3,
         "kind": "monster"
       },
       {
         "name": "Beckoned by the World Chalice",
-        "count": 2,
+        "count": 3,
         "kind": "monster"
       },
       {
         "name": "Chosen by the World Chalice",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
         "name": "Crowned by the World Chalice",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Guardragon Andrake",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Guardragon Garmides",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Guardragon Justicia",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Guardragon Promineses",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
@@ -14382,7 +12097,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "World Legacy - \"World Ark\"",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
@@ -14421,16 +12136,6 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "spell"
       },
       {
-        "name": "Guardragon Reincarnation",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Guardragon Shield",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
         "name": "Pot of Desires",
         "count": 1,
         "kind": "spell"
@@ -14444,16 +12149,6 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "name": "The World Legacy",
         "count": 1,
         "kind": "spell"
-      },
-      {
-        "name": "Guardragon Cataclysm",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
-        "name": "Guardragon Corewakening",
-        "count": 1,
-        "kind": "trap"
       },
       {
         "name": "Solemn Strike",
@@ -14497,18 +12192,8 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "monster"
       },
       {
-        "name": "Mystic Tomato",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Sangan",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
         "name": "Thunder Dragon",
-        "count": 2,
+        "count": 3,
         "kind": "monster"
       },
       {
@@ -14598,7 +12283,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Thunder Dragons' Hundred Thunders",
-        "count": 2,
+        "count": 3,
         "kind": "trap"
       }
     ],
@@ -14624,22 +12309,12 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Hajun, the Winged Mayakashi",
-        "count": 2,
+        "count": 3,
         "kind": "monster"
       },
       {
         "name": "Kuriboh",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Mystic Tomato",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Sangan",
-        "count": 1,
+        "count": 2,
         "kind": "monster"
       },
       {
@@ -15025,23 +12700,8 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "monster"
       },
       {
-        "name": "Giant Rat",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
         "name": "Kuriboh",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Mystic Tomato",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Sangan",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
@@ -15061,7 +12721,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Abomination's Prison",
-        "count": 1,
+        "count": 2,
         "kind": "spell"
       },
       {
@@ -15152,17 +12812,12 @@ export const deckRecipes: Record<string, DeckRecipe> = {
     "main": [
       {
         "name": "Achichi @Ignister",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
         "name": "Bururu @Ignister",
         "count": 3,
-        "kind": "monster"
-      },
-      {
-        "name": "Clear Kuriboh",
-        "count": 1,
         "kind": "monster"
       },
       {
@@ -15182,37 +12837,17 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Hiyari @Ignister",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Kuribandit",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
         "name": "Kuriboh",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Kuribohrn",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
         "name": "Pikari @Ignister",
         "count": 3,
-        "kind": "monster"
-      },
-      {
-        "name": "Rainbow Kuriboh",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Relinkuriboh",
-        "count": 1,
         "kind": "monster"
       },
       {
@@ -15222,37 +12857,17 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "A.I. Love Fusion",
-        "count": 2,
+        "count": 3,
         "kind": "spell"
       },
       {
         "name": "A.I.'s Ritual",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Berserker Crush",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Detonate",
-        "count": 1,
+        "count": 3,
         "kind": "spell"
       },
       {
         "name": "Ignister A.I.Land",
         "count": 3,
-        "kind": "spell"
-      },
-      {
-        "name": "Multiply",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Sabatiel - The Philosopher's Stone",
-        "count": 1,
         "kind": "spell"
       },
       {
@@ -15322,43 +12937,23 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "monster"
       },
       {
-        "name": "Giant Rat",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
         "name": "Kuriboh",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
         "name": "Micro Coder",
-        "count": 2,
-        "kind": "monster"
-      },
-      {
-        "name": "Mystic Tomato",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "Sangan",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
         "name": "Book of Moon",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Borrel Supplier",
-        "count": 2,
+        "count": 3,
         "kind": "spell"
       },
       {
         "name": "Cosmic Cyclone",
-        "count": 1,
+        "count": 3,
         "kind": "spell"
       },
       {
@@ -15399,11 +12994,6 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       {
         "name": "Cynet Conflict",
         "count": 3,
-        "kind": "trap"
-      },
-      {
-        "name": "Execute Protocols",
-        "count": 2,
         "kind": "trap"
       },
       {
@@ -15584,11 +13174,6 @@ export const deckRecipes: Record<string, DeckRecipe> = {
   "Mekk-Knight Column Pressure": {
     "main": [
       {
-        "name": "Avida, Rebuilder of Worlds",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
         "name": "Mekk-Knight Avram",
         "count": 3,
         "kind": "monster"
@@ -15620,98 +13205,43 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Mekk-Knight Red Moon",
-        "count": 2,
+        "count": 3,
         "kind": "monster"
       },
       {
         "name": "Mekk-Knight Yellow Star",
-        "count": 2,
-        "kind": "monster"
-      },
-      {
-        "name": "World Legacy - \"World Ark\"",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "World Legacy - \"World Armor\"",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
         "name": "World Legacy - \"World Chalice\"",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "World Legacy - \"World Crown\"",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "World Legacy - \"World Key\"",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
         "name": "World Legacy - \"World Lance\"",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "World Legacy - \"World Shield\"",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "World Legacy - \"World Wand\"",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
         "name": "Book of Moon",
-        "count": 1,
+        "count": 3,
         "kind": "spell"
       },
       {
         "name": "Mystical Space Typhoon",
-        "count": 1,
+        "count": 3,
         "kind": "spell"
       },
       {
         "name": "Pot of Desires",
-        "count": 1,
+        "count": 3,
         "kind": "spell"
       },
       {
         "name": "Pot of Duality",
         "count": 1,
         "kind": "spell"
-      },
-      {
-        "name": "The World Legacy",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "World Legacy Clash",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "World Legacy Awakens",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
-        "name": "World Legacy Bestowal",
-        "count": 1,
-        "kind": "trap"
-      },
-      {
-        "name": "World Legacy Cliffhanger",
-        "count": 1,
-        "kind": "trap"
       }
     ],
     "extra": [
@@ -16258,18 +13788,8 @@ export const deckRecipes: Record<string, DeckRecipe> = {
   "Orcust Longirsu Machine Link": {
     "main": [
       {
-        "name": "Avida, Rebuilder of Worlds",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
         "name": "Knightmare Corruptor Iblee",
         "count": 3,
-        "kind": "monster"
-      },
-      {
-        "name": "Knightmare Incarnation Idlee",
-        "count": 1,
         "kind": "monster"
       },
       {
@@ -16288,38 +13808,8 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "monster"
       },
       {
-        "name": "World Legacy - \"World Ark\"",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "World Legacy - \"World Armor\"",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "World Legacy - \"World Chalice\"",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "World Legacy - \"World Crown\"",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
-        "name": "World Legacy - \"World Key\"",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
         "name": "World Legacy - \"World Lance\"",
-        "count": 2,
-        "kind": "monster"
-      },
-      {
-        "name": "World Legacy - \"World Shield\"",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
@@ -16329,7 +13819,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Orcustrated Babel",
-        "count": 1,
+        "count": 3,
         "kind": "spell"
       },
       {
@@ -16344,27 +13834,22 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Pot of Desires",
-        "count": 1,
+        "count": 3,
         "kind": "spell"
       },
       {
         "name": "Pot of Duality",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "The World Legacy",
-        "count": 1,
+        "count": 3,
         "kind": "spell"
       },
       {
         "name": "Orcust Crescendo",
-        "count": 2,
+        "count": 3,
         "kind": "trap"
       },
       {
         "name": "Orcustrated Attack",
-        "count": 1,
+        "count": 2,
         "kind": "trap"
       },
       {
