@@ -83,6 +83,7 @@ function sanitizeDeck(deck: DeckBuild): DeckBuild {
     core,
     flex,
     plan: deck.plan.map(replace),
+    source: replace(deck.source),
     legalityNote:
       substitutions.size > 0
         ? `April 2020 substitutions: ${Array.from(substitutions).join("; ")}.`
