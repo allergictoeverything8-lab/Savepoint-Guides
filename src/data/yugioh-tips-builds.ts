@@ -382,6 +382,10 @@ export const ygoBuildsSection: GuideSection = {
       title: "Deck-building references",
       items: [
         {
+          label: "Open the full 40-card Deck Build Appendix",
+          url: "/game/yugioh-legacy-link-evolution/ygo-deck-appendix",
+        },
+        {
           label: `Legality baseline — ${banlist2020Source.label}`,
           url: banlist2020Source.url,
         },

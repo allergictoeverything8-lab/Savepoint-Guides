@@ -60,6 +60,17 @@ export interface CardAcquisition {
   campaign?: string;
 }
 
+export interface DeckRecipeCard {
+  name: string;
+  count: number;
+  kind: "monster" | "spell" | "trap" | "extra";
+}
+
+export interface DeckRecipe {
+  main: DeckRecipeCard[];
+  extra: DeckRecipeCard[];
+}
+
 export type GuideBlock =
   | {
       type: "prose";

@@ -5,6 +5,7 @@ import { deckBuildsC } from "./yugioh-deck-data-c";
 import { banlist2020Source } from "./banlist-2020";
 import { canonicalCardName, cardNameAliases } from "./yugioh-card-aliases";
 import { getCardAcquisition, packUnlocks, cardAcquisitions } from "./yugioh-card-acquisition";
+import { getDeckRecipe } from "./yugioh-deck-recipes";
 
 /**
  * The user already owns these decks, so the appendix does not waste space
@@ -228,7 +229,11 @@ const packUsage = new Map<
   { cards: Set<string>; alternates: Set<string> }
 >();
 for (const deck of ygoDeckBuilds) {
-  for (const card of [...deck.core, ...deck.flex]) {
+  const recipe = getDeckRecipe(deck.name);
+  const recipeCards = recipe
+    ? [...recipe.main, ...recipe.extra].map((card) => card.name)
+    : [...deck.core, ...deck.flex];
+  for (const card of recipeCards) {
     const acquisition = getCardAcquisition(card);
     if (!acquisition) continue;
     const usage = packUsage.get(acquisition.pack) ?? {
@@ -267,9 +272,9 @@ const overviewRows = ygoDeckBuilds.map((deck) => [
 export const ygoDeckAppendixSection: GuideSection = {
   id: "ygo-deck-appendix",
   navLabel: "Deck appendix",
-  kicker: `${ygoDeckBuilds.length} April 2020-legal archetype shells`,
+  kicker: `${ygoDeckBuilds.length} exact 40-card recipes`,
   title: "Deck Build Appendix: anime archetypes and meta engines",
-  summary: `A large, Link Evolution-specific deck-building appendix with ${ygoDeckBuilds.length} archetype shells. Find Dark Magician, Magician Girls, Fortune Lady, Harpies, Red-Eyes, HERO, Naturia, Madolche, Red Dragon Archfiend, Performapal, Dinosaurs, and many more, with core cards, flex tech, game plans, pack sources, and April 2020 Limited/Semi-Limited counts.`,
+  summary: `A large, Link Evolution-specific deck-building appendix with ${ygoDeckBuilds.length} complete 40-card Main Deck recipes. Every list has exact copy counts, April 2020 legality, pack/Challenge/Campaign acquisition data, and an Extra Deck section where needed.`,
   icon: "sword",
   blocks: [
     {
@@ -277,7 +282,7 @@ export const ygoDeckAppendixSection: GuideSection = {
       tone: "tip",
       title: "How to use these shells — April 2020 legal",
       body:
-        "Every shell is filtered through the April 2020 Advanced Format list used by Link Evolution online play. Cards are labeled 1× for Limited, 2× for Semi-Limited, and up to 3× for Unlimited; forbidden cards are removed or replaced. These are still core plans rather than rigid 40-card lists: add the legal counts shown, then fill the remaining slots with draw, removal, and Extra Deck answers that fit your collection. Check the in-game legality indicator and Card Shop search before buying.",
+        "Every recipe is exactly 40 Main Deck cards, with Extra Deck cards listed separately. Copy counts are exact and already obey the April 2020 Advanced Format list used by Link Evolution online play: Limited cards appear once, Semi-Limited cards twice, and Unlimited cards at up to three copies. Every card shows its booster pack and unlock scenario, plus a Duelist Challenge or campaign duel when one is listed. Use the in-game deck editor as the final check before saving.",
     },
     {
       type: "callout",
@@ -333,7 +338,7 @@ export const ygoDeckAppendixSection: GuideSection = {
       tone: "info",
       title: "Save DP with the pack and duel columns",
       body:
-        "Every card below lists its booster pack and unlock scenario. Where the location database has an alternate source, it also lists the Duelist Challenge or campaign duel. Counts in the pack table are unique cards used by the appendix, not copies to buy. Acquisition data is cross-referenced against YGOPRODeck’s Link Evolution location database and Yugipedia’s pack unlock tables; Challenge/Campaign pools can vary by version, so check the in-game pool before farming.",
+        "Every card in every 40-card recipe lists its booster pack and unlock scenario. Where the location database has an alternate source, it also lists the Duelist Challenge or campaign duel. Counts in the pack table are unique cards used by the appendix, not copies to buy. Acquisition data is cross-referenced against YGOPRODeck’s Link Evolution location database and Yugipedia’s pack unlock tables; Challenge/Campaign pools can vary by version, so check the in-game pool before farming.",
     },
     {
       type: "table",

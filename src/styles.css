@@ -2505,6 +2505,68 @@ tbody tr:hover {
   text-transform: uppercase;
 }
 
+.deck-recipe {
+  display: grid;
+  gap: 16px;
+}
+
+.deck-recipe__header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  border: 1px solid rgba(210, 247, 120, 0.2);
+  border-radius: 10px;
+  background: rgba(210, 247, 120, 0.045);
+  padding: 11px 13px;
+}
+
+.deck-recipe__header h5 {
+  margin: 0;
+  color: var(--accent);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+.deck-recipe__header span {
+  color: var(--muted);
+  font-size: 8px;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+}
+
+.deck-recipe__group {
+  border: 1px solid var(--line-soft);
+  border-radius: 11px;
+  background: var(--panel);
+  padding: 13px;
+}
+
+.deck-recipe__group h6 {
+  margin: 0 0 10px;
+  color: var(--text-soft);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.7px;
+  text-transform: uppercase;
+}
+
+.deck-recipe__group--extra {
+  border-color: rgba(137, 185, 232, 0.22);
+  background: rgba(137, 185, 232, 0.035);
+}
+
+.deck-recipe__group ul {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
 .deck-build__plan {
   margin-top: 16px;
   border-top: 1px solid var(--line-soft);
