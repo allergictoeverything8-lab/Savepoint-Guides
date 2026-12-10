@@ -1279,6 +1279,7 @@ input:focus-visible {
 
 .guide-blocks {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 28px;
   padding-top: 30px;
 }
@@ -1547,6 +1548,7 @@ input:focus-visible {
 
 .table-scroll {
   overflow-x: auto;
+  max-width: 100%;
   margin-top: 15px;
   border: 1px solid var(--line);
   border-radius: 12px;
@@ -1976,6 +1978,7 @@ tbody tr:hover {
 
 .itinerary-stages {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 20px;
 }
 
@@ -2278,10 +2281,12 @@ tbody tr:hover {
 
 .deck-builds {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 18px;
 }
 
 .deck-build {
+  min-width: 0;
   scroll-margin-top: 96px;
   border: 1px solid var(--line);
   border-radius: 14px;
@@ -2391,6 +2396,7 @@ tbody tr:hover {
 }
 
 .deck-build__lists > div {
+  min-width: 0;
   border: 1px solid var(--line-soft);
   border-radius: 10px;
   background: var(--panel);
@@ -2523,10 +2529,12 @@ tbody tr:hover {
 
 .treasure-pickups {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 18px;
 }
 
 .treasure-pickup {
+  min-width: 0;
   scroll-margin-top: 96px;
   border: 1px solid var(--line);
   border-radius: 14px;
