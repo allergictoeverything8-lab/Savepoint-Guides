@@ -1,6 +1,7 @@
 import type { Guide } from "../types";
 import { yuGiOhPowerSections } from "./yugioh-power-route";
 import { yuGiOhIntegratedSections } from "./yugioh-integrated-route";
+import { ygoTipsSection, ygoBuildsSection } from "./yugioh-tips-builds";
 
 const yuGiOhGuideBase: Guide = {
   gameId: "yugioh-legacy-link-evolution",
@@ -1026,6 +1027,8 @@ export const yuGiOhLinkEvolutionGuide: Guide = {
   ...yuGiOhGuideBase,
   sections: [
     ...yuGiOhIntegratedSections,
+    ygoTipsSection,
+    ygoBuildsSection,
     packReferenceSection,
     faqSection,
   ],

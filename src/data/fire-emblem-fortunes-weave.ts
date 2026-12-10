@@ -1,6 +1,7 @@
 import type { Guide } from "../types";
 
 import { fireEmblemIntegratedSections } from "./fire-emblem-integrated-route";
+import { feTipsSection, feBuildsSection } from "./fire-emblem-tips-builds";
 
 const fortuneWeaveGuideBase: Guide = {
   gameId: "fire-emblem-fortunes-weave",
@@ -783,5 +784,10 @@ if (!dlcFaqSection) {
 
 export const fireEmblemFortunesWeaveGuide: Guide = {
   ...fortuneWeaveGuideBase,
-  sections: [...fireEmblemIntegratedSections, dlcFaqSection],
+  sections: [
+    ...fireEmblemIntegratedSections,
+    feTipsSection,
+    feBuildsSection,
+    dlcFaqSection,
+  ],
 };

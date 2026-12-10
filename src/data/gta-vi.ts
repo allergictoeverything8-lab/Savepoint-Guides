@@ -2,6 +2,7 @@ import type { Guide } from "../types";
 import { gtaIntegratedSections } from "./gta-integrated-route";
 import { gtaPowerSections } from "./gta-power-route";
 import { gtaSystemsSections } from "./gta-vi-systems";
+import { gtaTipsSection, gtaBuildsSection } from "./gta-tips-builds";
 
 const mapReference = gtaPowerSections.find(
   (section) => section.id === "gta-map-opportunities",
@@ -41,6 +42,8 @@ export const gtaViGuide: Guide = {
     "One continuous Leonida route and chapter sections that combine every main mission with newly available side missions, bank jobs, Illegal Operations, yellow weapons, easter eggs, and the cash/power gained before the next story step.",
   sections: [
     ...gtaIntegratedSections,
+    gtaTipsSection,
+    gtaBuildsSection,
     mapReference,
     easterEggReference,
     moneyReference,
