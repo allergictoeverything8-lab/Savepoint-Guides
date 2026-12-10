@@ -23,6 +23,7 @@ import { getSectionChecklists, percentage } from "../guide-utils";
 import { useProgress } from "../progress";
 import type { GuideSection, SideQuestWalkthrough } from "../types";
 import { classifyQuest, questTypeLabel } from "../quest-classification";
+import { getBanStatus2020 } from "../data/banlist-2020";
 
 function ProseBlock({
   block,
@@ -412,6 +413,14 @@ function SideQuestCard({ sideQuest }: { sideQuest: SideQuestWalkthrough }) {
   );
 }
 
+function deckCardLabel(card: string): string {
+  const status = getBanStatus2020(card);
+  if (status === "forbidden") return `0× ${card} (Forbidden)`;
+  if (status === "limited") return `1× ${card} (Limited)`;
+  if (status === "semi-limited") return `2× ${card} (Semi-Limited)`;
+  return `Up to 3× ${card}`;
+}
+
 function DeckBlock({
   block,
 }: {
@@ -462,12 +471,21 @@ function DeckBlock({
                 {deck.source}
               </span>
             </p>
+            {deck.legalityNote && (
+              <p className="deck-build__legality">
+                <Check size={14} />
+                <span>
+                  <strong>2020 online-play legality</strong>
+                  {deck.legalityNote}
+                </span>
+              </p>
+            )}
             <div className="deck-build__lists">
               <div>
                 <h5>Core engine</h5>
                 <ul>
                   {deck.core.map((card) => (
-                    <li key={card}>{card}</li>
+                    <li key={card}>{deckCardLabel(card)}</li>
                   ))}
                 </ul>
               </div>
@@ -475,7 +493,7 @@ function DeckBlock({
                 <h5>Flex / tech</h5>
                 <ul>
                   {deck.flex.map((card) => (
-                    <li key={card}>{card}</li>
+                    <li key={card}>{deckCardLabel(card)}</li>
                   ))}
                 </ul>
               </div>

@@ -1,4 +1,5 @@
 import type { GuideSection } from "../types";
+import { banlist2020Source } from "./banlist-2020";
 
 export const ygoTipsSection: GuideSection = {
   id: "ygo-tips",
@@ -197,6 +198,13 @@ export const ygoBuildsSection: GuideSection = {
       body: "Do not treat any row below as an exact recipe. Keep the Main Deck legal and near 40 cards, include enough monsters and support to perform the intended summons, and add interaction before extra bosses. The game uses a fixed in-game banlist rather than a live TCG/OCG list, so confirm every card’s legality in your installation. Pack contents are random, and the references disagree on whether a normal pack has eight or ten cards; Grandpa Muto is 200 DP and normal packs are 400 DP.",
     },
     {
+      type: "callout",
+      tone: "info",
+      title: "April 2020 online-play legality",
+      body:
+        "These shells follow the April 2020 Advanced Format list. Use 1× Monster Reborn and 1× Raigeki where listed, and no more than 3 copies of an Unlimited card. Pot of Greed, Graceful Charity, Harpie’s Feather Duster, and other Forbidden cards are not legal in online decks even if they appear in packs or PvE. Check the in-game legality indicator before saving a list.",
+    },
+    {
       type: "table",
       title: "1. Early Demise OTK — core / role",
       columns: ["Slot", "Core / role"],
@@ -268,7 +276,7 @@ export const ygoBuildsSection: GuideSection = {
         ],
         [
           "Consistency",
-          "Use real search or draw support already owned, such as Pot of Greed from Bakura or Monster Reborn from Yugi, instead of adding more copies of monsters that cannot be Summoned.",
+          "Use real search or draw support already owned, such as Pot of Duality or Pot of Desires, instead of adding more copies of monsters that cannot be Summoned.",
         ],
         [
           "Interaction",
@@ -373,6 +381,10 @@ export const ygoBuildsSection: GuideSection = {
       type: "links",
       title: "Deck-building references",
       items: [
+        {
+          label: `Legality baseline — ${banlist2020Source.label}`,
+          url: banlist2020Source.url,
+        },
         {
           label: "Gamepretty — Early Demise deck and acquisition route",
           url: "https://gamepretty.com/yu-gi-oh-legacy-of-the-duelist-link-evolution-beginners-deck-guide/",
