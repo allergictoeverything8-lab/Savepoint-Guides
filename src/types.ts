@@ -28,6 +28,20 @@ export interface SideQuestWalkthrough {
 
 export type TreasurePriority = "now" | "on-the-way" | "later";
 
+export interface DeckBuild {
+  name: string;
+  archetype: string;
+  era: string;
+  style: string;
+  power: "meta" | "strong" | "fun";
+  difficulty: "easy" | "medium" | "hard";
+  summary: string;
+  core: string[];
+  flex: string[];
+  plan: string[];
+  source: string;
+}
+
 export interface TreasurePickup {
   name: string;
   location: string;
@@ -113,6 +127,13 @@ export type GuideBlock =
       steps: string[];
       payoff: string[];
       returnWhen: string;
+    }
+  | {
+      type: "deck";
+      id: string;
+      title: string;
+      summary?: string;
+      builds: DeckBuild[];
     }
   | {
       type: "treasure";

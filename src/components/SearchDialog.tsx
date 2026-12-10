@@ -102,6 +102,32 @@ function buildSearchEntries(): SearchEntry[] {
               block.returnWhen,
             ].join(" "),
           });
+        } else if (block.type === "deck") {
+          for (const [index, deck] of block.builds.entries()) {
+            entries.push({
+              id: `deck-${game.id}-${block.id}-${index}`,
+              gameId: game.id,
+              sectionId: section.id,
+              title: `${deck.name} deck`,
+              subtitle: `${game.shortTitle} · ${section.navLabel} · ${deck.style} · ${
+                deck.power === "meta"
+                  ? "Meta pick"
+                  : deck.power === "strong"
+                    ? "Strong rogue"
+                    : "Fun rogue"
+              }`,
+              kind: "section",
+              keywords: [
+                deck.archetype,
+                deck.era,
+                deck.summary,
+                ...deck.core,
+                ...deck.flex,
+                ...deck.plan,
+                deck.source,
+              ].join(" "),
+            });
+          }
         } else if (block.type === "treasure") {
           for (const [index, pickup] of block.pickups.entries()) {
             entries.push({

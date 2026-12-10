@@ -300,12 +300,15 @@ export function GuidePage() {
                 block,
               ): block is Extract<
                 GuideBlock,
-                { type: "quest" | "detour" | "itinerary" | "treasure" }
+                {
+                  type: "quest" | "detour" | "itinerary" | "treasure" | "deck";
+                }
               > =>
                 block.type === "quest" ||
                 block.type === "detour" ||
                 block.type === "itinerary" ||
-                block.type === "treasure",
+                block.type === "treasure" ||
+                block.type === "deck",
             );
             if (topics.length < 2) return null;
             return (
@@ -320,7 +323,9 @@ export function GuidePage() {
                           ? `detour-${topic.id}`
                           : topic.type === "treasure"
                             ? `treasure-${topic.id}`
-                            : `itinerary-${topic.id}`;
+                            : topic.type === "deck"
+                              ? `deck-${topic.id}`
+                              : `itinerary-${topic.id}`;
                     return (
                       <button
                         type="button"

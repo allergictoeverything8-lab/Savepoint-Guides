@@ -412,6 +412,92 @@ function SideQuestCard({ sideQuest }: { sideQuest: SideQuestWalkthrough }) {
   );
 }
 
+function DeckBlock({
+  block,
+}: {
+  block: Extract<GuideBlock, { type: "deck" }>;
+}) {
+  const powerLabel = {
+    meta: "Meta pick",
+    strong: "Strong rogue",
+    fun: "Fun rogue",
+  };
+  const difficultyLabel = {
+    easy: "Easy",
+    medium: "Medium",
+    hard: "Hard",
+  };
+
+  return (
+    <section className="deck-block" id={`deck-${block.id}`}>
+      <header className="deck-block__header">
+        <span className="deck-block__eyebrow">
+          <ScrollText size={13} />
+          Deck build appendix
+        </span>
+        <h3>{block.title}</h3>
+        {block.summary && <p>{block.summary}</p>}
+      </header>
+      <div className="deck-builds">
+        {block.builds.map((deck) => (
+          <article className="deck-build" key={deck.name}>
+            <header className="deck-build__header">
+              <div className="deck-build__badges">
+                <span className={`deck-power deck-power--${deck.power}`}>
+                  {powerLabel[deck.power]}
+                </span>
+                <span className="deck-build__badge">
+                  {difficultyLabel[deck.difficulty]}
+                </span>
+                <span className="deck-build__badge">{deck.era}</span>
+                <span className="deck-build__badge">{deck.style}</span>
+              </div>
+              <h4>{deck.name}</h4>
+              <p>{deck.summary}</p>
+            </header>
+            <p className="deck-build__source">
+              <ScrollText size={14} />
+              <span>
+                <strong>Primary card source</strong>
+                {deck.source}
+              </span>
+            </p>
+            <div className="deck-build__lists">
+              <div>
+                <h5>Core engine</h5>
+                <ul>
+                  {deck.core.map((card) => (
+                    <li key={card}>{card}</li>
+                  ))}
+                </ul>
+              </div>
+              <div>
+                <h5>Flex / tech</h5>
+                <ul>
+                  {deck.flex.map((card) => (
+                    <li key={card}>{card}</li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+            <div className="deck-build__plan">
+              <h5>How it plays</h5>
+              <ol>
+                {deck.plan.map((step, index) => (
+                  <li key={`${deck.name}-${index}`}>
+                    <span>{index + 1}</span>
+                    <p>{step}</p>
+                  </li>
+                ))}
+              </ol>
+            </div>
+          </article>
+        ))}
+      </div>
+    </section>
+  );
+}
+
 function TreasureBlock({
   block,
 }: {
@@ -773,6 +859,8 @@ export function GuideBlocks({
             return <FaqBlock block={block} key={key} />;
           case "detour":
             return <DetourBlock block={block} key={key} />;
+          case "deck":
+            return <DeckBlock block={block} key={key} />;
           case "treasure":
             return <TreasureBlock block={block} key={key} />;
           case "itinerary":
