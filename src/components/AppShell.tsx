@@ -13,27 +13,29 @@ import {
   Outlet,
   useLocation,
 } from "react-router-dom";
-import { games, getGame } from "../data/games";
+import { games } from "../data/games";
 import { getGuideItemIds, percentage } from "../guide-utils";
 import { useProgress } from "../progress";
 import { SearchDialog } from "./SearchDialog";
 
-const CURRENT_GAME_ID = "dragons-dogma-2";
+import { readingPosition, rememberChapter } from "../reading-position";
 
 export function AppShell() {
   const [searchOpen, setSearchOpen] = useState(false);
   const location = useLocation();
   const { countCompleted } = useProgress();
-  const currentGame = getGame(CURRENT_GAME_ID);
+  const position = readingPosition(location.pathname);
+  const currentGame = position?.game;
   const currentItemIds = currentGame?.guide
     ? getGuideItemIds(currentGame.guide)
     : [];
-  const currentCompleted = countCompleted(CURRENT_GAME_ID, currentItemIds);
+  const currentCompleted = countCompleted(currentGame?.id ?? "", currentItemIds);
   const currentPercent = percentage(currentCompleted, currentItemIds.length);
 
   useEffect(() => {
     setSearchOpen(false);
-  }, [location.pathname]);
+    if (position && location.pathname === position.path) rememberChapter(position.path);
+  }, [location.pathname, position?.path]);
 
   useEffect(() => {
     const handleShortcut = (event: KeyboardEvent) => {
@@ -69,9 +71,9 @@ export function AppShell() {
             <Library size={18} />
             <span>Library</span>
           </NavLink>
-          {currentGame?.guide && (
+          {position && (
             <NavLink
-              to={`/game/${currentGame.id}/${currentGame.guide.sections[0].id}`}
+              to={position.path}
               className={({ isActive }) =>
                 `nav-link ${isActive ? "is-active" : ""}`
               }
@@ -154,9 +156,9 @@ export function AppShell() {
           <Search size={20} />
           <span>Search</span>
         </button>
-        {currentGame?.guide && (
+        {position && (
           <NavLink
-            to={`/game/${currentGame.id}/${currentGame.guide.sections[0].id}`}
+            to={position.path}
             className={({ isActive }) => (isActive ? "is-active" : "")}
           >
             <BookOpen size={20} />

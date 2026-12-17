@@ -23,7 +23,6 @@ import { getSectionChecklists, percentage } from "../guide-utils";
 import { useProgress } from "../progress";
 import type { GuideSection, SideQuestWalkthrough } from "../types";
 import { classifyQuest, questTypeLabel } from "../quest-classification";
-import { getBanStatus2020 } from "../data/banlist-2020";
 import { getCardDuelAcquisition } from "../data/yugioh-duel-sources";
 import { getDeckRecipe } from "../data/yugioh-deck-recipes";
 
@@ -249,7 +248,7 @@ function QuestBlock({
           {block.timed && (
             <span className="timed-badge">
               <Hourglass size={11} />
-              Hourglass / timed
+              Time-sensitive
             </span>
           )}
         </div>
@@ -335,7 +334,7 @@ function SideQuestCard({ sideQuest }: { sideQuest: SideQuestWalkthrough }) {
           {sideQuest.timed && (
             <span className="timed-badge">
               <Hourglass size={11} />
-              Hourglass / timed
+              Time-sensitive
             </span>
           )}
           <span className="sidequest-walkthrough__eyebrow">
@@ -416,12 +415,7 @@ function SideQuestCard({ sideQuest }: { sideQuest: SideQuestWalkthrough }) {
 }
 
 function deckCardLabel(card: string, copies?: number): string {
-  const status = getBanStatus2020(card);
-  const prefix = copies ?? (status === "limited" ? 1 : status === "semi-limited" ? 2 : 3);
-  if (status === "forbidden") return `0× ${card} (Forbidden)`;
-  if (status === "limited") return `${prefix}× ${card} (Limited)`;
-  if (status === "semi-limited") return `${prefix}× ${card} (Semi-Limited)`;
-  return copies === undefined ? `Up to 3× ${card}` : `${prefix}× ${card}`;
+  return copies === undefined ? card : `${copies}× ${card}`;
 }
 
 function DeckCardListItem({
@@ -536,9 +530,9 @@ function DeckBlock({
             </p>
             {deck.legalityNote && (
               <p className="deck-build__legality">
-                <Check size={14} />
+                <Info size={14} />
                 <span>
-                  <strong>2020 online-play legality</strong>
+                  <strong>Format note</strong>
                   {deck.legalityNote}
                 </span>
               </p>
@@ -547,7 +541,7 @@ function DeckBlock({
               <div className="deck-recipe">
                 <div className="deck-recipe__header">
                   <h5>Main Deck · 40 cards</h5>
-                  <span>Exact recipe · April 2020 legal</span>
+                  <span>Suggested counts · check in-game limits</span>
                 </div>
                 {(
                   [
@@ -741,7 +735,7 @@ function ItineraryBlock({
               <div>
                 <div className="quest-type-stack">
                   <span className="quest-type quest-type--main">
-                    Main / story — do first
+                    Suggested route
                   </span>
                   {stage.timed?.map((timedQuest) => (
                     <span className="timed-badge" key={timedQuest}>
@@ -814,6 +808,9 @@ function ItineraryBlock({
                   {stage.sideQuests.map((sideQuest) => (
                     <li key={`${stage.story}-${sideQuest.name}`}>
                       <strong>{sideQuest.name}</strong>
+                      {sideQuest.timed && (
+                        <span className="timed-badge"><Hourglass size={11} /> Time-sensitive</span>
+                      )}
                       <span>{sideQuest.reward ?? sideQuest.finish}</span>
                     </li>
                   ))}

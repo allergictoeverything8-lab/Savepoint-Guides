@@ -912,19 +912,19 @@ const gtaIntegratedBase: GuideSection[] = [
               {
                 name: "Randy: Randy’s Wish List",
                 start: "Chapter 3, after Clonin’ Keys, Makin’ Gs unlocks the Key Cloner; track vehicles under Map → Robberies → Randy’s Wish List.",
-                finish: "Deliver the 22-model export list over time; the final Mamba and Thrax jobs lead into Chapter 4.",
+                finish: "Track outstanding models in the in-game Wish List. Story deliveries and follow-up jobs are counted differently across guides.",
                 reward: "Per-car cash plus condition bonuses; later unlocks Advanced Tracker registration",
                 steps: [
-                  "Open Randy’s Wish List and choose a marked model; his tips spawn one requested car at a time, but valid cars found elsewhere also count.",
+                  "Use the in-game list and Randy’s current intel. A dealership or driveway is a place to check, not a guaranteed spawn.",
                   "Use the Key Cloner on the requested high-end vehicle and check WAiNK for an Advanced Tracker before driving off.",
                   "For the Pegassi Vitello, use the mansion garage on Waning Sands’ southeast tip; for the Infernus, enter the Crosstown police-lockup stairwell with 5270 and take it from floor 7.",
                   "For easy dealership stock, check Bayside’s dealership west of Dynamix Fitness for the Windsor Drop, Paragon, Jubilee, Itali RSX, and Dubsta.",
                   "For Southside showroom cars, check the three hexagonal buildings for the Toros, Growler, and Banshee; use the Vespucci/Casanova island driveways for the Tempesta, Furia, and Baller ST-D.",
                   "Deliver Advanced Tracker cars quickly, repair damage at the gas station directly north of Randy’s showroom, and collect the condition bonus.",
-                  "After roughly five deliveries in Chapter 4, take Randy’s Coquette D10 and Dale Mamba calls; finish the remaining list before Mansion Thrax.",
+                  "After several deliveries, keep advancing the story and answer Randy’s calls. For Advanced Tracker registration, prioritize ¡Dale Mamba! and wait for the follow-up call.",
                 ],
                 tips: [
-                  "The Banshee delivery also unlocks Capitol Offense. Randy’s 22-car list includes late jobs, so the open-world cars alone do not finish the mission.",
+                  "You can unlock Advanced Tracker registration before finishing every delivery. Watch for the call confirming access at Pay ’n’ Spray.",
                 ],
               },
               {
@@ -1337,7 +1337,7 @@ const gtaIntegratedBase: GuideSection[] = [
               },
               {
                 name: "Randy: ¡Dale Mamba!",
-                start: "Chapter 4, after roughly five Wish List deliveries, at Leaf Links.",
+                start: "Watch for Randy’s call after several Wish List deliveries. If it has not arrived, progress the story into Chapter 4 and recheck your phone.",
                 finish: "Find the mansion key, steal the Declasse Mamba GT, and deliver it.",
                 reward: "$12,110 plus condition bonus; later unlocks Advanced Tracker registration",
                 steps: [
@@ -1345,7 +1345,7 @@ const gtaIntegratedBase: GuideSection[] = [
                   "Enter the mansion at the south end, avoiding or knocking out security.",
                   "Take the key from the red tray behind the living-room couch; the owner can be ignored or subdued.",
                   "Use the key on the Mamba in the driveway and drive it to Leonida Auto World.",
-                  "Watch for Randy’s follow-up call, which unlocks registration/sale of Advanced Tracker vehicles.",
+                  "Wait for Randy’s follow-up call, then check Advanced Tracker registration at Pay ’n’ Spray.",
                 ],
               },
               {
@@ -1747,6 +1747,14 @@ const gtaIntegratedBase: GuideSection[] = [
         type: "links",
         title: "Integrated-route references",
         items: [
+          {
+            label: "PowerPyx · Advanced Tracker registration and Randy’s call",
+            url: "https://www.powerpyx.com/gta-6-how-to-register-advanced-tracker-cars",
+          },
+          {
+            label: "IGN · Wish List car locations and intel",
+            url: "https://www.youtube.com/watch?v=N9lKYTUa9rg",
+          },
           {
             label: "GTABase — Mission index",
             url: "https://www.gtabase.com/gta-6/missions/",

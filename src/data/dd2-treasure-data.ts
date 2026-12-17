@@ -9,57 +9,54 @@ import type { TreasurePickup } from "../types";
 export const dd2TreasuresByStage: TreasurePickup[][] = [
   [
     {
-      name: "Golden Trove Beetle — Borderwatch fork",
+      name: "Golden Trove Beetle — east of Melve",
       location:
-        "West of Borderwatch Outpost: reach the campsite and bridge, then follow the road north to the fork guarded by goblins.",
+        "On the road east of Melve, just after the river crossing.",
       timing:
-        "During the first Borderwatch/Melve trip. This is a short, safe detour; do it now rather than making a dedicated trip later.",
+        "As you travel with Gregor toward Vernworth during In Dragon’s Wake.",
       payoff:
-        "Use the beetle from the inventory for a permanent carry-capacity increase for the Arisen and main pawn. Extra capacity helps preserve a light equip load.",
-      priority: "now",
+        "Consume it to gain 0.15 kg of carrying capacity for the Arisen and main pawn.",
+      priority: "on-the-way",
       steps: [
-        "Leave Borderwatch through the western exit and follow the road to the campsite and bridge.",
-        "At the bridge area, turn north toward the indicated fork instead of continuing toward Melve.",
-        "Defeat or avoid the goblin group guarding the fork.",
-        "Search the ground and fallen-tree area for the orange-brown beetle, then pick it up.",
-        "Open the inventory and use the beetle immediately; do not sell it as ordinary loot.",
+        "Follow Gregor out of Melve and cross the river.",
+        "Look for a fallen tree on your left and pick up the beetle beside it.",
+        "Select the beetle in your inventory and use it.",
       ],
       tips: [
         "Golden Trove Beetles glow at night. A knowledgeable support pawn may also point one out with an exclamation mark.",
       ],
     },
     {
-      name: "Howling Blizzard grimoire — Waterfall Cave",
+      name: "Howling Blizzard and Nation’s Death Knell — Waterfall Cave",
       location:
         "Waterfall Cave, east of Borderwatch/Melve. The blue-lit grimoire chest is on the second floor in the alchemy area.",
       timing:
-        "Come back when Spellbound is active and the party can handle a Lich. Do not treat the deeper Gorechimera as part of this pickup.",
+        "Return while collecting books for Spellbound. Be ready for a Wight when you open the chest.",
       payoff:
-        "A genuine grimoire for Trysha’s Spellbound, preserving the route to Meteoron and Celestial Paean without relying on a forgery.",
+        "Two genuine books in one chest. Save originals for Trysha’s Spellbound. Myrddin accepts forgeries for The Sorcerer’s Appraisal.",
       priority: "later",
       steps: [
         "Enter Waterfall Cave from either the north-of-Borderwatch or east-of-Borderwatch approach.",
         "Work through the Saurian passages and climb to the second floor.",
         "Prepare healing and a burst/stagger answer before touching the conspicuously glowing chest in the alchemy room.",
-        "Open the chest to obtain Howling Blizzard and defeat the Lich that appears if you want the room’s remaining loot.",
-        "Return the genuine book to Trysha when completing Spellbound; do not hand it to Myrddin by mistake.",
+        "Open the chest for both books. You keep them even if you retreat from the Wight.",
+        "Make any copies you need at Ibrahim’s Scrap Store before handing in the originals.",
       ],
       tips: [
-        "The Gorechimera deeper in the cave is a separate, harder encounter. It is not required for the grimoire.",
+        "Skip the separate Chimera or Gorechimera encounter if you only want the books.",
       ],
     },
     {
       name: "Melve Portcrystal",
       location:
-        "Near the stables beside Ulrika’s house in Melve, in current versions with the expanded fixed-Portcrystal set.",
+        "In Melve on versions with the June 2026 update. Start your search near Ulrika’s house.",
       timing:
         "Activate it the first time you are in Melve; it is free and on the story route.",
       payoff:
         "A permanent fast-travel point for Readvent of Calamity, the Melve/Harve quest chain, and later crafting trips.",
       priority: "on-the-way",
       steps: [
-        "Enter Melve and go to Ulrika’s house near the stables.",
-        "Find the fixed Portcrystal beside the stable area.",
+        "Look for the fixed crystal while visiting Ulrika’s neighborhood.",
         "Interact with it once to activate it on the map.",
         "Use it as the return point when the story sends you back to Melve for the dragon.",
       ],
@@ -69,7 +66,7 @@ export const dd2TreasuresByStage: TreasurePickup[][] = [
     {
       name: "Trevo Mine: Two-Hander and Grievous Horns",
       location:
-        "Trevo Mine, west/northwest of Vernworth. The greatsword is on the right-hand branch; the archistaff is in the northern/left bridge chamber.",
+        "Trevo Mine, west of Vernworth. Take the right branch for the greatsword and look below the bridges for the archistaff.",
       timing:
         "Immediately after Seat of the Sovran opens the Vocation Guild, before the longer Brant investigations.",
       payoff:
@@ -79,9 +76,9 @@ export const dd2TreasuresByStage: TreasurePickup[][] = [
         "Start Vocation Frustration with Klaus in Vernworth’s Vocation Guild and confirm Trevo Mine with Roderick.",
         "Enter the mine and clear the goblin encounters along the main route.",
         "Take the right-hand branch and open the chest containing the Two-Hander greatsword.",
-        "Cross the bridge route into the northern/left chamber and open the Grievous Horns archistaff chest.",
+        "Take the door left of the greatsword chest. Descend to the floor of the bridge chamber, then follow the dark eastern passage to the chest with Grievous Horns.",
         "Rescue the soldiers for Monster Culling and clear the useful side passages before leaving.",
-        "Return both quest weapons to Klaus; do not sell or dismantle them before turn-in.",
+        "Return both weapons to Klaus. Keep them in your inventory until you speak to him.",
       ],
       tips: [
         "Unlocking the vocations does not require buying every skill immediately. Fund the active build first.",
@@ -90,7 +87,7 @@ export const dd2TreasuresByStage: TreasurePickup[][] = [
     {
       name: "Forgotten Tunnel: Myfyr and Ring of Awareness",
       location:
-        "Northwest of Vernworth and south of Sacred Arbor. At the three-way split on the southwest Sacred Arbor path, find the tunnel’s 1F dead-end chest.",
+        "In Forgotten Tunnel southwest of Sacred Arbor, near the ogre.",
       timing:
         "Worth a dedicated trip for an Archer or Archer main pawn. Otherwise fold it into the Gift of the Bow/A Trial of Archery trip toward Sacred Arbor.",
       payoff:
@@ -99,8 +96,8 @@ export const dd2TreasuresByStage: TreasurePickup[][] = [
       steps: [
         "Travel northwest from Vernworth toward Sacred Arbor, or southwest from Sacred Arbor to the three-way split.",
         "Enter Forgotten Tunnel and work through its first level rather than only following the main exit.",
-        "Search the dead-end branches on 1F until you find the black-and-gold treasure chest.",
-        "Open it for Myfyr, then check the other chests and fixed pickups, including the Ring of Awareness.",
+        "Look for the chest near the ogre for Myfyr.",
+        "Climb the rocks to the separate chest containing the Ring of Awareness.",
         "Equip Myfyr if you use a bow and continue toward Sacred Arbor instead of backtracking immediately.",
       ],
       tips: [
@@ -110,37 +107,38 @@ export const dd2TreasuresByStage: TreasurePickup[][] = [
     {
       name: "Vernworth Castle: Marcher disguise and courtly clothes",
       location:
-        "Vernworth Castle. Enter discreetly through the exterior kitchen-side route, or buy the inexpensive Marcher set from Philbert’s Sundries and use it as a disguise.",
+        "Vernworth Castle guardroom and the second-floor Guest Chambers.",
       timing:
         "Before The Stolen Throne, other masquerade objectives, or Myrddin’s Sorcerer’s Appraisal. Do it once rather than sneaking back for each item.",
       payoff:
-        "A cheap disguise for restricted-castle exploration, free/cheap armor, and the courtly tunic and breeches needed for noble-only interactions.",
+        "Two free outfits. Use the Marcher gear for infiltration and the courtly clothes for noble audiences.",
       priority: "now",
       steps: [
-        "Buy the Marcher disguise pieces from Philbert’s Sundries if you want the low-risk route.",
-        "Equip the full Marcher set and enter the castle through the kitchen-side exterior door to avoid unnecessary guard contact.",
+        "During Disa’s Plot, follow the guard to the castle guardroom. Loot the Marcher set from the chest.",
+        "Equip all three pieces and avoid drawing attention from guards.",
         "Search the Guest Chambers on 2F for the courtly tunic and breeches.",
         "Loot the other nearby chests while disguised, then leave the restricted area before causing trouble.",
-        "Keep the courtly set in storage and equip it for masquerades and Myrddin.",
+        "Wear the courtly outfit to see Myrddin. For the masquerade, also equip the Eventide Mask from Brant.",
       ],
       tips: [
         "The locked castle vault is a separate objective. Its Makeshift Vault Key comes from the Ancient Battleground.",
       ],
     },
     {
-      name: "Vernworth Portcrystal",
+      name: "Vernworth Portcrystal and Eternal Ferrystone",
       location:
         "Outside the building that houses the Grand Riftstone of Vermund in Vernworth.",
       timing:
         "Activate it on your first visit to Vernworth; it costs nothing and saves repeated oxcart fares.",
       payoff:
-        "A permanent central-Vermund fast-travel hub for vocation changes, quest turn-ins, and return trips from the field.",
+        "On the June 2026 update or later, Brant gives you a reusable Eternal Ferrystone during Seat of the Sovran. Monster Culling adds a portable Portcrystal you can place at a remote destination.",
       priority: "on-the-way",
       steps: [
         "Find the Grand Riftstone of Vermund building.",
         "Go outside and locate the fixed Portcrystal near the building.",
         "Interact with it to activate the map point.",
-        "Use it as the default return point after field pickups and escort quests.",
+        "Check your inventory after speaking to Brant during Seat of the Sovran. Use the Eternal Ferrystone outside to return to activated destinations.",
+        "After completing Monster Culling, save the portable crystal for a remote stop such as the Sphinx’s shrine. If you completed either quest before updating, check your inventory for its reward.",
       ],
     },
   ],
@@ -184,7 +182,7 @@ export const dd2TreasuresByStage: TreasurePickup[][] = [
     {
       name: "Mystic Spearhand unlock — Sigurd after the dragon",
       location:
-        "Melve immediately after Readvent of Calamity; Sigurd is also available later at Dragonsbreath Tower.",
+        "Melve during Readvent of Calamity, just after the dragon fight. If you miss Sigurd, check the Coastal Hut on Harve’s eastern edge or Dragonsbreath Tower later.",
       timing:
         "Speak to Sigurd as soon as the Melve dragon retreats. Do not leave town assuming the unlock will wait in the quest log.",
       payoff:
@@ -206,21 +204,21 @@ export const dd2TreasuresByStage: TreasurePickup[][] = [
     {
       name: "Ancient Battleground: Makeshift Vault Key and Nation’s Death Knell",
       location:
-        "Northeast of Checkpoint Rest Town. The Makeshift Vault Key is in the fortress’s final-room chest; Nation’s Death Knell is in a second-floor room near the upward stairs.",
+        "In the bell room at the Ancient Battleground, northeast of Checkpoint Rest Town.",
       timing:
         "Combine this with Tolled to Rest and Oskar’s bell escort, before A New Godsway. The vault key is worth the trip even if you are not doing Spellbound immediately.",
       payoff:
-        "The key opens Vernworth Castle Vault’s large loot cache; Nation’s Death Knell is a genuine Spellbound grimoire. Oskar’s own key supports the local quest route.",
+        "The Makeshift Vault Key opens Vernworth Castle’s vault. Oskar’s Ancient Battleground Key opens a nearby room with Infernal Edge, a fire duospear. The bell room has a second copy of Nation’s Death Knell.",
       priority: "now",
       steps: [
         "Travel northeast from Checkpoint Rest Town to the Ancient Battleground and meet Oskar near the approach.",
         "Escort Oskar through the fortress to the cenotaph and let him complete the bell rite.",
-        "Open the final-room chest and take the Makeshift Vault Key.",
-        "Search the second-floor room near the upward stairs for Nation’s Death Knell after the rite.",
-        "Take the Makeshift Vault Key to the locked Vernworth Castle Vault and loot its chests.",
+        "After the rite, pick up Nation’s Death Knell and open the chest in the same room for the Makeshift Vault Key.",
+        "Use the Ancient Battleground Key from Oskar on the nearby locked door down the hall to loot Infernal Edge.",
+        "Keep the Makeshift Vault Key for the guarded castle vault in Vernworth. Wait for a clear path before entering.",
       ],
       tips: [
-        "Do not rush the grimoire before Oskar finishes the rite; the existing quest guidance treats that as the safe order.",
+        "Leave the book in place until Oskar rings the bell. If you also looted Waterfall Cave, you can give one genuine copy to each grimoire quest.",
       ],
     },
     {
@@ -245,36 +243,36 @@ export const dd2TreasuresByStage: TreasurePickup[][] = [
     {
       name: "Checkpoint Rest Town Portcrystal",
       location:
-        "In the center of Checkpoint Rest Town, south of the inn and close to the Riftstone.",
+        "In Checkpoint Rest Town on versions with the June 2026 update. Start near the inn and Riftstone.",
       timing:
-        "Activate it on arrival, before starting Prey for the Pack or any other timed local rescue.",
+        "Activate it on arrival if possible. Approaching Morris’s Apothecary can automatically start the timed rescue Prey for the Pack.",
       payoff:
         "A safe western-Vermund return point for grimoire, orb, and border-related errands, with a quick escape after the timed quest.",
       priority: "on-the-way",
       steps: [
         "Enter Checkpoint Rest Town and find the inn and Riftstone in the center.",
-        "Locate the fixed Portcrystal just south of the inn.",
-        "Activate it before accepting Prey for the Pack.",
+        "Look for the fixed Portcrystal and interact with it to register the destination.",
+        "If Prey for the Pack has started, rescue Rodge first. Leave shopping and other detours until he is safe.",
         "Use it to leave and return without repeating the long western road.",
       ],
     },
     {
-      name: "Beastren Mask — safe Battahl border route",
+      name: "Beastren Mask — check your permit first",
       location:
         "Ibrahim’s Scrap Store in Checkpoint Rest Town; the mask costs 8,700 gold.",
       timing:
-        "Before crossing into Battahl if you do not want to use the residence-permit or other border routes.",
+        "After Feast of Deception, check the exact name of Brant’s permit before buying a disguise.",
       payoff:
-        "A straightforward disguise route into Battahl, letting you start the region’s quests and equipment upgrades sooner.",
-      priority: "now",
+        "A human Arisen needs the mask with the Beastren Border Entry Permit. A Beastren Arisen or anyone with the unrestricted Border Entry Permit can save 8,700 gold.",
+      priority: "on-the-way",
       steps: [
-        "Enter Ibrahim’s Scrap Store in Checkpoint Rest Town.",
-        "Buy the Beastren Mask for 8,700 gold.",
-        "Equip the mask before speaking to the border guard.",
+        "Carry your permit to the checkpoint. The mask alone cannot get you through.",
+        "If you are human and your permit says Beastren, buy and equip the mask from Ibrahim.",
+        "Show the permit to the guard.",
         "Cross into Battahl and remove it when the disguise is no longer needed.",
       ],
       tips: [
-        "This is an alternative to other border methods, not an extra mandatory purchase if the story already gave you a route.",
+        "If Brant takes Bermudo into custody during The Arisen’s Shadow, the unrestricted permit saves a human Arisen the mask purchase. Menella’s later Battahl Residence Permit also works without a disguise.",
       ],
     },
   ],
@@ -300,38 +298,19 @@ export const dd2TreasuresByStage: TreasurePickup[][] = [
       location:
         "Southwest of Bakbattahl. The ruins contain the Glimmercoal deposits needed by Sara’s forge quest.",
       timing:
-        "During Dulled Steel, Cold Forge. Bring a pickaxe and mine before returning to Brokkr’s Smithy.",
+        "During Dulled Steel, Cold Forge, after Sara asks for fuel.",
       payoff:
-        "At least 15 Glimmercoal advances the Regalia Sword repair and unlocks Dwarven enhancement services—a real equipment power spike.",
+        "Gather 15 Glimmercoal to start the sword repair. Finish Sara’s follow-up quest to access her Dwarven enhancements.",
       priority: "now",
       steps: [
-        "Bring a pickaxe and travel southwest from Bakbattahl to Digger’s Ruins.",
-        "Mine Glimmercoal deposits until you have at least 15, plus any extra you want for enhancement work.",
-        "Return to Brokkr’s Smithy and deliver the Glimmercoal for Sara’s work.",
-        "Advance Steeled Resolve, Blazing Forge: clear Mountain Base Cave and escort Sara back before the hammer cools.",
+        "Go southwest from Bakbattahl to Digger’s Ruins. Turn off your lantern and look ahead for green glints in the dark.",
+        "Collect at least 15 pieces of Glimmercoal. The similar-looking Glymercole does not count.",
+        "Return to Brokkr’s Smithy with the sword in your inventory. Give Sara the Glimmercoal, then entrust her with the sword.",
+        "Follow Steeled Resolve, Blazing Forge through Mountain Base Cave and return the restored sword to Roman.",
         "Use the unlocked Dwarven enhancements on the weapon you actually field.",
       ],
       tips: [
         "Do not leave with only the ore and forget the service unlock; the escort is the other half of the power gain.",
-      ],
-    },
-    {
-      name: "Guerco Cavern: Vanguarder’s Greaves",
-      location:
-        "Guerco Cavern, entered during Tensions on the Highroad after the rendezvous north/northeast of Checkpoint Rest Town.",
-      timing:
-        "Loot it while doing the escort quest; the story already takes you through the cavern.",
-      payoff:
-        "A free heavy leg-armor upgrade without a separate dungeon run.",
-      priority: "on-the-way",
-      steps: [
-        "Complete the highroad escort and follow Raghnall/Augustin into Guerco Cavern.",
-        "After dropping through the floor and reuniting with the quest route, search the cavern’s chest branches.",
-        "Open the chest containing Vanguarder’s Greaves.",
-        "Camp and leave through the opposite exit as the quest directs.",
-      ],
-      tips: [
-        "This is free value on an existing route, not a reason to rush Tensions on the Highroad before you are ready.",
       ],
     },
     {
@@ -351,7 +330,7 @@ export const dd2TreasuresByStage: TreasurePickup[][] = [
         "Check the enhanced item’s weight and strength, then adjust the equip load if it drops a category.",
       ],
       tips: [
-        "IGN documents 15 Wyrmslife for a weapon’s rank-four Wyrmfire. Other equipment costs can differ; keep the story reserve untouched.",
+        "Budget 30 crystals for one 15-crystal weapon enhancement plus the 15-crystal story hand-in. Check the displayed price for armor.",
       ],
     },
   ],
@@ -359,7 +338,7 @@ export const dd2TreasuresByStage: TreasurePickup[][] = [
     {
       name: "Volcanic Island Camp Portcrystal",
       location:
-        "Just south of the camp’s northern entrance, between two ballistas.",
+        "In Volcanic Island Camp on versions with the June 2026 update. Start near the northern entrance.",
       timing:
         "Activate it on first arrival at Agamen Volcanic Island, before the forge and vocation errands.",
       payoff:
@@ -367,9 +346,8 @@ export const dd2TreasuresByStage: TreasurePickup[][] = [
       priority: "on-the-way",
       steps: [
         "Reach Agamen Volcanic Island through the story route or Drabnir’s Grotto.",
-        "Enter Volcanic Island Camp from the north.",
-        "Find the Portcrystal just south of the entrance between the two ballistas.",
-        "Activate it before starting the local escort and forge quests.",
+        "Look for the fixed Portcrystal as you enter camp and activate it.",
+        "Check that you can select the camp on the map before leaving for Mountain Base Cave.",
       ],
     },
     {
@@ -377,19 +355,19 @@ export const dd2TreasuresByStage: TreasurePickup[][] = [
       location:
         "Mountain Base Cave on Agamen Volcanic Island, reached during Steeled Resolve, Blazing Forge.",
       timing:
-        "Loot the route while completing Sara’s escort. Do not make a separate trip before the forge quest unless you specifically need one of these weapons.",
+        "Loot on the way in during Steeled Resolve, Blazing Forge, before talking to Sara at the forge.",
       payoff:
-        "Free weapon choices plus a Ferrystone, Wakestone Shard, materials, and the Dwarven-enhancement quest progress.",
+        "Cinderspine is a Warrior’s hammer and Molten Fury is a Fighter’s mace. Winter’s Path is a consumable grimoire.",
       priority: "on-the-way",
       steps: [
-        "Start Steeled Resolve, Blazing Forge and follow the objective southeast to Mountain Base Cave.",
-        "Clear the cave route and open the side/fixed chests for Cinderspine, Molten Fury, and Winter’s Path.",
-        "Pick up the Ferrystone, Wakestone Shard, and enhancement materials along the way.",
-        "Find Sara and escort her back to the forge before the Blazehammer cools.",
-        "Return to Roman with the restored Regalia Sword and use Sara’s unlocked enhancements.",
+        "Check on Sara at Brokkr’s Smithy. After Brokkr says she has left for the island, head to Mountain Base Cave.",
+        "Clear enemies along your return path as you go. Search the upper ledge for Cinderspine and the chest near the forge for Molten Fury.",
+        "Pick up Winter’s Path if convenient. Leave remaining loot for a return visit if the escort has started.",
+        "Talk to Sara at the forge and escort her to the cave entrance before the hammer cools.",
+        "Meet her back at Brokkr’s Smithy in Bakbattahl, collect the restored sword and deliver it to Roman in Vernworth.",
       ],
       tips: [
-        "The escort timer is the priority. Grab route chests first rather than exhaustively clearing every enemy branch.",
+        "Clearing enemies before talking to Sara makes it easier to get her out in time.",
       ],
     },
   ],
@@ -399,14 +377,14 @@ export const dd2TreasuresByStage: TreasurePickup[][] = [
       location:
         "Mountain Shrine north of Checkpoint Rest Town, then Frontier Shrine after the early riddles.",
       timing:
-        "Before turning in the 15 Wyrmslife Crystals for A New Godsway. This is the major optional treasure detour of the late game.",
+        "Recommended timing is before handing over the 15 Wyrmslife Crystals for A New Godsway, while you can travel freely.",
       payoff:
-        "The riddle route awards a Portcrystal, 100,000 gold, Ring of Ambition, Unmaking Arrow, and finally the Key of Sagacity for the Eternal Wakestone chest.",
+        "Riddle chests include a Portcrystal, 100,000 gold, Ring of Ambition and Unmaking Arrow. Defeating the Sphinx separately earns the Key of Sagacity for the Eternal Wakestone chest.",
       priority: "now",
       steps: [
-        "Prepare two portable Portcrystals if possible, Ferrystones, a SphinxParent-Moniker pawn, and an Archer or Warfarer for the finale.",
-        "Complete all ten riddles using the route’s riddle solutions; do not attack the Sphinx early.",
-        "After the final riddle, attack promptly and use the Unmaking Arrow during the weakened/arrow phase.",
+        "Bring a portable Portcrystal and a way to warp back. Recruit a pawn with the SphinxParent, SphinxFather or SphinxMother moniker for Wisdom.",
+        "For an arrow finish, switch to Archer or a Warfarer with a physical bow before the final answer. Have an Unmaking Arrow ready. If Recollection is last, consider buying one from the Dragonforged in advance.",
+        "Complete all ten riddles. When she starts to depart, attack the animal half with ordinary shots to start combat, then aim the Unmaking Arrow at her flank. Firing it triggers an autosave.",
         "Collect the Key of Sagacity and open the largest chest behind her for the Eternal Wakestone.",
         "Claim the remaining reward chests and keep the Eternal Wakestone for a true emergency.",
       ],
@@ -415,9 +393,9 @@ export const dd2TreasuresByStage: TreasurePickup[][] = [
       ],
     },
     {
-      name: "Drake Wyrmslife route: reserve the story crystals first",
+      name: "Wyrmslife Crystals for A New Godsway",
       location:
-        "Practical targets include the drake northeast of Nameless Village and the drake atop Dragonsbreath Tower in Wyrmsblood Forest.",
+        "Dragonsbreath Tower southwest of Bakbattahl, or the Ancient Battleground northeast of Checkpoint Rest Town.",
       timing:
         "When preparing for A New Godsway, before spending Wyrmslife at The Dragonforged.",
       payoff:
@@ -425,13 +403,13 @@ export const dd2TreasuresByStage: TreasurePickup[][] = [
       priority: "now",
       steps: [
         "Prepare a healer, good equipment, and a Thief if you want to steal additional crystals.",
-        "Fight the drake northeast of Nameless Village or the Dragonsbreath Tower drake.",
+        "Check storage before hunting. If you need more, try Dragonsbreath Tower. Sigurd’s encounter features a Lesser Dragon, though a Drake may be there instead.",
         "Loot the Wyrmslife Crystals and repeat only until you have the required amount plus a deliberate upgrade budget.",
         "Reserve 15 crystals for Ambrosius before buying anything from The Dragonforged.",
         "Deliver the 15, wait a day, and collect the Empowered Godsbane Blade.",
       ],
       tips: [
-        "Crystal drops vary. Two kills are commonly enough, but treat that as a planning estimate rather than a guarantee.",
+        "Any previously collected Wyrmslife Crystals count. Skip this fight if you already have enough.",
       ],
     },
     {
@@ -446,8 +424,8 @@ export const dd2TreasuresByStage: TreasurePickup[][] = [
       steps: [
         "Prepare your final equipment and supplies before following Phaesus through the Spellseal Door.",
         "When the Guardian Gigantus is active, attack its glowing stakes.",
-        "Collect the Wakestone Shards, but do not delay the story if the construct disables itself first.",
-        "Resolve Clash and Conclusion on Moonglint Tower, then make an interim save before Legacy.",
+        "Loot the dislodged stakes where they land for Wakestone Shards.",
+        "Use the last chance to rest and resupply before ascending Moonglint Tower for the final sequence.",
       ],
       tips: [
         "The combat is optional; missing the shards does not block story advancement.",
@@ -458,21 +436,36 @@ export const dd2TreasuresByStage: TreasurePickup[][] = [
     {
       name: "Seafloor Shrine Portcrystal and the Unmoored network",
       location:
-        "A short distance east of Seafloor Shrine in the Unmoored World. Sacred Arbor and Agamen Volcanic Island crystals are also available in this state.",
+        "Seafloor Shrine in the Unmoored World. Check your map for the additional destination at Sacred Arbor.",
       timing:
-        "Immediately after Dreams Apart and reaching Seafloor Shrine. Activate one before spending time on evacuations.",
+        "Check the shrine’s fast-travel point on your first visit in the Unmoored World, before starting evacuation trips.",
       payoff:
-        "The first activated Unmoored Portcrystal opens the regional fast-travel network, reducing dangerous travel while the fog advances.",
+        "Fast travel between the shrine and available settlements saves walking when oxcarts stop running.",
       priority: "now",
       steps: [
         "Recover the main pawn in Dreams Apart and reach Seafloor Shrine.",
-        "Go slightly east of the shrine and interact with its fixed Portcrystal.",
-        "Confirm the other Unmoored Portcrystals are now available on the map.",
-        "Use the network to clear red-beacon evacuations in a deliberate order without unnecessary inn rests.",
-        "Handle Talos promptly and keep revival supplies ready for the final beacon sequence.",
+        "Speak with Rothais and Luz, then check the Portcrystal at the shrine.",
+        "Check active destinations on your map before planning a jump.",
+        "Use the network for the evacuation quests and the regional red-beacon trials. These are separate objectives.",
+        "Leave the final Seafloor Shrine beacon alone until evacuation, loot and optional goals are complete.",
       ],
       tips: [
-        "This is a travel unlock, not permission to rest repeatedly. The Unmoored destruction state is primarily rest-driven.",
+        "Rest sparingly. Sleeping advances the Unmoored World’s day count.",
+      ],
+    },
+    {
+      name: "Vanguarder’s Greaves — drained basin near Guerco Cavern",
+      location:
+        "In the Unmoored World, southeast of Guerco Cavern and northeast of Bay Wayside Shrine. Look for a chest behind the Drake in the drained basin.",
+      timing:
+        "Only after reaching the Unmoored World. Skip this search during Tensions on the Highroad.",
+      payoff:
+        "Free leg armor for a Fighter or Warrior with 131 Defense and 42 Knockdown Resistance before enhancements.",
+      priority: "on-the-way",
+      steps: [
+        "After the water recedes, approach the exposed low ground near Guerco Cavern.",
+        "Locate the Drake, clear the area or slip past it, and open the chest behind it.",
+        "Compare the greaves with your equipped armor before spending enhancement materials.",
       ],
     },
   ],

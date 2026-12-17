@@ -265,10 +265,10 @@ export const deckBuildsB: DeckBuild[] = [
     name: "Power Tool Machine Toolbox",
     archetype: "Power Tool",
     era: "5D’s",
-    style: "Machine Xyz / Synchro",
+    style: "Machine Synchro",
     power: "fun",
     difficulty: "medium",
-    summary: "An older Power Tool shell built around the two Link Evolution-era Dragon bosses and Morphtronic support. Equip Spells fuel both Dragons, while Power Bond and Limiter Removal provide explosive finishing turns.",
+    summary: "An older Power Tool shell built around the two Link Evolution-era Dragon bosses and Morphtronic support. Equip Spells fuel both Synchro Dragons, while Limiter Removal can finish the duel.",
     core: [
       "Power Tool Dragon",
       "Power Tool Mecha Dragon",
@@ -277,7 +277,7 @@ export const deckBuildsB: DeckBuild[] = [
       "Morphtronic Celfon",
       "Morphtronic Scannen",
       "Morphtronic Radion",
-      "Power Bond"
+      "Mage Power"
     ],
     flex: [
       "Power Break",
@@ -287,9 +287,9 @@ export const deckBuildsB: DeckBuild[] = [
       "Limiter Removal"
     ],
     plan: [
-      "Use Celfon and Scannen to search Morphtronic names and tune into Power Tool Mecha Dragon.",
+      "With Remoten and Radion on the field, combine the Level 3 Tuner and Level 4 non-Tuner to Synchro Summon either Level 7 Dragon.",
       "Use Power Pickaxe and Double Tool C&D to turn Equip Cards into draw, ATK, and effect value.",
-      "Make Power Tool Dragon when a Rank 7 line is cleaner, using Power Bond for an immediate high-ATK push.",
+      "Power Tool Dragon can reveal three Equip Spells and get one at random. Power Tool Mecha Dragon can draw when you equip it during your turn.",
       "Keep Power Break or Limiter Removal as a finisher once the equipped Machine board is established."
     ],
     source: "Leo/Luna pack — The Lockdown Duel (5D’s Challenge)"
@@ -1009,9 +1009,9 @@ export const deckBuildsB: DeckBuild[] = [
       "Called by the Grave"
     ],
     plan: [
-      "Use Magician's Rod, The Eye of Timaeus, and Magician Navigation to access Dark Magician without relying on top-decking it.",
-      "Use Dark Magic Attack to clear backrow and Dark Magic Curtain to force an early Dark Magician onto the field.",
-      "Use Dark Magician Girl and Magician's Valkyria to keep Spellcaster pressure on the board.",
+      "Apprentice Illusion Magician can find Dark Magician. With it in hand and another suitable Spellcaster in the Deck, Magician Navigation can summon both.",
+      "Dark Magic Curtain costs half your LP and prevents other summons that turn. If using it to bring out Dark Magician, save The Eye of Timaeus for a later turn.",
+      "Target Dark Magician or Dark Magician Girl on your field with The Eye of Timaeus to Fusion Summon the corresponding Dragon Knight.",
       "Use Dark Renewal, Dark Illusion, and Eternal Soul to answer threats while preserving the beatdown plan."
     ],
     source: "Yugi pack — Duel Identity (DM Challenge)"
@@ -1023,11 +1023,11 @@ export const deckBuildsB: DeckBuild[] = [
     style: "WIND beatdown / backrow",
     power: "fun",
     difficulty: "easy",
-    summary: "A classic WIND beatdown shell built around Harpie Lady names, strong backrow removal, and Harpie Queen’s hit-and-run effect. It is straightforward and fun but less explosive than the top combo decks.",
+    summary: "A classic WIND beatdown shell built around Harpie Lady names, strong backrow removal, and Harpie Queen’s Field Spell search. It is straightforward and fun but less explosive than the top combo decks.",
     core: [
       "Harpie Lady 1",
-      "Harpie Lady 2",
-      "Harpie Lady 3",
+      "Harpies' Hunting Ground",
+      "Icarus Attack",
       "Harpie Queen",
       "Harpie's Feather Duster",
       "Harpie Channeler",
@@ -1042,10 +1042,10 @@ export const deckBuildsB: DeckBuild[] = [
       "Harpie Lady Phoenix Formation"
     ],
     plan: [
-      "Use Harpie Channeler and Harpie's Feather Duster to clear the way and find the missing Harpie Lady.",
+      "Use Harpie Queen to find Harpies’ Hunting Ground. Harpie Channeler can discard a Harpie card to summon a different Harpie monster in Defense Position from the Deck.",
       "Use Harpie Dancer to return a Harpie to the hand for another summon or search effect.",
       "Use Elegant Egotist to Special Summon Harpie Lady Sisters when you need a larger body.",
-      "Use Harpie Queen and Harpie Harpist for hit-and-run pressure, then finish with Harpie's Pet Dragon empowered by Harpie Ladies."
+      "Keep Harpie Lady 1 at three copies only if you leave out Cyber Harpie Lady, the original Harpie Lady, Harpie Lady 2 and Harpie Lady 3. They share a name for deck construction."
     ],
     source: "Mai Valentine pack (DM/GX; Harpie Ladies)"
   },

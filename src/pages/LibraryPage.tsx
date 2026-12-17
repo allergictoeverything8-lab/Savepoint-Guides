@@ -8,7 +8,8 @@ import {
   RotateCcw,
 } from "lucide-react";
 import { Link } from "react-router-dom";
-import { games, getGame } from "../data/games";
+import { games } from "../data/games";
+import { readingPosition } from "../reading-position";
 import {
   getGuideItemIds,
   percentage,
@@ -21,11 +22,12 @@ type LibraryFilter = "all" | "ready" | "planned";
 export function LibraryPage() {
   const [filter, setFilter] = useState<LibraryFilter>("all");
   const { countCompleted, resetGame } = useProgress();
-  const currentGame = getGame("dragons-dogma-2");
+  const position = readingPosition();
+  const currentGame = position?.game;
   const currentGuide = currentGame?.guide;
   const currentItemIds = currentGuide ? getGuideItemIds(currentGuide) : [];
   const currentCompleted = countCompleted(
-    "dragons-dogma-2",
+    currentGame?.id ?? "",
     currentItemIds,
   );
   const currentPercent = percentage(
@@ -53,7 +55,7 @@ export function LibraryPage() {
     return games;
   }, [filter]);
 
-  const nextSection = currentGuide ? currentGuide.sections[0] : undefined;
+  const nextSection = position?.section;
 
   return (
     <div className="library-page page-enter">
@@ -70,7 +72,7 @@ export function LibraryPage() {
           </h1>
           <p className="library-hero__intro">
             Deep, practical walkthroughs that keep your build sharp, your
-            checklists complete, and your place exactly where you left it.
+            checklists handy, and your last chapter a click away.
           </p>
         </div>
         <div className="library-hero__stats" aria-label="Library statistics">
@@ -106,7 +108,7 @@ export function LibraryPage() {
               <div className="continue-card__status">
                 <span className="status-badge status-badge--ready">
                   <span className="status-pulse" />
-                  Guide in progress
+                  {currentCompleted > 0 ? "Guide in progress" : "Current guide"}
                 </span>
                 <span>{currentGuide.edition}</span>
               </div>
@@ -114,7 +116,7 @@ export function LibraryPage() {
               <p>{currentGame.tagline}</p>
 
               <div className="continue-card__next">
-                <span>Next up</span>
+                <span>Open chapter</span>
                 <strong>{nextSection.navLabel}</strong>
                 <ArrowRight size={16} />
               </div>
@@ -123,7 +125,7 @@ export function LibraryPage() {
                 <div
                   className="progress-track"
                   role="progressbar"
-                  aria-label="Dragon’s Dogma 2 guide progress"
+                  aria-label={`${currentGame.title} guide progress`}
                   aria-valuemin={0}
                   aria-valuemax={100}
                   aria-valuenow={currentPercent}
@@ -148,7 +150,7 @@ export function LibraryPage() {
                     onClick={() => {
                       if (
                         window.confirm(
-                          "Reset all Dragon’s Dogma 2 checklist progress?",
+                          `Reset all checklist progress for ${currentGame.title}?`,
                         )
                       ) {
                         resetGame(currentGame.id);
@@ -267,7 +269,7 @@ export function LibraryPage() {
       <section className="library-note">
         <CheckCheck size={23} />
         <div>
-          <h3>Built for completionists, not completionism for its own sake.</h3>
+          <h3>Pick the rewards that matter to you.</h3>
           <p>
             Each guide is divided into practical chapters with persistent
             checklists, clear stopping points, and source notes. Your next game

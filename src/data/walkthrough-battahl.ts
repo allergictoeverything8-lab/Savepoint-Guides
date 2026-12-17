@@ -28,13 +28,13 @@ export const battahlWalkthroughSections: GuideSection[] = [
           "Battahl Residence Permit; automatically leads to Flickering Shadows.",
         steps: [
           "Travel west toward Checkpoint Rest Town, either on foot or by oxcart.",
-          "Cross the Battahl border. A Beastren can present the permit normally. A human can buy and equip Ibrahim’s Beastren Mask for 8,700 gold and present the appropriate permit.",
+          "Check the permit Brant gave you. Either race can show a Border Entry Permit. For a Beastren Border Entry Permit, humans must equip a Beastren Mask first. Ibrahim sells one for 8,700 gold.",
           "Alternatively, use the carriage infiltration method: store the permit first, then climb into the back of the royal carriage when it passes. A longer river or path route also exists.",
           "Continue to Bakbattahl and enter the Rockmouse’s Burrow inn.",
           "Speak with Menella to obtain the Battahl Residence Permit and finish the quest.",
         ],
         tips: [
-          "The Residence Permit makes later Bakbattahl movement easier. Keep your border documents and disguise options in mind for A Veil of Gossamer Clouds.",
+          "The Battahl Residence Permit lets you use the checkpoint without a mask on later trips.",
         ],
       },
       {
@@ -44,9 +44,9 @@ export const battahlWalkthroughSections: GuideSection[] = [
         start:
           "Automatically follows Nation of the Lambent Flame.",
         timing:
-          "No consequential branch or timer. This quest unlocks Trickster through Oracle Luz.",
+          "You can unlock Trickster at the Reverent Shrine before this quest. Look for Luz here if you have not already spoken to her.",
         reward:
-          "3,200 XP, 25,000 gold, and the Trickster vocation. Automatically starts Convergence.",
+          "3,200 XP and 25,000 gold. Leads into Convergence.",
         steps: [
           "Enter Bakbattahl and meet the Pathfinder in the Mercantile Ward.",
           "Find Ambrosius on the northeastern Olta’Battahl Coast. He may be under attack by a griffin and other flying enemies.",
@@ -81,9 +81,9 @@ export const battahlWalkthroughSections: GuideSection[] = [
         id: "shadowed-prayers-detailed",
         title: "Shadowed Prayers",
         start:
-          "Speak with Menella when her request becomes available around her introduction on the outskirts of Bakbattahl, then go to Flamebearer Palace as directed.",
+          "After Nation of the Lambent Flame, go to the main entrance of Flamebearer Palace on the east side of Bakbattahl. Menella approaches you there.",
         timing:
-          "Time-sensitive. The identification scene allows only a few minutes. Save at an inn before attending the prayer.",
+          "Save at the inn before the morning prayer. Once you talk to Menella at the prayer, stay and identify the attacker before the scene ends.",
         reward:
           "Successful apprehension: 3,500 XP, 18,000 gold, and five Jasper. Enables the normal route into A Candle in the Storm.",
         steps: [
@@ -101,7 +101,7 @@ export const battahlWalkthroughSections: GuideSection[] = [
           {
             label: "Grab the wrong person or wait too long",
             result:
-              "Nadinia is assassinated. Some guides document recovery by reviving her at Battahl Morgue with a Wakestone, but downstream locks may vary; reload if possible.",
+              "Nadinia dies. Reload the pre-prayer save to retry the capture. A Wakestone at the morgue can revive her, but the quest outcome may differ.",
           },
         ],
       },
@@ -121,7 +121,7 @@ export const battahlWalkthroughSections: GuideSection[] = [
           "Return to the gaol and tell Ashe that the empress is in your custody, supplying the false Pilgrim’s Path location. If Ashe is absent, check the tavern beside Pilgrim’s Inn.",
           "Report to Menella on Bakbattahl’s west side, then follow her to the Pilgrim’s Path empty abode.",
           "Choose whether to support Nadinia’s proposal to act as bait herself.",
-          "For the best outcome, support Nadinia. When Irmhild orders you to kill the empress, swing your weapon near her without attacking Irmhild. The ruse succeeds and Irmhild is arrested.",
+          "Support Nadinia. Tell Menella you are ready, speak with the visitor outside, then follow her inside. When ordered to kill Nadinia, begin a normal attack toward the empress. The visitor intervenes. Attacking the visitor instead costs the best reward.",
         ],
         choices: [
           {
@@ -149,7 +149,7 @@ export const battahlWalkthroughSections: GuideSection[] = [
           "Requires A Candle in the Storm and ownership of the Vernworth house. Enter your house at night after those conditions are met.",
         timing:
           "Night-triggered. Incorrect handling of the street encounters can expose the party and fail the quest.",
-        reward: "4,000 XP and 20,000 gold.",
+        reward: "4,000 XP, 20,000 gold and a Sunbloom for the successful escort.",
         steps: [
           "Speak to Vera and agree to help escort Nadinia through Vernworth without exposing her identity.",
           "Follow Vera and Nadinia through the city.",
@@ -166,20 +166,20 @@ export const battahlWalkthroughSections: GuideSection[] = [
         title: "Battahl main-story references",
         items: [
           {
-            label: "Fextralife — Nation of the Lambent Flame",
-            url: "https://dragonsdogma2.wiki.fextralife.com/Nation_of_the_Lambent_Flame",
+            label: "GamesRadar+ — Border permits and the Beastren Mask",
+            url: "https://www.gamesradar.com/dragons-dogma-2-battahl-permit-beastren/",
           },
           {
-            label: "Fextralife — Shadowed Prayers",
-            url: "https://dragonsdogma2.wiki.fextralife.com/Shadowed_Prayers",
+            label: "PowerPyx — Shadowed Prayers",
+            url: "https://www.powerpyx.com/dragons-dogma-2-shadowed-prayers-walkthrough/",
           },
           {
             label: "PowerPyx — A Candle in the Storm",
             url: "https://www.powerpyx.com/dragons-dogma-2-a-candle-in-the-storm-walkthrough/",
           },
           {
-            label: "Game8 — Crossing in Shadow",
-            url: "https://game8.co/games/Dragons-Dogma-2/archives/Crossing-in-Shadow",
+            label: "PowerPyx — Crossing in Shadow",
+            url: "https://www.powerpyx.com/dragons-dogma-2-crossing-in-shadow-walkthrough/",
           },
         ],
       },
@@ -241,7 +241,7 @@ export const battahlWalkthroughSections: GuideSection[] = [
           "Camp with him, then leave through the opposite exit the following day.",
         ],
         tips: [
-          "Supporting Raghnall is recommended for better disposition and the later tower encounter, even though the immediate route is similar.",
+          "Either choice can lead into the cave. Finish the quest to set up the tower duel.",
         ],
       },
       {
@@ -256,8 +256,8 @@ export const battahlWalkthroughSections: GuideSection[] = [
           "Kill/flee outcomes and nonlethal rewards differ. The nonlethal route is associated with The Exalted, 20,000 gold, and the Moonglint Key.",
         steps: [
           "Fight Raghnall alone; your pawns will not intervene.",
-          "For the nonlethal resolution, repeatedly grapple, lift, or pin him without depleting his health until the yielding scene.",
-          "For a conventional kill, defeat him normally or knock him from the tower. He can subsequently be revived with a Wakestone, although the usefulness of doing so is disputed.",
+          "For the nonlethal resolution, stay on the platform and dodge or defend until the duel times out. Grappling is an option. Keep both of you away from the edge.",
+          "Defeating him outright gives a different outcome. If you want to revive him with a Wakestone, keep him where you can reach his body.",
         ],
         choices: [
           {
@@ -266,13 +266,13 @@ export const battahlWalkthroughSections: GuideSection[] = [
               "Listed conventional reward is 7,600 XP and 15,000 gold.",
           },
           {
-            label: "Repeatedly grapple or pin him until he yields",
+            label: "Let the duel time out with Raghnall alive",
             result:
-              "Nonlethal resolution associated with The Exalted, 20,000 gold, and the Moonglint Key.",
+              "The reported nonlethal reward is 7,600 XP, The Exalted, 20,000 gold and the Moonglint Key.",
           },
         ],
         tips: [
-          "Do not assume throwing him from the tower counts as sparing him. Repeated grappling or pinning is the clearer nonlethal method.",
+          "Throwing him off the tower risks killing him. Dodge on the widest part of the platform if you want to spare him.",
         ],
       },
       {
@@ -288,7 +288,7 @@ export const battahlWalkthroughSections: GuideSection[] = [
           "Ask travelers and NPCs about the Coral Snakes if you want help locating their hideout.",
           "Search south of Checkpoint Rest Town.",
           "Follow the fleeing bandit southwest into the cavern hideout.",
-          "Fight through the bandits, assisted by soldiers. The leader escapes; Hugo and Brefft are taken to Bakbattahl Gaol.",
+          "Fight through the bandits with the soldiers. Lanzo escapes and Hugo is taken to Bakbattahl Gaol. Brefft may turn up there later.",
         ],
         tips: [
           "Guides summarize the opening differently, but the Toumi/food sequence is the most explicit documented trigger.",
@@ -299,18 +299,18 @@ export const battahlWalkthroughSections: GuideSection[] = [
         id: "off-pilfered-path-detailed",
         title: "Off the Pilfered Path",
         start:
-          "Speak with Ekratt at Bakbattahl Gaol after Mercy Among Thieves. For the full route, also complete Tolled to Rest and Shadowed Prayers so the relevant prisoners are present, especially Brefft.",
+          "After Mercy Among Thieves and Nation of the Lambent Flame, speak with Ekratt at Bakbattahl Gaol. Complete Shadowed Prayers first if you want to question Herman about the Coral Snakes.",
         timing:
-          "The vengeance route is effectively timed: if Hugo learns the truth, go immediately to the Ancient Battleground. Waiting a day or two can result in Hugo and Lanzo being found dead.",
+          "Telling Hugo the truth can send him after Lanzo. Prepare the job and travel route first. Leave for the Ancient Battleground immediately if you tell him.",
         reward:
           "Full route with a job: 4,500 XP, 7,000 gold, White-Leather Kerchief, and Frosted Edges.",
         steps: [
-          "Prepare a job option first. Complete Every Rose Has Its Thorn with Wilhelmina free, unlocking the Rose Chateau option, or complete Short-Sighted Ambition with the real grimoire, leaving Isaac’s Wares available.",
-          "Speak to Brefft in the cell beside Hugo to learn about Hugo’s parents and the Ancient Battleground. Herman’s information is optional.",
-          "Choose the peaceful release route if you want the safer sequence: do not tell Hugo Brefft’s story. Learn about Ekratt’s bribery route instead.",
-          "For peaceful release, pay 1,000 gold, return after a day, pay 2,500 gold, return after another day, and finally pay 5,000 gold.",
+          "Prepare a job first. Helping Wilhelmina in Every Rose Has Its Thorn can open the Rose Chateau job and lets you spare Isaac’s family. The alternative shop job requires giving Isaac the genuine grimoire, killing his family and leaving the shop vacant.",
+          "Speak with Hugo and question Brefft in the nearby cell twice. If Brefft is missing, follow the Coral Snakes lead with Herman after Shadowed Prayers, then check back later. Do this before telling Hugo the truth.",
+          "For a safer release, keep Brefft’s story to yourself. Speak to Dietrich about securing Hugo’s release through the head gaoler.",
+          "Pay Ekratt 1,000 gold. Return after time passes to pay 2,500, then return again for 5,000. Total cost is 8,500 gold. While waiting, you can confront Lanzo on the upper level of the Ancient Battleground ruins.",
           "When Hugo is released, offer him one of the unlocked jobs.",
-          "For the vengeance route, tell Hugo what Brefft said. He escapes and kills Brefft, so go immediately to the Ancient Battleground.",
+          "Alternatively, tell Hugo about his parents. Head straight to the upper level of the Ancient Battleground ruins to intercept Lanzo ahead of Hugo.",
           "On the vengeance route, kill Lanzo and his bandits before Hugo and Lanzo kill each other. Then tell Hugo he can live honestly and recommend an unlocked workplace.",
         ],
         choices: [
@@ -346,13 +346,13 @@ export const battahlWalkthroughSections: GuideSection[] = [
           "Best outcome: 5,000 XP, 19,000 gold, and the Ring of Purification.",
         steps: [
           "Let an Asp poison you. Have your pawns wait so they do not kill it or remove the condition before Jarle examines you.",
-          "Return to Jarle, then repeat the process with a Venin Harpy. Harpies are daytime encounters.",
+          "Return while the venom is active. Repeat with a Venin Harpy, letting its spit hit you, and take the second poison back to Jarle.",
           "Meet Jarle for the Chimera experiment and bring Wakestones.",
           "Let the Chimera’s snake component poison Jarle. Avoid killing the Chimera before that happens; carrying or positioning Jarle near the venom can help.",
-          "Follow Jarle home rather than lingering to finish the monster. If he dies en route, revive him promptly.",
+          "Once Jarle is poisoned and runs off, return to his home and speak to him. You can finish the Chimera first if Jarle is safe.",
         ],
         tips: [
-          "Killing the Chimera too early can leave the quest incomplete until story progression ends it. Jarle’s survival is the real objective.",
+          "Tell pawns to wait before entering the cave. If the snake dies before the experiment succeeds, reload a save from before the fight.",
         ],
       },
       {
@@ -366,17 +366,17 @@ export const battahlWalkthroughSections: GuideSection[] = [
         reward:
           "Forged-grimoire route: 3,000 XP and 16,000 gold. Genuine-grimoire route changes the family outcome and provides the Ring of Disfavor instead.",
         steps: [
-          "Bring Isaac a Ripened Quince. Obtain a quince and let it ripen for roughly three days, or find one already ripened.",
-          "Return after several more days. Isaac asks for On the Transference of Souls 2.",
+          "Collect a quince and check it as time passes. Hand Isaac a Ripened Quince before it rots.",
+          "Check back with Isaac after time passes. He asks for On the Transference of Souls 2. His family asks you to stop him on your way out.",
           "Buy the genuine volume from Ibrahim in Checkpoint Rest Town for 2,000 gold.",
-          "Speak with Esmerelda, who asks you to stop Isaac.",
-          "Choose whether to deliver the genuine book or pay Ibrahim 2,400 gold for a forgery. The forgery takes about two days and is titled On the Transit of Souls 2.",
+          "For the family-saving route, request a forgery before returning to Isaac.",
+          "Pay Ibrahim 2,400 gold for the copy and return after about two days. Check the title carefully when handing it over. Transit is the forgery. Transference is the real book.",
         ],
         choices: [
           {
             label: "Deliver the forged grimoire",
             result:
-              "Isaac’s family survives. Reward: 3,000 XP and 16,000 gold.",
+              "Isaac’s family survives and you earn 3,000 XP and 16,000 gold. Later, buy volume one from Isaac and combine it with your genuine second volume for a Celestial Paean spellbook.",
           },
           {
             label: "Deliver the genuine grimoire",
@@ -390,20 +390,36 @@ export const battahlWalkthroughSections: GuideSection[] = [
         title: "Battahl side-quest references",
         items: [
           {
-            label: "Fextralife — Welcome to Battahl",
-            url: "https://dragonsdogma2.wiki.fextralife.com/Welcome_to_Battahl",
+            label: "PowerPyx — Welcome to Battahl",
+            url: "https://www.powerpyx.com/dragons-dogma-2-welcome-to-battahl-walkthrough/",
           },
           {
-            label: "IGN — Off the Pilfered Path",
-            url: "https://www.ign.com/wikis/dragons-dogma-2/Off_the_Pilfered_Path",
+            label: "PowerPyx — Tensions on the Highroad",
+            url: "https://www.powerpyx.com/dragons-dogma-2-tensions-on-the-highroad-walkthrough/",
           },
           {
-            label: "Fextralife — A Poisonous Proposal",
-            url: "https://dragonsdogma2.wiki.fextralife.com/A_Poisonous_Proposal",
+            label: "Neoseeker — Clash and Conclusion",
+            url: "https://www.neoseeker.com/dragons-dogma-2/guides/Clash_and_Conclusion",
           },
           {
-            label: "Fextralife — Short-Sighted Ambition",
-            url: "https://dragonsdogma2.wiki.fextralife.com/Short-Sighted_Ambition",
+            label: "PowerPyx — Mercy Among Thieves",
+            url: "https://www.powerpyx.com/dragons-dogma-2-mercy-among-thieves-walkthrough/",
+          },
+          {
+            label: "PowerPyx — Off the Pilfered Path",
+            url: "https://www.powerpyx.com/dragons-dogma-2-off-the-pilfered-path-walkthrough/",
+          },
+          {
+            label: "Neoseeker — Hugo and Brefft",
+            url: "https://www.neoseeker.com/dragons-dogma-2/guides/Off_the_Pilfered_Path",
+          },
+          {
+            label: "PowerPyx — A Poisonous Proposal",
+            url: "https://www.powerpyx.com/dragons-dogma-2-a-poisonous-proposal-walkthrough/",
+          },
+          {
+            label: "PowerPyx — Short-Sighted Ambition",
+            url: "https://www.powerpyx.com/dragons-dogma-2-short-sighted-ambition-walkthrough/",
           },
         ],
       },
@@ -423,15 +439,15 @@ export const battahlWalkthroughSections: GuideSection[] = [
         id: "twixt-rock-hard-place-detailed",
         title: "‘Twixt a Rock and a Hard Place",
         start:
-          "Speak with Akakios in Bakbattahl’s Mercantile Ward after reaching the city. Delivering the second letter requires access to Agamen Volcanic Island.",
+          "Speak with Akakios in Bakbattahl’s Mercantile Ward. Both delivery stops are on Agamen Volcanic Island.",
         timing:
           "No timer or branching outcome is documented. Both Akakios and Ernesto can die in the open world; check Battahl Morgue and use a Wakestone if necessary.",
         reward:
           "2,500 XP, 20,000 gold, and a Ferrystone.",
         steps: [
           "Take Akakios’s Letter of Request to Ernesto at Volcanic Island Camp.",
-          "Ernesto asks you to deliver another letter to Barbas.",
-          "Find Barbas at the Agamen Ruins or Excavation Site, east of the camp, and hand over the letter.",
+          "Ernesto asks you to continue the delivery to Barbas.",
+          "Travel east from camp and hand the letter to Barbas just inside the Excavation Site entrance.",
         ],
       },
       {
@@ -465,7 +481,7 @@ export const battahlWalkthroughSections: GuideSection[] = [
         timing:
           "No timer or branching outcome. Bring three Newt Liqueurs in total.",
         reward:
-          "Warfarer vocation and Grandmaster’s Path, which teaches Rearmament. Also lists a small XP and gold reward.",
+          "980 XP, 500 gold, Warfarer and Grandmaster’s Path, which teaches Rearmament.",
         steps: [
           "Give Lamond the first Newt Liqueur. He gives you a Rotten Soft-Boiled Egg.",
           "Give him the second and third bottles. After the third, he grants Warfarer.",
@@ -473,7 +489,7 @@ export const battahlWalkthroughSections: GuideSection[] = [
         ],
         tips: [
           "Newt Liqueur can be crafted from Saurian Tail plus Fruit Wine, found inside Windwalker’s Home during Put a Spring in Thy Step, or bought from Higgs’s Tavern Stand for 5,000 gold each.",
-          "Humans generally need the Beastren Mask for the tavern vendor. Moving a sack into the fenced area serves as the entry signal; rest to reset the area if sacks fail to spawn.",
+          "If human, equip a Beastren Mask. Put a sack in the fenced area outside and use the upstairs merchant through the newly opened door.",
         ],
       },
       {
@@ -512,7 +528,7 @@ export const battahlWalkthroughSections: GuideSection[] = [
           "Doireann prepares nutriabh and gives you a Ferrystone.",
           "Escort her to Brokkr’s Smithy and deliver the dish to Sara.",
           "Follow Sara out of Bakbattahl to Stragglers’ Cave or the scalecinder dumping area.",
-          "Gather the green Scalecinder piles inside, then tell Sara you are finished. Move ahead promptly to collect all six piles before time expires.",
+          "Run ahead of Doireann to gather the six green piles before the group leaves. Hand over the scalecinder after exiting the cave.",
         ],
       },
       {
@@ -578,7 +594,7 @@ export const battahlWalkthroughSections: GuideSection[] = [
         timing:
           "Night is required, but there is no hourglass. Completing A New Godsway is documented as canceling the quest.",
         reward:
-          "Guides list 4,000 XP, the Ring of Momentum, and 14,500 gold for the maximum package. Releasing Navil adds a 5,000-gold bribe.",
+          "4,000 XP, the Ring of Momentum and 14,500 gold. Releasing Navil can earn a separate 5,000-gold bribe.",
         steps: [
           "At night, go to the marked roadside intersection outside Vernworth and observe Navil and Mansenn.",
           "Let the cart leave before approaching. Chasing Navil too early or letting Mansenn see you repeatedly can make later infiltration harder.",
@@ -600,24 +616,28 @@ export const battahlWalkthroughSections: GuideSection[] = [
         title: "Island and Arbor references",
         items: [
           {
-            label: "Game8 — Put a Spring in Thy Step",
-            url: "https://game8.co/games/Dragons-Dogma-2/archives/Put-a-Spring-in-Thy-Step",
+            label: "PowerPyx — ‘Twixt a Rock and a Hard Place",
+            url: "https://www.powerpyx.com/dragons-dogma-2-twixt-a-rock-and-a-hard-place-walkthrough/",
           },
           {
-            label: "Game8 — The Sotted Sage",
-            url: "https://game8.co/games/Dragons-Dogma-2/archives/The-Sotted-Sage",
+            label: "PowerPyx — Put a Spring in Thy Step",
+            url: "https://www.powerpyx.com/dragons-dogma-2-put-a-spring-in-thy-step-walkthrough/",
           },
           {
-            label: "Fextralife — The Ailing Arborheart",
-            url: "https://dragonsdogma2.wiki.fextralife.com/The_Ailing_Arborheart",
+            label: "PowerPyx — The Sotted Sage",
+            url: "https://www.powerpyx.com/dragons-dogma-2-the-sotted-sage-walkthrough/",
+          },
+          {
+            label: "PowerPyx — Out of the Forest, Into the Forge",
+            url: "https://www.powerpyx.com/dragons-dogma-2-out-of-the-forest-into-the-forge-walkthrough/",
           },
           {
             label: "PowerPyx — Steeled Resolve, Blazing Forge",
             url: "https://www.powerpyx.com/dragons-dogma-2-steeled-resolve-blazing-forge-walkthrough/",
           },
           {
-            label: "Game8 — The Phantom Oxcart",
-            url: "https://game8.co/games/Dragons-Dogma-2/archives/448921",
+            label: "PowerPyx — The Phantom Oxcart",
+            url: "https://www.powerpyx.com/dragons-dogma-2-the-phantom-oxcart-walkthrough/",
           },
         ],
       },

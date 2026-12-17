@@ -1,6 +1,6 @@
 /**
- * Advanced Format list used by Link Evolution's online play, effective
- * April 1, 2020. Single-player does not enforce it; the deck appendix does.
+ * Legacy tabletop TCG reference from April 2020. Link Evolution has a
+ * separate game-specific list. Never use this data to certify ranked play.
  * Source: https://yugipedia.com/wiki/April_2020_Lists_(TCG)
  */
 export const forbidden2020 = [

@@ -5,6 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "test": "node scripts/check-guides.mjs",
+    "prebuild": "npm test",
     "build": "tsc -b && vite build",
     "preview": "vite preview"
   },

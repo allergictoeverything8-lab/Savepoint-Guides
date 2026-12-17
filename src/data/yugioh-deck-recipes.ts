@@ -89,7 +89,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "spell"
       },
       {
-        "name": "Magician Navigation",
+        "name": "Mirror Force",
         "count": 3,
         "kind": "trap"
       }
@@ -114,11 +114,6 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "monster"
       },
       {
-        "name": "Dark Magician Knight",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
         "name": "Dark Magician of Chaos",
         "count": 1,
         "kind": "monster"
@@ -127,11 +122,6 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "name": "Magician's Rod",
         "count": 3,
         "kind": "monster"
-      },
-      {
-        "name": "Black Magic Ritual",
-        "count": 3,
-        "kind": "spell"
       },
       {
         "name": "Bond Between Teacher and Student",
@@ -185,8 +175,13 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Magician Navigation",
-        "count": 2,
+        "count": 3,
         "kind": "trap"
+      },
+      {
+        "name": "Effect Veiler",
+        "count": 3,
+        "kind": "monster"
       }
     ],
     "extra": [
@@ -206,7 +201,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Dark Magician",
-        "count": 1,
+        "count": 2,
         "kind": "monster"
       },
       {
@@ -220,11 +215,6 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "monster"
       },
       {
-        "name": "Black Magic Ritual",
-        "count": 3,
-        "kind": "spell"
-      },
-      {
         "name": "Bond Between Teacher and Student",
         "count": 3,
         "kind": "spell"
@@ -232,11 +222,6 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       {
         "name": "Book of Moon",
         "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Chaos Scepter Blast",
-        "count": 3,
         "kind": "spell"
       },
       {
@@ -260,11 +245,6 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "spell"
       },
       {
-        "name": "Knight's Title",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
         "name": "Magical Dimension",
         "count": 3,
         "kind": "spell"
@@ -281,13 +261,18 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Eternal Soul",
-        "count": 1,
+        "count": 3,
         "kind": "trap"
       },
       {
         "name": "Magician Navigation",
-        "count": 2,
+        "count": 3,
         "kind": "trap"
+      },
+      {
+        "name": "Effect Veiler",
+        "count": 3,
+        "kind": "monster"
       }
     ],
     "extra": [
@@ -361,11 +346,6 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "spell"
       },
       {
-        "name": "Magicalized Fusion",
-        "count": 2,
-        "kind": "spell"
-      },
-      {
         "name": "Spell Power Grasp",
         "count": 2,
         "kind": "spell"
@@ -381,14 +361,19 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "spell"
       },
       {
-        "name": "Magician Navigation",
+        "name": "Magician's Circle",
+        "count": 1,
+        "kind": "trap"
+      },
+      {
+        "name": "Mirror Force",
         "count": 2,
         "kind": "trap"
       },
       {
-        "name": "Magician's Circle",
-        "count": 1,
-        "kind": "trap"
+        "name": "Cosmic Cyclone",
+        "count": 2,
+        "kind": "spell"
       }
     ],
     "extra": []
@@ -481,7 +466,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "trap"
       },
       {
-        "name": "Magician Navigation",
+        "name": "Mirror Force",
         "count": 1,
         "kind": "trap"
       }
@@ -803,18 +788,13 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "monster"
       },
       {
-        "name": "Cyber Harpie Lady",
-        "count": 3,
-        "kind": "monster"
-      },
-      {
         "name": "Harpie Channeler",
         "count": 3,
         "kind": "monster"
       },
       {
         "name": "Harpie Dancer",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
@@ -823,22 +803,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "monster"
       },
       {
-        "name": "Harpie Lady",
-        "count": 3,
-        "kind": "monster"
-      },
-      {
         "name": "Harpie Lady 1",
-        "count": 3,
-        "kind": "monster"
-      },
-      {
-        "name": "Harpie Lady 2",
-        "count": 3,
-        "kind": "monster"
-      },
-      {
-        "name": "Harpie Lady 3",
         "count": 3,
         "kind": "monster"
       },
@@ -849,7 +814,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Harpie Perfumer",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
@@ -884,7 +849,17 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Icarus Attack",
-        "count": 1,
+        "count": 3,
+        "kind": "trap"
+      },
+      {
+        "name": "Elegant Egotist",
+        "count": 3,
+        "kind": "spell"
+      },
+      {
+        "name": "Harpie's Feather Storm",
+        "count": 3,
         "kind": "trap"
       }
     ],
@@ -1242,7 +1217,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Allure of Darkness",
-        "count": 3,
+        "count": 2,
         "kind": "spell"
       },
       {
@@ -1294,6 +1269,11 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "name": "Release from Stone",
         "count": 2,
         "kind": "trap"
+      },
+      {
+        "name": "Cosmic Cyclone",
+        "count": 1,
+        "kind": "spell"
       }
     ],
     "extra": []
@@ -1708,7 +1688,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Dark Room of Nightmare",
-        "count": 1,
+        "count": 3,
         "kind": "spell"
       },
       {
@@ -1717,38 +1697,8 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "spell"
       },
       {
-        "name": "Fusion Gate",
-        "count": 3,
-        "kind": "spell"
-      },
-      {
-        "name": "Fusion Recovery",
-        "count": 3,
-        "kind": "spell"
-      },
-      {
-        "name": "Fusion Recycling Plant",
-        "count": 2,
-        "kind": "spell"
-      },
-      {
-        "name": "Fusion Sage",
-        "count": 2,
-        "kind": "spell"
-      },
-      {
-        "name": "Fusion Substitute",
-        "count": 2,
-        "kind": "spell"
-      },
-      {
         "name": "Ookazi",
         "count": 3,
-        "kind": "spell"
-      },
-      {
-        "name": "Polymerization",
-        "count": 2,
         "kind": "spell"
       },
       {
@@ -1768,27 +1718,31 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Wave-Motion Cannon",
-        "count": 1,
+        "count": 3,
         "kind": "spell"
       },
       {
-        "name": "Fuh-Rin-Ka-Zan",
-        "count": 1,
+        "name": "Just Desserts",
+        "count": 3,
         "kind": "trap"
       },
       {
-        "name": "Just Desserts",
-        "count": 1,
+        "name": "Magic Cylinder",
+        "count": 3,
         "kind": "trap"
+      },
+      {
+        "name": "Mirror Force",
+        "count": 3,
+        "kind": "trap"
+      },
+      {
+        "name": "Cosmic Cyclone",
+        "count": 3,
+        "kind": "spell"
       }
     ],
-    "extra": [
-      {
-        "name": "Darkfire Dragon",
-        "count": 1,
-        "kind": "extra"
-      }
-    ]
+    "extra": []
   },
   "Egyptian God Tribute": {
     "main": [
@@ -1903,11 +1857,6 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "monster"
       },
       {
-        "name": "Gaia The Fierce Knight",
-        "count": 3,
-        "kind": "monster"
-      },
-      {
         "name": "Gaia, the Mid-Knight Sun",
         "count": 3,
         "kind": "monster"
@@ -1971,6 +1920,11 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "name": "Aegis of Gaia",
         "count": 3,
         "kind": "trap"
+      },
+      {
+        "name": "Polymerization",
+        "count": 3,
+        "kind": "spell"
       }
     ],
     "extra": [
@@ -2204,11 +2158,6 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "monster"
       },
       {
-        "name": "Ocean Dragon Lord - Neo-Daedalus",
-        "count": 3,
-        "kind": "monster"
-      },
-      {
         "name": "The Dragon Dwelling in the Deep",
         "count": 3,
         "kind": "monster"
@@ -2249,16 +2198,6 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "spell"
       },
       {
-        "name": "Umi",
-        "count": 3,
-        "kind": "spell"
-      },
-      {
-        "name": "Abyss-strom",
-        "count": 3,
-        "kind": "trap"
-      },
-      {
         "name": "Call of the Haunted",
         "count": 1,
         "kind": "trap"
@@ -2267,6 +2206,26 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "name": "Spiritual Water Art - Aoi",
         "count": 1,
         "kind": "trap"
+      },
+      {
+        "name": "Moray of Greed",
+        "count": 2,
+        "kind": "spell"
+      },
+      {
+        "name": "Mirror Force",
+        "count": 2,
+        "kind": "trap"
+      },
+      {
+        "name": "Cosmic Cyclone",
+        "count": 2,
+        "kind": "spell"
+      },
+      {
+        "name": "Effect Veiler",
+        "count": 3,
+        "kind": "monster"
       }
     ],
     "extra": []
@@ -2305,12 +2264,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Gamma The Electromagnet Warrior",
-        "count": 2,
-        "kind": "monster"
-      },
-      {
-        "name": "Gamma the Magnet Warrior",
-        "count": 2,
+        "count": 3,
         "kind": "monster"
       },
       {
@@ -2345,7 +2299,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Magnet Reverse",
-        "count": 1,
+        "count": 2,
         "kind": "spell"
       },
       {
@@ -2404,11 +2358,6 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "spell"
       },
       {
-        "name": "Dark Burning Attack",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
         "name": "Dark Hole",
         "count": 1,
         "kind": "spell"
@@ -2421,11 +2370,6 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       {
         "name": "Magical Mallet",
         "count": 3,
-        "kind": "spell"
-      },
-      {
-        "name": "Magicalized Fusion",
-        "count": 1,
         "kind": "spell"
       },
       {
@@ -2449,14 +2393,19 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "spell"
       },
       {
-        "name": "Magician Navigation",
+        "name": "Magician's Circle",
         "count": 1,
         "kind": "trap"
       },
       {
-        "name": "Magician's Circle",
-        "count": 1,
+        "name": "Mirror Force",
+        "count": 2,
         "kind": "trap"
+      },
+      {
+        "name": "Cosmic Cyclone",
+        "count": 1,
+        "kind": "spell"
       }
     ],
     "extra": []
@@ -3578,33 +3527,13 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "monster"
       },
       {
-        "name": "Cyber Laser Dragon",
-        "count": 3,
-        "kind": "monster"
-      },
-      {
-        "name": "Accellight",
-        "count": 3,
-        "kind": "spell"
-      },
-      {
         "name": "Cyber Emergency",
         "count": 2,
         "kind": "spell"
       },
       {
         "name": "Cyber Repair Plant",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Dragon Ravine",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Dragon Shrine",
-        "count": 1,
+        "count": 2,
         "kind": "spell"
       },
       {
@@ -3619,13 +3548,28 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Power Bond",
+        "count": 3,
+        "kind": "spell"
+      },
+      {
+        "name": "Cosmic Cyclone",
+        "count": 3,
+        "kind": "spell"
+      },
+      {
+        "name": "Effect Veiler",
+        "count": 3,
+        "kind": "monster"
+      },
+      {
+        "name": "Book of Moon",
         "count": 1,
         "kind": "spell"
       },
       {
-        "name": "Attack Reflector Unit",
-        "count": 3,
-        "kind": "trap"
+        "name": "Monster Reborn",
+        "count": 1,
+        "kind": "spell"
       }
     ],
     "extra": [
@@ -3636,6 +3580,16 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Chimeratech Megafleet Dragon",
+        "count": 1,
+        "kind": "extra"
+      },
+      {
+        "name": "Cyber Dragon Nova",
+        "count": 1,
+        "kind": "extra"
+      },
+      {
+        "name": "Cyber Twin Dragon",
         "count": 1,
         "kind": "extra"
       }
@@ -3680,7 +3634,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Allure of Darkness",
-        "count": 3,
+        "count": 2,
         "kind": "spell"
       },
       {
@@ -3730,6 +3684,11 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Recycle",
+        "count": 1,
+        "kind": "spell"
+      },
+      {
+        "name": "Cosmic Cyclone",
         "count": 1,
         "kind": "spell"
       }
@@ -3930,7 +3889,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "spell"
       },
       {
-        "name": "Magician Navigation",
+        "name": "Mirror Force",
         "count": 1,
         "kind": "trap"
       }
@@ -4193,7 +4152,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Allure of Darkness",
-        "count": 3,
+        "count": 2,
         "kind": "spell"
       },
       {
@@ -4249,6 +4208,11 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       {
         "name": "Soul Release",
         "count": 3,
+        "kind": "spell"
+      },
+      {
+        "name": "Cosmic Cyclone",
+        "count": 1,
         "kind": "spell"
       }
     ],
@@ -4468,11 +4432,6 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "monster"
       },
       {
-        "name": "Karakuri Barrel mdl 96 Shinkuro",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
         "name": "Karakuri Bonze mdl 9763 \"Kunamzan\"",
         "count": 3,
         "kind": "monster"
@@ -4509,7 +4468,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Karakuri Strategist mdl 248 Nishipachi",
-        "count": 1,
+        "count": 2,
         "kind": "monster"
       },
       {
@@ -4654,28 +4613,13 @@ export const deckRecipes: Record<string, DeckRecipe> = {
   "Cyber Angel Ritual": {
     "main": [
       {
-        "name": "Cyber Angel - Benten",
-        "count": 3,
-        "kind": "monster"
-      },
-      {
-        "name": "Cyber Angel - Dakini",
-        "count": 3,
-        "kind": "monster"
-      },
-      {
-        "name": "Cyber Angel - Idaten",
-        "count": 3,
-        "kind": "monster"
-      },
-      {
         "name": "Cyber Angel - Izana",
         "count": 3,
         "kind": "monster"
       },
       {
         "name": "Cyber Angel - Natasha",
-        "count": 1,
+        "count": 2,
         "kind": "monster"
       },
       {
@@ -4699,11 +4643,6 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "monster"
       },
       {
-        "name": "Herald of Perfection",
-        "count": 1,
-        "kind": "monster"
-      },
-      {
         "name": "Manju of the Ten Thousand Hands",
         "count": 3,
         "kind": "monster"
@@ -4714,34 +4653,39 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "monster"
       },
       {
-        "name": "Advanced Ritual Art",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
         "name": "Book of Moon",
         "count": 1,
         "kind": "spell"
       },
       {
-        "name": "Contract with the Abyss",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Hymn of Light",
-        "count": 3,
-        "kind": "spell"
-      },
-      {
         "name": "Machine Angel Absolute Ritual",
-        "count": 1,
+        "count": 3,
         "kind": "spell"
       },
       {
         "name": "Machine Angel Ritual",
         "count": 3,
         "kind": "spell"
+      },
+      {
+        "name": "Preparation of Rites",
+        "count": 3,
+        "kind": "spell"
+      },
+      {
+        "name": "Effect Veiler",
+        "count": 3,
+        "kind": "monster"
+      },
+      {
+        "name": "Cosmic Cyclone",
+        "count": 3,
+        "kind": "spell"
+      },
+      {
+        "name": "Mirror Force",
+        "count": 3,
+        "kind": "trap"
       }
     ],
     "extra": []
@@ -5597,7 +5541,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Cloudian Squall",
-        "count": 1,
+        "count": 2,
         "kind": "spell"
       },
       {
@@ -5612,11 +5556,6 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Moray of Greed",
-        "count": 1,
-        "kind": "spell"
-      },
-      {
-        "name": "Polymerization",
         "count": 1,
         "kind": "spell"
       },
@@ -6656,7 +6595,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Morphtronic Clocken",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
@@ -6666,18 +6605,13 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Morphtronic Remoten",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
         "name": "Morphtronic Smartfon",
         "count": 1,
         "kind": "monster"
-      },
-      {
-        "name": "Crusadia Power",
-        "count": 3,
-        "kind": "spell"
       },
       {
         "name": "Double Tool C&D",
@@ -6705,11 +6639,6 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "spell"
       },
       {
-        "name": "Power Bond",
-        "count": 3,
-        "kind": "spell"
-      },
-      {
         "name": "Power Pickaxe",
         "count": 3,
         "kind": "spell"
@@ -6733,6 +6662,11 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "name": "Urgent Tuning",
         "count": 1,
         "kind": "trap"
+      },
+      {
+        "name": "Cosmic Cyclone",
+        "count": 2,
+        "kind": "spell"
       }
     ],
     "extra": [
@@ -7375,7 +7309,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "trap"
       },
       {
-        "name": "Magician Navigation",
+        "name": "Mirror Force",
         "count": 1,
         "kind": "trap"
       }
@@ -8352,7 +8286,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "spell"
       },
       {
-        "name": "Magician Navigation",
+        "name": "Mirror Force",
         "count": 1,
         "kind": "trap"
       }
@@ -8675,13 +8609,13 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "spell"
       },
       {
-        "name": "Magician Navigation",
-        "count": 1,
+        "name": "Overwind",
+        "count": 2,
         "kind": "trap"
       },
       {
-        "name": "Overwind",
-        "count": 2,
+        "name": "Mirror Force",
+        "count": 1,
         "kind": "trap"
       }
     ],
@@ -8922,11 +8856,6 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "monster"
       },
       {
-        "name": "Black Magic Ritual",
-        "count": 3,
-        "kind": "spell"
-      },
-      {
         "name": "Bond Between Teacher and Student",
         "count": 3,
         "kind": "spell"
@@ -8980,19 +8909,30 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "name": "Magician Navigation",
         "count": 3,
         "kind": "trap"
+      },
+      {
+        "name": "Effect Veiler",
+        "count": 3,
+        "kind": "monster"
       }
     ],
-    "extra": []
+    "extra": [
+      {
+        "name": "Dark Magician the Dragon Knight",
+        "count": 1,
+        "kind": "extra"
+      },
+      {
+        "name": "Dark Magician Girl the Dragon Knight",
+        "count": 1,
+        "kind": "extra"
+      }
+    ]
   },
   "Harpie Lady Beatdown": {
     "main": [
       {
         "name": "Birdface",
-        "count": 3,
-        "kind": "monster"
-      },
-      {
-        "name": "Cyber Harpie Lady",
         "count": 3,
         "kind": "monster"
       },
@@ -9008,21 +8948,11 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Harpie Harpist",
-        "count": 1,
+        "count": 3,
         "kind": "monster"
       },
       {
         "name": "Harpie Lady 1",
-        "count": 3,
-        "kind": "monster"
-      },
-      {
-        "name": "Harpie Lady 2",
-        "count": 3,
-        "kind": "monster"
-      },
-      {
-        "name": "Harpie Lady 3",
         "count": 3,
         "kind": "monster"
       },
@@ -9058,7 +8988,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Elegant Egotist",
-        "count": 1,
+        "count": 3,
         "kind": "spell"
       },
       {
@@ -9068,13 +8998,18 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Harpie's Feather Storm",
-        "count": 1,
+        "count": 3,
         "kind": "trap"
       },
       {
         "name": "Icarus Attack",
         "count": 1,
         "kind": "trap"
+      },
+      {
+        "name": "Harpies' Hunting Ground",
+        "count": 3,
+        "kind": "spell"
       }
     ],
     "extra": []
@@ -9646,7 +9581,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "spell"
       },
       {
-        "name": "Magician Navigation",
+        "name": "Mirror Force",
         "count": 2,
         "kind": "trap"
       }
@@ -11013,11 +10948,6 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "monster"
       },
       {
-        "name": "Allure of Darkness",
-        "count": 3,
-        "kind": "spell"
-      },
-      {
         "name": "Dark Core",
         "count": 2,
         "kind": "spell"
@@ -11091,6 +11021,11 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "name": "Release from Stone",
         "count": 2,
         "kind": "trap"
+      },
+      {
+        "name": "Cosmic Cyclone",
+        "count": 3,
+        "kind": "spell"
       }
     ],
     "extra": [
@@ -11910,12 +11845,12 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "spell"
       },
       {
-        "name": "Magician Navigation",
+        "name": "Witchcrafter Masterpiece",
         "count": 1,
         "kind": "trap"
       },
       {
-        "name": "Witchcrafter Masterpiece",
+        "name": "Mirror Force",
         "count": 1,
         "kind": "trap"
       }
@@ -11966,7 +11901,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Allure of Darkness",
-        "count": 3,
+        "count": 2,
         "kind": "spell"
       },
       {
@@ -12013,6 +11948,11 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "name": "Spiritual Fire Art - Kurenai",
         "count": 2,
         "kind": "trap"
+      },
+      {
+        "name": "Cosmic Cyclone",
+        "count": 1,
+        "kind": "spell"
       }
     ],
     "extra": [
@@ -12773,7 +12713,7 @@ export const deckRecipes: Record<string, DeckRecipe> = {
       },
       {
         "name": "Allure of Darkness",
-        "count": 3,
+        "count": 2,
         "kind": "spell"
       },
       {
@@ -12815,6 +12755,11 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "name": "You're in Danger!",
         "count": 3,
         "kind": "trap"
+      },
+      {
+        "name": "Cosmic Cyclone",
+        "count": 1,
+        "kind": "spell"
       }
     ],
     "extra": []
@@ -13114,11 +13059,6 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "spell"
       },
       {
-        "name": "Magicalized Fusion",
-        "count": 2,
-        "kind": "spell"
-      },
-      {
         "name": "Spell Power Grasp",
         "count": 1,
         "kind": "spell"
@@ -13149,14 +13089,19 @@ export const deckRecipes: Record<string, DeckRecipe> = {
         "kind": "trap"
       },
       {
-        "name": "Magician Navigation",
+        "name": "Personal Spoofing",
+        "count": 3,
+        "kind": "trap"
+      },
+      {
+        "name": "Mirror Force",
         "count": 2,
         "kind": "trap"
       },
       {
-        "name": "Personal Spoofing",
-        "count": 3,
-        "kind": "trap"
+        "name": "Cosmic Cyclone",
+        "count": 2,
+        "kind": "spell"
       }
     ],
     "extra": [

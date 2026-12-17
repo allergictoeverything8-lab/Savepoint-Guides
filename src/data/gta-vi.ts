@@ -39,7 +39,7 @@ export const gtaViGuide: Guide = {
   edition: "PS5 / Xbox Series · Integrated map route",
   spoilerLevel: "Full story, side-content, and ending spoilers",
   introduction:
-    "One continuous Leonida route and chapter sections that combine every main mission with newly available side missions, bank jobs, Illegal Operations, yellow weapons, easter eggs, and the cash/power gained before the next story step.",
+    "One continuous Leonida route and chapter sections that combine main missions with side missions, bank jobs, Illegal Operations, yellow weapons, easter eggs, and the cash/power gained before the next story step.",
   sections: [
     ...gtaIntegratedSections,
     gtaTipsSection,

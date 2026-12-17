@@ -23,18 +23,18 @@ export const vernworthWalkthroughSections: GuideSection[] = [
         start:
           "After In Dragon’s Wake and the Vernworth interrogation, leave the interrogation room. At night, speak to Captain Brant inside the Stardrop Inn.",
         timing:
-          "Brant is available at night. The young man’s dialogue choice changes the immediate scene, but the guard catches him either way.",
+          "Brant meets you at night. When the young man flees the guard, lie to protect him if you want to befriend Sven.",
         reward:
-          "No separate item reward; opens Brant’s three initial investigations and the route toward the coronation.",
+          "Brant opens three investigations. With the June 2026 update or later, talking to him during this quest also gives you the Eternal Ferrystone.",
         steps: [
           "Leave the interrogation room. When a young man runs past while fleeing a guard, decide whether to lie or tell the truth when questioned. Lying protects him and connects naturally to The Ornate Box.",
           "Go to the Stardrop Inn at night and follow Brant to the private conversation area.",
           "Listen to his plan to build public support and gather evidence against the false Sovran.",
           "Choose one of the three initial topics: monster culling, the queen regent, or the magistrate. Accepting any one completes Seat of the Sovran.",
-          "Return to Brant on later nights to accept the other investigations. The Arisen’s Shadow becomes available as you make progress and should also be completed before Feast of Deception.",
+          "Ask about the remaining topics in the same conversation to accept all three investigations. Watch for The Arisen’s Shadow as you progress in Vernworth.",
         ],
         tips: [
-          "Use benches or the inn to advance time when Brant or another quest NPC is not present. Many ‘missing NPC’ problems are schedule problems, not broken quests.",
+          "Activate the fixed Portcrystals in Vernworth and Melve when you visit. Check for active rescue quests before passing time to meet Brant.",
         ],
       },
       {
@@ -66,7 +66,7 @@ export const vernworthWalkthroughSections: GuideSection[] = [
         start:
           "At the Stardrop Inn at night, choose Tell me of the queen regent. The intended infiltration window is between midnight and dawn.",
         timing:
-          "Short and time-sensitive compared with the other initial assignments. Do it first if you want the simplest route.",
+          "The palace entry window is midnight to dawn. If it is daylight, return the next night.",
         reward: "1,200 XP, 6,500 gold, and a Wakestone.",
         steps: [
           "Go to Vernworth Castle at night. Sonia, a guard allied with Brant, approaches and escorts you to the Guardhouse.",
@@ -90,7 +90,7 @@ export const vernworthWalkthroughSections: GuideSection[] = [
         timing:
           "No individual assignment order is mandatory. Combine Trevo with Vocation Frustration and Harve with Scaly Invaders to avoid repeated travel.",
         reward:
-          "3,000 XP, 7,000 gold, and the Expeditioner’s Cloak. Also sets up The Arisen’s Shadow.",
+          "Launch rewards included 3,000 XP, 7,000 gold and the Expeditioner’s Cloak. The June 2026 update added a portable Portcrystal.",
         steps: [
           "Trevo Mine: travel west/northwest of Vernworth, clear the goblins, rescue the soldiers deeper inside, and collect the greatsword and archistaff chests for Vocation Frustration.",
           "Harve Village: travel west of Vernworth and find Dylan on the shore beside Stormwind Cave. Enter the cave, defeat the saurians, rescue the surviving soldiers, and lead them back toward the entrance. Speak to Dylan again.",
@@ -118,10 +118,10 @@ export const vernworthWalkthroughSections: GuideSection[] = [
           "Kendrick starts The Heel of History. Speak to Harvey and Rick outside and Aimee inside, then follow Kendrick to the ruined tower and enter the Gracious Hand’s Vaults.",
           "Find Malcolm and follow him to the underground library. Return to Waldhar and tell him about the archive.",
           "Escort Waldhar out through the dungeon exit, using the Gaol Key where required. Grabbing and carrying him can speed up the escort.",
-          "After the exterior scene, report to Brant at night.",
+          "Before reporting back to Brant, decide whether to copy his Gaol Key. Return one key to Brant at the Stardrop Inn at night to finish.",
         ],
         tips: [
-          "Keep the Gaol Key. It can help if you are arrested during later palace/masquerade content.",
+          "For a reusable key, have Ibrahim at Checkpoint Rest Town forge a working copy for 5,000 gold. Rescue Rodge before waiting if Prey for the Pack has started.",
           "The Heel of History is mandatory here, not an unrelated side errand. Its archive is the answer to Waldhar’s condition.",
         ],
       },
@@ -132,7 +132,7 @@ export const vernworthWalkthroughSections: GuideSection[] = [
         start:
           "Once the False Sovran topic appears in Brant’s nighttime dialogue, choose Tell me of the False Sovran.",
         timing:
-          "No special time pressure, but completing it supplies a Thief maister, a second Thief teaching, and important false-Sovran evidence.",
+          "Investigate the false Sovran before committing to the coronation. You can still visit the village later for the Thief teachings.",
         reward:
           "1,200 XP, 7,500 gold, Dragon’s Gaze, Blades of the Pyre from Flaude, and Formless Feint from Srail.",
         steps: [
@@ -169,7 +169,7 @@ export const vernworthWalkthroughSections: GuideSection[] = [
         ],
         tips: [
           "The hidden passage becomes unusable once morning arrives, even if you already opened it. Do not wander off after entering.",
-          "If you are arrested, the Gaol Key from The Caged Magistrate can help you free yourself and retrieve confiscated equipment.",
+          "If you are arrested, use a Makeshift Gaol Key or a copy of Brant’s Gaol Key if you made one before returning it.",
         ],
       },
       {
@@ -192,7 +192,7 @@ export const vernworthWalkthroughSections: GuideSection[] = [
           "Return to Brant at night and report the Allard findings. He then directs you toward the coronation and tells you to check on Melve.",
         ],
         tips: [
-          "Before accepting Feast of Deception, clear Readvent of Calamity, Home Is Where the Hearth Is, The Arisen’s Shadow, and any other time-sensitive cleanup.",
+          "Before telling Brant you’re ready for the coronation, finish Readvent of Calamity, The Arisen’s Shadow and The Nameless Village. Check occupied Melve for Home Is Where the Hearth Is.",
         ],
       },
       {
@@ -202,7 +202,7 @@ export const vernworthWalkthroughSections: GuideSection[] = [
         start:
           "Complete An Unsettling Encounter and speak to Brant at night. Equip the Courtly Tunic and Courtly Breeches before telling him you are ready.",
         timing:
-          "Brant explicitly warns you to settle unfinished business. Treat this as the early-game cutoff for the Melve and Arisen’s Shadow content.",
+          "Finish Readvent of Calamity, The Nameless Village and The Arisen’s Shadow before telling Brant you’re ready. Check on Melve for Home Is Where the Hearth Is while you’re here.",
         reward: "5,000 XP and a Portcrystal.",
         steps: [
           "Formally dressed, tell Brant you are ready to attend the coronation.",
@@ -249,25 +249,25 @@ export const vernworthWalkthroughSections: GuideSection[] = [
         type: "callout",
         tone: "warning",
         title: "Do not leave this until after Feast of Deception",
-        body: "After at least one Brant assignment, spend time away and return to Melve to trigger Readvent of Calamity. Complete the chain through Trouble on the Cape and Home Is Where the Hearth Is before Feast. If the dragon does not appear, complete another Brant objective, spend more time away, and try again.",
+        body: "Start Scaly Invaders as you leave Stormwind Cave during Monster Culling. Revisit Melve during Brant’s investigations to trigger Readvent of Calamity. Finish it before committing to the coronation. If the dragon is absent, progress Brant’s investigations and check again.",
       },
       {
         type: "quest",
         id: "readvent-calamity-detailed",
         title: "Readvent of Calamity",
         start:
-          "Reach Vernworth, complete at least one Captain Brant assignment, then return to Melve after several in-game days. A lesser dragon attacks as you arrive.",
+          "While working through Brant’s assignments, revisit Melve after spending time away. A lesser dragon attacking the village signals the start of this quest.",
         timing:
           "Treat Feast of Deception as the practical deadline. The quest also begins Ulrika’s route and the early Mystic Spearhand opportunity.",
         reward:
-          "2,000 XP, 4,500 gold, and the Ring of Grit. Speaking to Sigurd unlocks Mystic Spearhand.",
+          "2,000 XP, 4,500 gold and the Ring of Grit at launch. The June 2026 update added a Guardian’s Tome. Ask Sigurd about his fighting style for Mystic Spearhand.",
         steps: [
           "Defend Melve. Attack the dragon’s swollen pustules or blisters to force its retreat quickly; killing it is optional.",
           "Protect villagers where practical. Ian or Norbert can die, which affects later events in Home Is Where the Hearth Is.",
           "After the battle, find Sigurd, the hooded duospear fighter, and speak to him before leaving Melve. Ask about his fighting style to unlock Mystic Spearhand.",
           "Speak with Lennart and Ulrika, then leave Melve for roughly a day and return to Ulrika’s house, west of the village beside the potion shop.",
           "Enter the indicated room and accept Ulrika’s invitation to stay overnight.",
-          "The next morning, Ulrika is gone. Travel to Harve Village, find her near the village center, and confirm that she is safe.",
+          "The next morning, speak to Lennart and go to Harve. Finish Scaly Invaders if necessary. If Trouble on the Cape starts, join Ulrika’s rescue and speak to her directly during or after it.",
           "Return to Lennart in Ulrika’s old house in Melve and report her whereabouts to finish the quest.",
         ],
         tips: [
@@ -289,7 +289,7 @@ export const vernworthWalkthroughSections: GuideSection[] = [
           "Clear the saurians on Harve’s surface and report to Fyoran.",
           "Leave the immediate area and let about two to three in-game days pass. Do not merely stand beside the nearby campfire and assume it counts as leaving.",
           "Return to Harve and defeat the larger second saurian wave. Kill them promptly to reduce villager casualties.",
-          "Report to Fyoran again. The subsequent confrontation involving Fyoran, Jonas, and Ulrika sets up Trouble on the Cape.",
+          "After the second wave, check whether Ulrika has arrived from Melve. For her route, advance Readvent of Calamity before tackling Trouble on the Cape.",
         ],
         tips: [
           "The efficient route is to have Monster Culling active before clearing Harve. Starting the surface fight without the cave objective can stall the rebuilding sequence.",
@@ -300,9 +300,9 @@ export const vernworthWalkthroughSections: GuideSection[] = [
         id: "trouble-on-the-cape-detailed",
         title: "Trouble on the Cape",
         start:
-          "Finish Scaly Invaders and advance Readvent until Ulrika has moved to Harve. Enter Harve to trigger the argument among Jonas, Fyoran, and Ulrika.",
+          "For Ulrika’s outcome, finish Scaly Invaders and advance Readvent of Calamity until Ulrika has moved to Harve. Watch for the argument in the village.",
         timing:
-          "Required for the clean Ulrika route and for Home Is Where the Hearth Is. No separate hourglass is documented.",
+          "This rescue may begin while Readvent of Calamity is still open. If Ulrika joins you, speak with her during or after the rescue before reporting to Lennart.",
         reward: "1,800 XP, 6,500 gold, and a Ferrystone.",
         steps: [
           "Go to Stormwind Cave, south/below Harve—the same cave used for Monster Culling.",
@@ -319,9 +319,9 @@ export const vernworthWalkthroughSections: GuideSection[] = [
         id: "home-hearth-detailed",
         title: "Home Is Where the Hearth Is",
         start:
-          "Complete Trouble on the Cape and An Unsettling Encounter. Brant then urges you to check on occupied Melve.",
+          "Finish Readvent of Calamity. When Brant suggests you check on Melve after An Unsettling Encounter, return to the occupied village. Complete Trouble on the Cape with Ulrika for her route.",
         timing:
-          "Return immediately after An Unsettling Encounter and before completing Feast of Deception. This is the final major step in Ulrika’s route.",
+          "A convenient time to visit is just before agreeing to attend the coronation. If you already completed Readvent of Calamity, check for the guards at Melve even if you’ve moved on.",
         reward:
           "2,200 XP, 12,000 gold, the Ring of Reassurance, and completion of Ulrika’s romance route.",
         steps: [
@@ -378,7 +378,7 @@ export const vernworthWalkthroughSections: GuideSection[] = [
           "Box route: 900 XP, 4,000 gold, Jasper, Ring of Accrual, Ferrystone, Courtly Tunic, and Courtly Breeches.",
         steps: [
           "Watch Sven’s argument with Auriol. Sven wants the Ornate Box but cannot afford the 1,000-gold price.",
-          "Either give Sven 1,000 gold or buy the box yourself and give it to him. Buying it yourself is cheaper and better rewarded.",
+          "Buy the box and deliver it to Sven for extra items. Alternatively, lend him 1,000 gold for cash repayments.",
           "If you completed Medicament Predicament, Auriol’s 20% discount reduces the box to 800 gold.",
           "On later days, meet Sven beside the Dragon Fountain in the Merchant Quarter during the daytime. Published schedules describe three to four visits.",
           "The box route’s documented reward sequence is Jasper, Ring of Accrual, Ferrystone, and finally the courtly clothes. Keep the clothes for masquerades.",
@@ -424,34 +424,34 @@ export const vernworthWalkthroughSections: GuideSection[] = [
         id: "noble-exchange-detailed",
         title: "A Noble Exchange",
         start:
-          "After Masked Correspondence, attend another Vernworth Hall masquerade at night with the courtly outfit and Eventide Mask.",
+          "After Feast of Deception, return to Vernworth Hall on a masquerade night wearing your courtly outfit and Eventide Mask. Finish Masked Correspondence first for this route.",
         timing:
-          "Reports place it in a limited story window from Nation of the Lambent Flame through A New Godsway. Do not postpone it until the endgame.",
+          "Check during Nation of the Lambent Flame or on a later return to Vernworth before A New Godsway. The exact unlock point varies across guides.",
         reward:
-          "900 XP and a choice-dependent gold reward; the later Paragon Staff purchase opportunity can also be preserved.",
+          "Launch payouts were 900 XP plus 7,500 or 3,000 gold, depending on your choice. Pick the disposal route if you want to buy the staff later.",
         steps: [
           "Speak to the masked man near the entrance. He gives you a Paragon Staff as part of the gift exchange.",
           "Approach other guests so the automatic exchange conversations occur, then move through the hall until Olven announces that the staff was stolen and guests will be searched.",
           "The original donor—the man in the black-and-gold mask with combed-back medium hair—is the thief.",
-          "For the recommended combined route, discard the staff behind the changing-room privacy screen before returning to catch the thief.",
-          "Return and grab or restrain the thief. Submit to the search if required, then leave without attempting to carry the staff out openly.",
-          "After several days, check Ibrahim’s Scrap Store for the Paragon Staff purchase opportunity if you preserved it.",
+          "Choose your priority before the guards search you. For the larger payout, grab the original donor to expose him as the thief.",
+          "For the staff purchase opportunity instead, discard the staff behind the changing room screen and return to the hall for the search.",
+          "After discarding the staff, check Ibrahim’s Scrap Store a few days later if you want to buy it.",
         ],
         choices: [
           {
             label: "Catch the thief while carrying the staff",
             result:
-              "900 XP and 7,500 gold, but you lose the staff permanently and cannot use the later Ibrahim purchase route.",
+              "The staff is confiscated and you get the larger payout.",
           },
           {
             label: "Discard the staff and submit to the search",
             result:
-              "900 XP and 3,000 gold; the thief escapes, but the staff later appears at Ibrahim’s for 60,000 gold.",
+              "The thief gets away. After a few days, look for the staff at Ibrahim’s for 60,000 gold.",
           },
           {
             label: "Discard the staff, then catch the thief",
             result:
-              "Recommended route: catch the thief while preserving the later staff purchase opportunity. Exact combined payout is not consistently listed.",
+              "Some players report getting both benefits. Treat this as an unconfirmed option and use one of the routes above if you need a specific reward.",
           },
         ],
       },
@@ -462,7 +462,7 @@ export const vernworthWalkthroughSections: GuideSection[] = [
         start:
           "Complete The Stolen Throne and An Unsettling Encounter. Visit Wilhelmina’s upstairs room in the Rose Chateau Bordelrie and raise her affinity with Bunches of Flowers until her dialogue becomes personal and ends with ‘Here I am…’. Leave Vernworth, let time pass, return at night, and use the portrait peephole when Rolf says she is occupied.",
         timing:
-          "Once you offer assistance, the investigation has a three-day deadline. The exact late-story cutoff for the peephole setup is uncertain, so start it early and finish immediately.",
+          "You can check her affinity before the coronation. If the scene doesn’t appear, try again immediately after Feast of Deception. Once you offer help, gather the evidence within three in-game days.",
         reward:
           "Best route: 1,200 XP, 8,500 gold, Ring of Benevolence, and Wilhelmina’s romance scene.",
         steps: [
@@ -512,7 +512,7 @@ export const vernworthWalkthroughSections: GuideSection[] = [
         start:
           "Complete Feast of Deception and speak to Sven in his chambers. Complete Masked Correspondence first for the reliable route.",
         timing:
-          "No hourglass, but it is listed as unavailable after A New Godsway. Complete it during the Battahl opening.",
+          "Accept after Feast of Deception. For this route, bring the letter back during your first Battahl trip, before A New Godsway.",
         reward:
           "Full investigation: 4,000 XP, 20,000 gold, and a Ferrystone. Waldhar shortcut: 4,000 XP and 14,000 gold.",
         steps: [
@@ -543,13 +543,13 @@ export const vernworthWalkthroughSections: GuideSection[] = [
         start:
           "Find Glyndwr near Roderick’s Smithy in Vernworth and give him a human-made bow.",
         timing:
-          "No hourglass, but it unlocks A Trial of Archery and is listed for completion before A New Godsway.",
+          "Do this early to open A Trial of Archery and its portable Portcrystal reward.",
         reward:
           "1,600 XP, 8,500 gold, and the Ring of Proximity.",
         steps: [
           "Buy or provide an inexpensive human-made bow. Do not give him a valuable elven bow; nonhuman bows are rejected.",
           "Travel to the Mountain Ruins north of Trevo Mine, northwest of Vernworth.",
-          "Equip Archer or another bow-capable vocation before speaking to Glyndwr.",
+          "At the Vocation Guild, switch to Archer and equip a regular bow before heading out. A magick bow will not work for this demonstration.",
           "Shoot one of the hanging wooden targets so Glyndwr can successfully imitate the technique.",
         ],
         tips: [
@@ -563,7 +563,7 @@ export const vernworthWalkthroughSections: GuideSection[] = [
         start:
           "After Gift of the Bow, return to Vernworth. Glyndwr appears again outside Roderick’s Smithy; allow a couple of days if necessary.",
         timing:
-          "No consistently documented exact timer, but Doireann can die during the escort. Bring a Woodland Wordsmith pawn for Elvish translation.",
+          "Once you get to the ogre, protect Doireann. A Woodland Wordsmith pawn can translate Elvish but is optional.",
         reward:
           "2,800 XP, 16,000 gold, Repeller Bow, and a Portcrystal. Also advances the Archer-maister connection.",
         steps: [
@@ -606,14 +606,14 @@ export const vernworthWalkthroughSections: GuideSection[] = [
         start:
           "Own the Vernworth house through A Place to Call Home. After a few days, read the Warning Notice Issued by Vernworthian Guard on the table near your bed.",
         timing:
-          "A later post-launch quest with multiple stages and nighttime combat. Use a current patch and read follow-up notices at the house.",
+          "Available on updated versions. Fight at night and check your home for a second notice after the hunt.",
         reward:
-          "Listed rewards include 15,000 XP, 25,000 gold, and additional drops or containers. Exact follow-up rewards have changed across updates.",
+          "15,000 XP and 25,000 gold for quest completion. Nearby loot is separate.",
         steps: [
-          "Travel via the River Bridge–Eastern Vernworth oxcart stop, then continue southeast to the marked ruins.",
+          "Take the Melve-bound oxcart from Vernworth and stop at the river bridge in eastern Vernworth. Head southeast to the marked ruins.",
           "Return at night when the corrupted enemies are active.",
-          "Defeat the corrupted beast and its accompanying enemies. Loot the area afterward, including the Wakestone Shard and Rift Crystal reward described by current guides.",
-          "Return home and read the follow-up warning to advance the quest sequence. Consult your journal for the next destination rather than assuming the first hunt is the entire quest.",
+          "Defeat the corrupted beasts. When your journal says to await further tidings, leave the area and let time pass.",
+          "Check your Common Quarter home and read the follow-up warning to complete the quest. A trip to Darkhorde Cave is an optional lead.",
         ],
         tips: [
           "This quest is a good example of why old walkthroughs can disagree: it was added after launch and later patched. Follow the in-game notice if its steps differ from an older guide.",
@@ -659,7 +659,7 @@ export const vernworthWalkthroughSections: GuideSection[] = [
         start:
           "During the day, find Albert telling stories by the Merchant Quarter fountain and speak to Benton, one of the listeners.",
         timing:
-          "Not hourglass-timed, but some outcomes require returning after several days. Finish before A New Godsway.",
+          "Return after a few days if your choice requires a follow-up. This route recommends finishing before A New Godsway.",
         reward:
           "Choice-dependent: 900 XP plus Onyx, gold, or other outcome rewards.",
         steps: [
@@ -672,17 +672,17 @@ export const vernworthWalkthroughSections: GuideSection[] = [
           {
             label: "Give the garb to Hilda",
             result:
-              "Generally treated as the best outcome: Albert abandons begging and attempts honest work. Reward includes Onyx.",
+              "Albert tries honest work. Hilda gives you three Onyx.",
           },
           {
             label: "Give it to Celina",
             result:
-              "Leads to a grim outcome involving Celina and Albert. Reward includes gold and Noonbloom.",
+              "Albert and Celina die. Return to Albert’s house for 3,000 gold and a Noonbloom.",
           },
           {
             label: "Return it to Albert",
             result:
-              "He pays for silence and continues his double life. This is the quickest, neutral resolution and pays gold.",
+              "Albert pays you 5,000 gold to keep his secret and continues his double life.",
           },
         ],
       },
@@ -691,7 +691,7 @@ export const vernworthWalkthroughSections: GuideSection[] = [
         id: "case-sculptors-block-detailed",
         title: "A Case of Sculptor’s Block",
         start:
-          "Speak to Klark outside his estate in Vernworth’s Noble Quarter. The next stage requires access to Bakbattahl.",
+          "Speak to Klark outside his estate in Vernworth’s Noble Quarter. If he hasn’t approached you yet, check again after Feast of Deception. You’ll need access to Bakbattahl.",
         timing:
           "No hourglass. The sculpture requires several days of waiting, so start it when you are already planning other activities.",
         reward:
@@ -715,7 +715,7 @@ export const vernworthWalkthroughSections: GuideSection[] = [
         start:
           "Speak to Daphne, the girl roaming the Slums near the Gracious Hand, and agree to help.",
         timing:
-          "Not failure-timed, but each request advances after waiting. Finish before A New Godsway.",
+          "Allow time between requests. Finish this early if you want to open House of the Blue Sunbright.",
         reward:
           "900 XP, 100 gold, and a Golden Trove Beetle. Unlocks House of the Blue Sunbright.",
         steps: [
@@ -736,7 +736,7 @@ export const vernworthWalkthroughSections: GuideSection[] = [
         start:
           "Complete The Gift of Giving, then return to the stairs between the Slums and Common Quarter until Diana approaches and asks you to visit Townsend’s estate.",
         timing:
-          "No hourglass. Supplying the correct items avoids the later rescue branch.",
+          "Return after about a day. If Sebastian is missing, look for him immediately. Pack all three supplies below to avoid a rescue.",
         reward:
           "900 XP, 3,000 gold, and two Fine Harspud Roborants.",
         steps: [
@@ -781,7 +781,7 @@ export const vernworthWalkthroughSections: GuideSection[] = [
           "Navigate the vault, find Malcolm, and follow him to the hidden archive.",
         ],
         tips: [
-          "This archive is the ‘place with plenty of books’ needed by Waldhar in The Caged Magistrate. It also opens access to Saint of the Slums.",
+          "The archive is Waldhar’s required refuge for The Caged Magistrate. Check for Elena’s scene outside the Gracious Hand when you return to the surface.",
         ],
       },
       {
@@ -789,11 +789,11 @@ export const vernworthWalkthroughSections: GuideSection[] = [
         id: "saint-of-slums-detailed",
         title: "Saint of the Slums",
         start:
-          "After The Heel of History, witness Vlasiy and Elena’s confrontation outside the Gracious Hand, then offer Elena help.",
+          "Witness the argument outside the Gracious Hand in the slums, then speak to Elena and offer to help.",
         timing:
-          "Not hourglass-timed, but several scenes require night and it is listed as lost after A New Godsway.",
+          "The investigation includes nighttime scenes. After Elena’s arrest, act promptly to keep Lubomir alive, even though the quest has already paid out.",
         reward:
-          "1,600 XP and 11,000 gold. An optional 3,000-gold donation is separate.",
+          "1,600 XP and 11,000 gold. Reserve 3,000 gold to hire Radcliff afterward.",
         steps: [
           "Collect three Miasmite from Phantoms at night and give them to Elena. Drops are not guaranteed from every Phantom.",
           "Follow Elena’s tour, then speak with Lubomir. Speak to Lottie outside and return to Lubomir to receive the investigation objective.",
@@ -802,7 +802,7 @@ export const vernworthWalkthroughSections: GuideSection[] = [
           "Go to the Common Quarter square at night and witness Elena’s meeting with Alois. Approach normally rather than attacking or dropping directly into the scene.",
           "Return to Lubomir, then take the Unlabeled Medicine to Radcliff in Checkpoint Rest Town. Wait roughly a day and speak to him again.",
           "Return to the Gracious Hand basement and grab Elena rather than attacking her. The guards then arrest her.",
-          "Speak to Lottie afterward. Optionally contribute 3,000 gold toward medical help and revisit the Gracious Hand for additional closure.",
+          "After the arrest, talk to Lottie outside the Gracious Hand. Go straight back to Radcliff in Checkpoint Rest Town and pay him 3,000 gold to treat the patients. Delaying this follow-up can cost Lubomir his life.",
         ],
         tips: [
           "Do not attempt to apprehend Elena before assembling the evidence; doing so can result in your own arrest.",
@@ -868,12 +868,12 @@ export const vernworthWalkthroughSections: GuideSection[] = [
         start:
           "Approach Morris at his apothecary in Checkpoint Rest Town and pledge assistance after the conversation about Rodge.",
         timing:
-          "Hourglass quest. Approximately two in-game days are reported, but treat that as an upper-bound warning rather than a target. Avoid triggering it until ready.",
+          "Rescue Rodge as soon as this starts. Skip rest stops, forgery waits and other quests until he is back with Morris.",
         reward:
-          "Rodge saved: 4,000 XP, 11,000 gold, and Miracle Roborants. If he dies, only a reduced reward is available.",
+          "Saving Rodge gives you 4,000 XP, 11,000 gold and two Miracle Roborants. If he dies, the reward is reduced.",
         steps: [
-          "Question townspeople. Jacint is the important roaming NPC, moving between the eastern residential area and locations near Ibrahim’s store. Timothy and Alsa provide additional clues.",
-          "Leave town toward the eastern road and cenotaph, then continue past the graveyard marker toward Putrid Cave. Watch for wolves, glowing flowers, and route markers.",
+          "Speak to townspeople if you need clues. You can also go straight to Putrid Cave.",
+          "Follow the road east out of town past the graveyard. Look for blue Moonglow flowers and the cave just past the lake. The petals glow at night, but don’t wait for dark.",
           "Defeat the wolves and find Rodge inside the cave.",
           "Escort Rodge back to Checkpoint Rest Town on foot and without diversions. Watch his pathing; carrying him is a practical workaround.",
           "Deliver him to Morris.",
@@ -903,13 +903,13 @@ export const vernworthWalkthroughSections: GuideSection[] = [
         timing:
           "Not time-limited. It is safe to postpone until you have enough gold for the maximum-reward route.",
         reward:
-          "Everard: 12,000 gold and Ring of Skullduggery. Offulve: 3,000 gold and an Elite Camping Kit. Combined gross gold is 15,000.",
+          "Everard gives the Ring of Skullduggery and Offulve gives an Elite Camping Kit. Their original payouts were 12,000 and 3,000 gold respectively.",
         steps: [
           "Visit Ibrahim’s Scrap Store and buy the genuine Jadeite Orb for 7,500 gold.",
-          "Commission a forgery for 2,000 gold and wait until it is ready.",
-          "Give the genuine orb to Everard, who has it authenticated, and wait for his return.",
-          "Give the forgery to Offulve, who does not immediately authenticate it.",
-          "Collect both rewards. After the 9,500-gold purchase and forgery cost, the net gold gain is 5,500 before any optional tip.",
+          "Commission a forgery for 2,000 gold. If Prey for the Pack is active, rescue Rodge before waiting for the forgery.",
+          "Give the forgery to Offulve. He accepts it without having it authenticated.",
+          "Give the genuine orb to Everard and follow him to Ibrahim for the appraisal.",
+          "At the original payout rates you keep 5,500 gold after the 9,500-gold purchase and forgery cost. Subtract another 500 if you paid for the gaol tip.",
         ],
         tips: [
           "Do not give Everard the forgery; he has it checked and may call the guards. The Sphinx’s Conviction riddle can instead duplicate a genuine orb if you want two real turn-ins.",
@@ -922,23 +922,23 @@ export const vernworthWalkthroughSections: GuideSection[] = [
         start:
           "Wear both the Courtly Tunic and Courtly Breeches, then visit Myrddin’s home in Checkpoint Rest Town. He turns away characters not dressed appropriately.",
         timing:
-          "No hourglass, but several books require travel and Ibrahim’s forgeries take time. Prepare it alongside Spellbound.",
+          "Plan both grimoire quests before handing over any books. Each collector accepts three distinct titles. Trysha needs genuine grimoires.",
         reward:
           "2,100 XP, 11,000 gold, Ares Morpho Robe, and Myrddin’s Chronicle, which teaches Maelstrom.",
         steps: [
           "Speak to Myrddin inside to receive the request for five grimoires.",
           "Find Let There Be Light on the upstairs desk in Myrddin’s own house, using the balcony route or another access method.",
           "Buy Fulminous Shield from Dudley, the wandering trader near Melve’s northern entrance, for about 5,000 gold. Buy anything else you need from him before he moves on.",
-          "Find Nation’s Death Knell in the Ancient Battleground castle or the special Waterfall Cave chest. Another copy is associated with Tolled to Rest’s bell room.",
+          "Two copies of Nation’s Death Knell are available on this route. Take one from the Waterfall Cave chest with Howling Blizzard. At the Ancient Battleground, let Oskar finish his bell rite before taking the other.",
           "Find Howling Blizzard in the Waterfall Cave chest, preparing for its powerful undead encounter. Wendy in the Nameless Village offers a trade alternative, but be careful not to consume a book you still need.",
           "Obtain Towering Earth from Waldhar in the Gracious Hand Vaults after The Caged Magistrate.",
-          "Return the books to Myrddin. For the safest combined rewards, give forgeries to Myrddin and the five originals to Trysha.",
+          "To avoid forgery costs, give Myrddin Let There Be Light, Towering Earth and one Nation’s Death Knell. Reserve Fulminous Shield, Howling Blizzard and the other Nation’s Death Knell for Trysha. Close each turn-in after three books.",
         ],
         choices: [
           {
-            label: "Give Myrddin forgeries and Trysha the originals",
+            label: "Alternative if you only have three different titles",
             result:
-              "Best-documented route for preserving both magical questlines and their rewards.",
+              "Have Ibrahim copy all three before handing any over. Give Myrddin the three copies and Trysha the three originals.",
           },
           {
             label: "Give Trysha forgeries",
@@ -957,7 +957,7 @@ export const vernworthWalkthroughSections: GuideSection[] = [
         start:
           "Reach the Ancient Battleground northeast of Checkpoint Rest Town. Near the eastern approach, hear Oskar calling for help, rescue him, and accept the escort.",
         timing:
-          "No hourglass, but Oskar is vulnerable and the escort has reported bugs. Finish before A New Godsway.",
+          "Protect Oskar and finish the escort in one trip. Keep Nation’s Death Knell in the bell chamber until he finishes.",
         reward:
           "3,000 XP, 9,000 gold, and the Ancient Battleground Key, which opens a nearby room with additional treasure.",
         steps: [
