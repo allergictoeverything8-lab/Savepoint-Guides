@@ -11,6 +11,24 @@ The library currently contains four integrated guides:
 
 Research notes distinguish released content from upcoming DLC and flag details that are still being documented.
 
+## Use the planning tools
+
+Open **Planner & tools** in the sidebar, **Tools** on a phone or the shortcuts above any guide chapter. The game selector changes the active guide. **Set as my current stage** on an itinerary links directly to the corresponding plan.
+
+- **Planner** remembers the route stage, priority and task status for each game. Started time-sensitive activities take priority. In Dragon’s Dogma 2, add your level, vocation, loadout and expansion preference. Level informs the expansion preparation tip. Equipment and quest availability follow the selected story stage.
+- **Before you advance** separates sourced cutoffs, time-sensitive activities, reported guide windows and optional stops. The app cannot observe an in-game clock or save file. Mark accepted quests as started and check your quest log before advancing.
+- **Database** searches claims, quest steps, rewards and locations. Use **Linked sources only** to hide entries without attached evidence. A verification label applies to the individual claim. Suggested ordering is editorial advice. Separate walkthrough notes can still need review.
+- **Equipment** compares selected base-game items by an unenhanced stat, vocation, stage, ownership and spending limits. Check shop availability, enhancement style and special effects in game.
+- **Map** uses an original schematic in Dragon’s Dogma 2 and a route diagram in GTA VI. The locations are planning aids. Use the linked references for precise navigation.
+- **Collection** in Link Evolution supports pasted inventories, a custom Main/Extra/Side list, 125 recipes and pack unlocks. Its [shop index](https://www.linkevolutionpro.com/updated-card-shop-guide) and [March 2020 Ranked list](https://www.linkevolutionpro.com/forbidden-limited-list) are game-specific. The checker tests sizes, combined copies and selected shared-name rules. Confirm card types and playability in the game. You can override a limit, preview optional substitutions and prioritize packs by how many distinct missing cards they cover per DP. Pull rates are unknown.
+
+## Save and sync
+
+- Progress stays local by default. **Sync & backup** exports or merges a Savepoint JSON file without signing in. Use a backup before joining devices. Keep private copies of the file.
+- To opt into sync, choose **Connect to Puter**, sign in, then enable the displayed account on each device. Use the same site and account. Changes sync while the app is open. Wait for **Synced** before switching devices. Puter’s [privacy policy](https://puter.com/privacy) and usage limits apply.
+- Each browser stores a separate copy in Puter KV. The latest timestamp wins for each checkpoint, card count, task or profile field. Lists such as equipped gear, unlocked packs and the custom deck merge as whole fields. Keep device clocks accurate. Disconnection stops future sync on this browser and leaves existing copies in place.
+- The sync transport is checked with simulated clients. To verify a release on two signed-in devices, tick a task on the first device, sync both and check it on the second. Undo there and repeat in reverse.
+
 ## Run locally
 
 ```bash
@@ -67,8 +85,8 @@ The shared UI, search index, routes, and progress calculations will pick up the 
 
 ## Content and progress notes
 
-- Guide progress is stored under the `savepoint-progress-v1` local-storage key.
-- Progress is device- and browser-specific; there is no backend or account sync.
+- The browser imports v1 checklist and last-chapter data into `savepoint-store-v2`. Resetting guide checkpoints leaves planner and collection data alone.
+- Maintain claim evidence in `src/tools/evidence.ts` with a review date, version, game, stage, status and source links. For every new route, check stage assignments in `src/tools/planning.ts` and preserve quest IDs across revisions.
 - External guide references are linked from the relevant source section rather than copied wholesale.
 
 ## Accuracy and regression checks

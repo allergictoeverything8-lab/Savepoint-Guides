@@ -1,12 +1,11 @@
 import { games, getGame } from "./data/games";
 
-const key = "savepoint-last-chapter-v1";
+import { readSlot, saveSlot } from "./saved-state";
 
 function resolvePosition(gameId?: string, sectionId?: string) {
   const game = getGame(gameId);
   if (!game?.guide) return;
-  const section = game.guide.sections.find((entry) => entry.id === sectionId)
-    ?? game.guide.sections[0];
+  const section = game.guide.sections.find((entry) => entry.id === sectionId) ?? game.guide.sections[0];
   if (!section) return;
   return { game, section, path: `/game/${game.id}/${section.id}` };
 }
@@ -18,8 +17,9 @@ export function readingPosition(pathname?: string) {
     if (active) return active;
   }
   try {
-    const [, , savedGame, savedSection] = localStorage.getItem(key)?.split("/") ?? [];
+    const [, , savedGame, savedSection] = readSlot<string>("reading")?.split("/") ?? [];
     const saved = resolvePosition(savedGame, savedSection);
+    if (route === "tools" && saved?.game.id !== gameId) return resolvePosition(gameId);
     if (saved) return saved;
   } catch {
     // Private browsing may disallow storage.
@@ -29,7 +29,7 @@ export function readingPosition(pathname?: string) {
 
 export function rememberChapter(path: string) {
   try {
-    localStorage.setItem(key, path);
+    saveSlot("reading", path);
   } catch {
     // Reading is still available without persistence.
   }

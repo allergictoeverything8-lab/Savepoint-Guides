@@ -143,6 +143,7 @@ export function LibraryPage() {
                   {currentCompleted > 0 ? "Open guide" : "Start guide"}
                   <ArrowRight size={17} />
                 </Link>
+                <Link className="button button--ghost" to={"/tools/"+currentGame.id+"/planner"}>Planner &amp; tools <ArrowUpRight size={15}/></Link>
                 {currentCompleted > 0 && (
                   <button
                     type="button"
@@ -150,7 +151,7 @@ export function LibraryPage() {
                     onClick={() => {
                       if (
                         window.confirm(
-                          `Reset all checklist progress for ${currentGame.title}?`,
+                          `Reset guide checkpoints for ${currentGame.title}? Planner and inventory data will stay saved.`,
                         )
                       ) {
                         resetGame(currentGame.id);

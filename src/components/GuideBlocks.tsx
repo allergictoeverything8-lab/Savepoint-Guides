@@ -20,11 +20,15 @@ import {
 import type { GuideBlock } from "../types";
 import { Link } from "react-router-dom";
 import { getSectionChecklists, percentage } from "../guide-utils";
+import { useSavedState } from "../saved-state";
+import { getGame } from "../data/games";
+import { questKey, route, type Profile, type Tasks } from "../tools/planning";
 import { useProgress } from "../progress";
 import type { GuideSection, SideQuestWalkthrough } from "../types";
 import { classifyQuest, questTypeLabel } from "../quest-classification";
 import { getCardDuelAcquisition } from "../data/yugioh-duel-sources";
 import { getDeckRecipe } from "../data/yugioh-deck-recipes";
+import { checkDeckLimits } from "../tools/limits";
 
 function ProseBlock({
   block,
@@ -228,10 +232,13 @@ function LinksBlock({
 }
 
 function QuestBlock({
-  block,
+  gameId, block,
 }: {
+  gameId: string;
   block: Extract<GuideBlock, { type: "quest" }>;
 }) {
+  const [tasks, update] = useSavedState<Tasks>("tasks",{});
+  const key = questKey(gameId,block.id);
   const questType = block.questType ?? classifyQuest(block.id);
 
   return (
@@ -253,6 +260,23 @@ function QuestBlock({
           )}
         </div>
         <h3>{block.title}</h3>
+        {block.id.includes("-optional-") && !block.id.includes("-dark-arisen-") && <div className="sp-row sp-track">
+          <label className="sp-picker">Planner status
+            <select aria-label={"Planner status for "+block.title} value={tasks[key]??""} onChange={e=>{
+              const status = e.target.value;
+              update(prev=>{
+                const out = {...prev};
+                if (status==="done" || status==="active" || status==="skip") out[key]=status;
+                else delete out[key];
+                return out;
+              });
+            }}>
+              <option value="">Open</option><option value="active">Started</option>
+              <option value="done">Done</option><option value="skip">Skipped</option>
+            </select>
+          </label>
+          <Link className="sp-link" to={"/tools/"+gameId+"/planner"}>Open planner →</Link>
+        </div>}
       </header>
 
       <dl className="quest-meta">
@@ -505,6 +529,8 @@ function DeckBlock({
       <div className="deck-builds">
         {block.builds.map((deck) => {
           const recipe = getDeckRecipe(deck.name);
+          const limits = recipe && checkDeckLimits([...recipe.main, ...recipe.extra]);
+          const extraCount = recipe?.extra.reduce((sum, card) => sum + card.count, 0) ?? 0;
           return (
           <article className="deck-build" key={deck.name}>
             <header className="deck-build__header">
@@ -539,9 +565,33 @@ function DeckBlock({
             )}
             {recipe ? (
               <div className="deck-recipe">
+                {limits && (limits.violations.length > 0 || limits.unknown.length > 0) && (
+                  <aside className="callout callout--warning">
+                    <div className="callout__icon"><TriangleAlert size={18} /></div>
+                    <div>
+                      <h5>Review before Ranked · March 2020 list</h5>
+                      {limits.violations.map(({ name, count, limit }) => (
+                        <p key={name}>
+                          <strong>{name}</strong> · {limit === 0
+                            ? `Forbidden. Replace ${count === 1 ? "this card" : `all ${count} copies`}.`
+                            : `Reduce from ${count} to ${limit} ${limit === 1 ? "copy" : "copies"}.`}
+                        </p>
+                      ))}
+                      {limits.unknown.length > 0 && (
+                        <p>Check these names in the game · {limits.unknown.join(", ")}</p>
+                      )}
+                    </div>
+                  </aside>
+                )}
                 <div className="deck-recipe__header">
-                  <h5>Main Deck · 40 cards</h5>
-                  <span>Suggested counts · check in-game limits</span>
+                  <h5>Main Deck · {recipe.main.reduce((sum, card) => sum + card.count, 0)} cards</h5>
+                  <Link
+                    className="button button--quiet"
+                    aria-label={`Open ${deck.name} in Collection`}
+                    to={`/tools/yugioh-legacy-link-evolution/collection?${new URLSearchParams({ deck: deck.name })}`}
+                  >
+                    Open in Collection <ArrowRight size={14} />
+                  </Link>
                 </div>
                 {(
                   [
@@ -578,8 +628,7 @@ function DeckBlock({
                 {recipe.extra.length > 0 && (
                   <div className="deck-recipe__group deck-recipe__group--extra">
                     <h6>
-                      Extra Deck · {recipe.extra.length} card
-                      {recipe.extra.length === 1 ? "" : "s"}
+                      Extra Deck · {extraCount} card{extraCount === 1 ? "" : "s"}
                     </h6>
                     <ul>
                       {recipe.extra.map((card) => (
@@ -709,6 +758,17 @@ function TreasureBlock({
   );
 }
 
+function PlanStage({gameId, story}: {gameId:string;story:string}) {
+  const [,setProfiles] = useSavedState<Record<string,Partial<Profile>>>("profiles",{});
+  const game = getGame(gameId);
+  if (!game) return null;
+  const index = route(game).stages.findIndex(s => s.story === story);
+  if (index < 0) return null;
+  return <Link className="sp-link" to={"/tools/"+gameId+"/planner"} onClick={()=>{
+    setProfiles(previous=>({...previous,[gameId]:{...previous[gameId],stage:index}}));
+  }}>Set as my current stage →</Link>;
+}
+
 function ItineraryBlock({
   block,
   gameId,
@@ -746,6 +806,7 @@ function ItineraryBlock({
                 </div>
                 <h4>{stage.story}</h4>
                 {stage.summary && <p>{stage.summary}</p>}
+                <PlanStage gameId={gameId} story={stage.story}/>
               </div>
             </header>
 
@@ -991,7 +1052,7 @@ export function GuideBlocks({
           case "links":
             return <LinksBlock block={block} key={key} />;
           case "quest":
-            return <QuestBlock block={block} key={key} />;
+            return <QuestBlock gameId={gameId} block={block} key={key} />;
           case "faq":
             return <FaqBlock block={block} key={key} />;
           case "detour":

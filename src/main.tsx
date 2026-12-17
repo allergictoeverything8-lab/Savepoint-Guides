@@ -4,6 +4,7 @@ import { HashRouter } from "react-router-dom";
 import App from "./App";
 import { ProgressProvider } from "./progress";
 import "./styles.css";
+import "./tools/workspace.css";
 
 createRoot(document.getElementById("root")!).render(
   <StrictMode>

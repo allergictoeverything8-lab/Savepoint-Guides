@@ -1,20 +1,10 @@
 import { useEffect, useState } from "react";
-import {
-  BookOpen,
-  ChevronRight,
-  Compass,
-  HardDrive,
-  Library,
-  Search,
-} from "lucide-react";
-import {
-  Link,
-  NavLink,
-  Outlet,
-  useLocation,
-} from "react-router-dom";
+import { BookOpen, ChevronRight, Compass, Cloud, Route as RouteIcon, Library, Search } from "lucide-react";
+import { Link, NavLink, Outlet, useLocation } from "react-router-dom";
 import { games } from "../data/games";
 import { getGuideItemIds, percentage } from "../guide-utils";
+import { useSync } from "../SyncPage";
+import { useSavedState } from "../saved-state";
 import { useProgress } from "../progress";
 import { SearchDialog } from "./SearchDialog";
 
@@ -23,19 +13,25 @@ import { readingPosition, rememberChapter } from "../reading-position";
 export function AppShell() {
   const [searchOpen, setSearchOpen] = useState(false);
   const location = useLocation();
+  const { label, uid, error, failed } = useSync();
+  useSavedState("reading", "");
+  const inTools = location.pathname.startsWith("/tools/");
   const { countCompleted } = useProgress();
   const position = readingPosition(location.pathname);
   const currentGame = position?.game;
-  const currentItemIds = currentGame?.guide
-    ? getGuideItemIds(currentGame.guide)
-    : [];
+  const planner = "/tools/" + currentGame?.id + "/planner";
+  const currentItemIds = currentGame?.guide ? getGuideItemIds(currentGame.guide) : [];
   const currentCompleted = countCompleted(currentGame?.id ?? "", currentItemIds);
   const currentPercent = percentage(currentCompleted, currentItemIds.length);
 
   useEffect(() => {
     setSearchOpen(false);
-    if (position && location.pathname === position.path) rememberChapter(position.path);
-  }, [location.pathname, position?.path]);
+    if (
+      position &&
+      (location.pathname === position.path || (inTools && readingPosition()?.game.id !== currentGame?.id))
+    )
+      rememberChapter(position.path);
+  }, [location.pathname]);
 
   useEffect(() => {
     const handleShortcut = (event: KeyboardEvent) => {
@@ -61,22 +57,14 @@ export function AppShell() {
 
         <nav className="sidebar__nav" aria-label="Main navigation">
           <p className="nav-label">Workspace</p>
-          <NavLink
-            to="/"
-            end
-            className={({ isActive }) =>
-              `nav-link ${isActive ? "is-active" : ""}`
-            }
-          >
+          <NavLink to="/" end className={({ isActive }) => `nav-link ${isActive ? "is-active" : ""}`}>
             <Library size={18} />
             <span>Library</span>
           </NavLink>
           {position && (
             <NavLink
               to={position.path}
-              className={({ isActive }) =>
-                `nav-link ${isActive ? "is-active" : ""}`
-              }
+              className={({ isActive }) => `nav-link ${isActive ? "is-active" : ""}`}
             >
               <BookOpen size={18} />
               <span>Current guide</span>
@@ -84,15 +72,19 @@ export function AppShell() {
             </NavLink>
           )}
 
+          {currentGame && (
+            <Link className={"nav-link" + (inTools ? " is-active" : "")} to={planner}>
+              <RouteIcon size={18} /> Planner &amp; tools
+            </Link>
+          )}
+          <NavLink className={({ isActive }) => "nav-link" + (isActive ? " is-active" : "")} to="/sync">
+            <Cloud size={18} /> Sync &amp; backup
+          </NavLink>
           <p className="nav-label nav-label--spaced">Your games</p>
           <div className="sidebar-games">
             {games.map((game) => (
               <Link
-                to={
-                  game.guide
-                    ? `/game/${game.id}/${game.guide.sections[0].id}`
-                    : `/game/${game.id}`
-                }
+                to={game.guide ? `/game/${game.id}/${game.guide.sections[0].id}` : `/game/${game.id}`}
                 className="sidebar-game"
                 key={game.id}
               >
@@ -105,13 +97,19 @@ export function AppShell() {
         </nav>
 
         <div className="sidebar__footer">
-          <div className="local-save-card">
-            <HardDrive size={18} />
+          <Link className="local-save-card" to="/sync">
+            <Cloud size={18} />
             <div>
-              <strong>Saved on this device</strong>
-              <span>No account needed. Your checklist progress stays in this browser.</span>
+              <strong>{label}</strong>
+              <span>
+                {failed || error
+                  ? "Check sync and export a backup."
+                  : uid
+                    ? "Manage your connected account."
+                    : "Connect a second device or download a backup."}
+              </span>
             </div>
-          </div>
+          </Link>
         </div>
       </aside>
 
@@ -122,33 +120,29 @@ export function AppShell() {
             <span>savepoint</span>
           </Link>
 
-          <button
-            type="button"
-            className="search-trigger"
-            onClick={() => setSearchOpen(true)}
-          >
+          <button type="button" className="search-trigger" onClick={() => setSearchOpen(true)}>
             <Search size={17} />
             <span>Search guides, quests, checkpoints…</span>
             <kbd>⌘ K</kbd>
           </button>
 
-          <div className="topbar__status">
-            <span className="status-pulse" />
-            Progress saved locally
-          </div>
+          <Link to="/sync" className="topbar__status">
+            <span className="status-pulse" /> {label}
+          </Link>
         </header>
 
         <main className="main-content">
+          {(failed || error) && location.pathname !== "/sync" && (
+            <Link className="sp-warn sp-alert" role="alert" to="/sync">
+              {label} · Open sync &amp; backup →
+            </Link>
+          )}
           <Outlet />
         </main>
       </div>
 
       <nav className="mobile-nav" aria-label="Mobile navigation">
-        <NavLink
-          to="/"
-          end
-          className={({ isActive }) => (isActive ? "is-active" : "")}
-        >
+        <NavLink to="/" end className={({ isActive }) => (isActive ? "is-active" : "")}>
           <Library size={20} />
           <span>Library</span>
         </NavLink>
@@ -157,14 +151,21 @@ export function AppShell() {
           <span>Search</span>
         </button>
         {position && (
-          <NavLink
-            to={position.path}
-            className={({ isActive }) => (isActive ? "is-active" : "")}
-          >
+          <NavLink to={position.path} className={({ isActive }) => (isActive ? "is-active" : "")}>
             <BookOpen size={20} />
             <span>Guide</span>
           </NavLink>
         )}
+        {currentGame && (
+          <Link to={planner} className={inTools ? "is-active" : ""}>
+            <RouteIcon size={20} />
+            <span>Tools</span>
+          </Link>
+        )}
+        <NavLink to="/sync" className={({ isActive }) => (isActive ? "is-active" : "")}>
+          <Cloud size={20} />
+          <span>Sync</span>
+        </NavLink>
       </nav>
 
       <SearchDialog open={searchOpen} onClose={() => setSearchOpen(false)} />
