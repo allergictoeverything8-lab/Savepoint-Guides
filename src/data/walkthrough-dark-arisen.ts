@@ -14,7 +14,7 @@ export const darkArisenWalkthroughSections: GuideSection[] = [
         type: "callout",
         tone: "info",
         title: "What the expansion adds",
-        body: "Dragon’s Dogma 2: Dark Arisen launched on October 9, 2026. It adds the Norgan story campaign, randomized Norgan Relics, new weapon skills and augments, transmog, 12 Lost Rites dungeons across the base-game map, and post-game Rancor encounters. The free title update also added Hard Mode and quality-of-life features for base-game players.",
+        body: "Dragon’s Dogma 2: Dark Arisen launched in October 2026. It adds the Norgan story campaign, randomized Norgan Relics, new weapon skills and augments, transmog, 12 Lost Rites dungeons across the base-game map, and post-game Rancor encounters. The free title update also added Hard Mode and quality-of-life features for base-game players.",
       },
       {
         type: "steps",
@@ -22,7 +22,7 @@ export const darkArisenWalkthroughSections: GuideSection[] = [
         items: [
           {
             title: "Reach Vernworth before the endgame",
-            body: "The DLC becomes available after you reach Vernworth during Seat of the Sovran. Norgan cannot be started from the Unmoored World; use the save carry-over/New Game+ route if your current save is already there.",
+            body: "The DLC becomes available after you reach Vernworth during Seat of the Sovran. Finish Norgan before entering the Unmoored World. If you are already there, finish the base game and return to Vernworth in New Game+. Restarting from a save slot resets story progress and replaces the current run.",
           },
           {
             title: "Start Lost Rites at roughly level 20",
@@ -30,7 +30,7 @@ export const darkArisenWalkthroughSections: GuideSection[] = [
           },
           {
             title: "Clear the accessible Vermund Lost Rites",
-            body: "Devilkin Hollow, Daemon’s Corral, and Sunken Spire provide strong fixed first-clear weapons. Some later doors and final treasure rooms require the Empowered Godsbane Blade, so do not treat every dungeon as immediately completable.",
+            body: "Devilkin Hollow, Daemons’ Corral, and Sunken Spire provide strong fixed first-clear weapons. Some later doors and final treasure rooms require the Empowered Godsbane Blade, so do not treat every dungeon as immediately completable.",
           },
           {
             title: "Start Norgan at the recommended level 40",
@@ -51,12 +51,12 @@ export const darkArisenWalkthroughSections: GuideSection[] = [
           [
             "Norgan / Forsaken Dominion",
             "40",
-            "Bring enhanced equipment, a dependable healer, several weapon skills, Heatstones, and a party that can survive enemies which do not scale down.",
+            "Bring enhanced equipment and a dependable healer. Collect Heatstones in Norgan before long whiteout journeys.",
           ],
           [
             "Into Rancor and Empowered Rancors",
             "Post-Reunion",
-            "Use appraised Norgan gear and upgraded Obelisk skills; Satanachia has no elemental weakness or conventional weak point to exploit.",
+            "Use appraised Norgan gear and upgraded Obelisk skills; target Satanachia’s third eye as the red orb forms.",
           ],
         ],
       },
@@ -124,6 +124,10 @@ export const darkArisenWalkthroughSections: GuideSection[] = [
         title: "Starting and expansion references",
         items: [
           {
+            label: "Capcom — Dark Arisen launch",
+            url: "https://us-store.captown.capcom.com/blogs/news/0000036",
+          },
+          {
             label: "PC Gamer — How to start Dark Arisen",
             url: "https://www.pcgamer.com/games/rpg/dragons-dogma-2-how-to-start-dark-arisen/",
           },
@@ -179,7 +183,7 @@ export const darkArisenWalkthroughSections: GuideSection[] = [
           "The sequential Sphinx chest rewards are a Norgan Portcrystal, 6,000 Rift Crystals, and an Eternal Wakestone. Completion opens Sealed History.",
         steps: [
           "Follow Dorin to the watchtower, climb to the top, and open the chest for the Spirit Compass. Return to him for a climbing hook and follow the compass toward the Shrine of Wisdom.",
-          "For Riddle of the Body, speak to Dwayne at the Norgandian Inn until his dialogue loops, rest until morning, and follow the giant sighting. Team up with Dorin at Nival Gorge Collapse, defeat the Mournful Giant, and present its tusk to the Sage.",
+          "For Riddle of the Body, speak to Dwayne and rest at the Norgandian Inn until you hear the giant. Follow the sighting outside the north exit. Team up with Dorin at Nival Gorge Collapse, defeat the Mournful Giant, and present its tusk to the Sage.",
           "For Riddle of the Soul, enter Beorcan Stronghold, uncover the snow-covered opening southwest of the stronghold, reach the upper courtyard, and defeat Fimbl. Present the Frozen Wyrmslife Crystal to the Sage.",
           "For Riddle of the Will, speak to Polyeidus, return to the Mountain Stronghold, and collect the Decorative Brooch in the central area. Clear the ghoul encounter, then present the brooch to the Sage.",
           "Return to Polyeidus after all three answers and open the corresponding Sphinx reward chests.",
@@ -227,6 +231,30 @@ export const darkArisenWalkthroughSections: GuideSection[] = [
         type: "links",
         title: "Norgan Act I references",
         items: [
+          {
+            label: "Into Indie Games — Ilda’s three deliveries",
+            url: "https://intoindiegames.com/walkthroughs/dragons-dogma-2-dark-arisen-rumbles-in-the-north-walkthrough/",
+          },
+          {
+            label: "Into Indie Games — the hounds and Heatstone gathering",
+            url: "https://intoindiegames.com/walkthroughs/dragons-dogma-2-dark-arisen-seeking-the-sage-walkthrough/",
+          },
+          {
+            label: "GAMES.GG — Sticks and Stones and Ryatt’s turn-in",
+            url: "https://games.gg/dragon-s-dogma-2/guides/dragon-s-dogma-2-dark-arisen-sticks-and-stones-quest/",
+          },
+          {
+            label: "Into Indie Games — Dwayne’s hunts, Village Defense and Flight in the Night",
+            url: "https://intoindiegames.com/walkthroughs/dragons-dogma-2-dark-arisen-sealed-history-walkthrough/",
+          },
+          {
+            label: "VGC — The Truant Soldier and Amos’s location",
+            url: "https://www.videogameschronicle.com/guide/dd2-dark-arisen-where-to-find-amos-the-truant-soldier-quest-guide/",
+          },
+          {
+            label: "IndiaTimes — The Snatching-Beast supply locations",
+            url: "https://sportsrant.indiatimes.com/gaming/dragons-dogma-2-dark-arisen-the-snatching-beast-walkthrough-all-five-supply-pack-locations-and-rewards/articleshow/134857010.html",
+          },
           {
             label: "Game8 — Rumbles in the North",
             url: "https://game8.co/games/Dragons-Dogma-2/archives/630459",
@@ -334,14 +362,14 @@ export const darkArisenWalkthroughSections: GuideSection[] = [
         start:
           "After Reunion, speak to Polyeidus at Castletown Campground, then meet the Pathfinder at Abyss Ridge.",
         timing:
-          "Complete four Rancor Vortexes before opening Nifhel. Satanachia has no weaknesses, resistances, status susceptibility, or ordinary weak points, so prepare for a direct endurance fight.",
+          "Complete four Rancor Vortexes before opening Niflhel. Visit your chosen Obelisks during Ruin-Night for Maister challenges before finishing this fight.",
         reward:
           "500,000 XP, plus additional XP, Discipline Points, and rare Spoils from Satanachia. Victory produces the true ending.",
         steps: [
           "Receive the Soulless Godsbane and use the Eye of the Sphinx from your inventory to reveal purple Rancor Vortex icons on the map.",
           "Clear four Vortex encounters. Each seals the area and sends waves of enemies and several minibosses at the party before awarding its loot.",
-          "Return to the Pathfinder at Abyss Ridge. Brandish the empowered Blade of Rancor at the bridge to open Nifhel, prepare at the nearby camp, and jump from the bridge.",
-          "Defeat Satanachia in Nifhel Depth. Expect a stat-driven fight rather than an elemental or weak-point puzzle; clear the encounter to restore Norgan’s skies and complete the best ending.",
+          "Return to the Pathfinder at Abyss Ridge. Brandish the empowered Blade of Rancor at the bridge to open Niflhel, prepare at the nearby camp, and jump from the bridge.",
+          "Defeat Satanachia in Niflhel Depth. Focus attacks on the third eye during the red-orb cast to interrupt the hex. Winning restores daylight. Using the Blade of Rancor again at Abyss Ridge restarts Ruin-Night until you win another rematch.",
         ],
       },
       {
@@ -404,6 +432,18 @@ export const darkArisenWalkthroughSections: GuideSection[] = [
         title: "Norgan finale references",
         items: [
           {
+            label: "Into Indie Games — Skoll, Aymond, the Blackdog and Soul Searching",
+            url: "https://intoindiegames.com/walkthroughs/dragons-dogma-2-dark-arisen-soul-searching-walkthrough-part-1/",
+          },
+          {
+            label: "Into Indie Games — four vortexes and Satanachia’s third eye",
+            url: "https://intoindiegames.com/walkthroughs/dragons-dogma-2-dark-arisen-into-rancor-walkthrough/",
+          },
+          {
+            label: "AllThings.how — the Blade of Rancor and restarting Ruin-Night",
+            url: "https://allthings.how/dragon-s-dogma-2-dark-arisen-how-to-get-the-blade-of-rancor-and-open-niflhel-into-rancor-walkthrough/",
+          },
+          {
             label: "Game8 — The Castle in the Ice",
             url: "https://game8.co/games/Dragons-Dogma-2/archives/630849",
           },
@@ -437,7 +477,7 @@ export const darkArisenWalkthroughSections: GuideSection[] = [
     kicker: "Expansion · Character power",
     title: "Spoils, randomized Relics, Obelisks, and the Norgan quest sweep",
     summary:
-      "Turn unidentified Spoils into useful equipment, use deterministic crafting as a fallback, unlock all new skill tiers and augments, and track every Norgan side quest.",
+      "Turn unidentified Spoils into useful equipment, use deterministic crafting as a fallback, unlock all new skill tiers and augments, and track Norgan side quests.",
     icon: "gem",
     blocks: [
       {
@@ -450,7 +490,7 @@ export const darkArisenWalkthroughSections: GuideSection[] = [
           },
           {
             title: "Complete Relics of the Past, then appraise with Jiera",
-            body: "Jiera’s appraisal costs Rift Crystals and produces weapons, armor, or Rift Crystals. Norgan relic equipment has randomized stats and skill enhancements and cannot be upgraded by the base-game blacksmith route.",
+            body: "Pay Jiera Rift Crystals to identify equipment. Trading Spoils for Rift Crystals is a separate option. Norgan relic equipment has randomized stats and skill enhancements and cannot be upgraded by the base-game blacksmith route.",
           },
           {
             title: "Use Hal’s crafting to fill bad-luck gaps",
@@ -458,7 +498,7 @@ export const darkArisenWalkthroughSections: GuideSection[] = [
           },
           {
             title: "Invest at Obelisks of Benediction",
-            body: "Buy new vocation skills with Discipline Points and use Offering Flames from Lost Rites to unlock advanced forms. A 7,000-DCP vocation Spoils spawn-rate boost lasts 24 hours and helps target useful gear while farming.",
+            body: "Buy new vocation skills with Discipline Points and use Offering Flames from Lost Rites to unlock advanced forms. The optional 7,000-DCP Spoils bonus is temporary. Buy the permanent stat boost first if you are short on Discipline.",
           },
         ],
       },
@@ -484,8 +524,8 @@ export const darkArisenWalkthroughSections: GuideSection[] = [
           ],
           [
             "Ultimate",
-            "The highest Norgan equipment tier; Ancient equipment can result from appraisal.",
-            "Satanachia in Into Rancor is the currently documented source.",
+            "Special reward associated with an empowered rematch. Ordinary Ancient gear also appears at lower levels.",
+            "Player reports point to Empowered Satanachia. Do not count on Ultimate Spoils from your first story clear or on repeat drops.",
           ],
         ],
       },
@@ -500,9 +540,9 @@ export const darkArisenWalkthroughSections: GuideSection[] = [
         reward:
           "3,000 XP and permanent access to Jiera’s Spoils appraisal.",
         steps: [
-          "Collect the requested relics around the settlement and surrounding Norgan terrain.",
-          "Return them to Jiera and complete the appraisal demonstration.",
-          "Use the Appraisal menu afterward to convert further Spoils into equipment or exchange unwanted pieces for resources.",
+          "Find one unidentified Spoils item. Try the submerged debris in the second waterfall pool at Valgr Ravine.",
+          "Return to Jiera with the item and choose the dialogue about relics. She supplies Rift Crystals for your first appraisal.",
+          "Use Appraise for equipment or trade unneeded Spoils for Rift Crystals.",
         ],
       },
       {
@@ -567,7 +607,7 @@ export const darkArisenWalkthroughSections: GuideSection[] = [
         type: "prose",
         title: "Unlocking skills and new augments",
         body: [
-          "The standard new skill costs 2,500 DCP at the relevant Obelisk. Its advanced form generally costs 5,000 DCP and requires the base version; Trickster receives two base/advanced pairs. After the Norgan main quest, defeating the Maister spirit at the Obelisk unlocks the additional Maister skill. Offering Flames obtained from the nine regular-world Lost Rites unlock advanced forms of base weapon skills.",
+          "Norgan’s Obelisks sell most base skills for 2,500 DCP. Budget 5,000 each for Brontide and Shadebind Bolt. Trickster has two skill lines. Offer one Flame per Obelisk to access the advanced skill and permanent stat increase, each sold separately for 5,000 DCP. Return during Ruin-Night after Reunion to challenge the Maister spirit.",
           "Dark Arisen also adds five treatise-learned augments: Advertence helps reveal previously encountered enemies’ dropped items on the minimap; Fortuity can add chest gold and monster meat drops; Generosity partly shares healing and Stamina recovery with nearby pawns; Lupinity reduces jump and dash Stamina use while accompanied by the hound; and Proficiency reduces the Stamina cost of the highest form of a weapon skill. Read each Treatise, then equip the augment at camp. The Augmentum Scriptura sold by Dwayne for 20 Norgan Ducats raises the equipped-augment cap to seven for the Arisen and main pawn.",
         ],
       },
@@ -611,9 +651,9 @@ export const darkArisenWalkthroughSections: GuideSection[] = [
       {
         type: "checklist",
         id: "da-side-quests",
-        title: "Complete Norgan side-quest index",
+        title: "Norgan side-quest checklist",
         description:
-          "Unlock conditions are based on the expansion quest list. Several quests form chains, so complete prerequisites before advancing too far into the story.",
+          "These are suggested times to check for quests. Some starts depend on where the Commission has moved or whether you have met an NPC. The quest log takes priority if your game shows a different objective.",
         items: [
           {
             id: "da-side-relics-past",
@@ -633,7 +673,7 @@ export const darkArisenWalkthroughSections: GuideSection[] = [
           {
             id: "da-side-vermund",
             label: "Oh, to be in Vermund",
-            detail: "Norgandian Settlement · after Relics of the Past",
+            detail: "Ilda after Rumbles in the North · bring a Rabbit Pelt, Noonbloom and a spare Courtly Tunic",
           },
           {
             id: "da-side-sticks-stones",
@@ -648,7 +688,7 @@ export const darkArisenWalkthroughSections: GuideSection[] = [
           {
             id: "da-side-truant",
             label: "The Truant Soldier",
-            detail: "Norgandian Settlement · after Sealed History · Spoils reward",
+            detail: "Chrona at Mountain Stronghold · rescue Amos northeast of the east exit and check in at Northwall Campground",
           },
           {
             id: "da-side-direwolf",
@@ -658,12 +698,12 @@ export const darkArisenWalkthroughSections: GuideSection[] = [
           {
             id: "da-side-far-shore",
             label: "Reaching the Far Shore",
-            detail: "Norgandian Settlement / Sealed Study · progress Soul Searching · transmog",
+            detail: "Jiera · fight Fimbl and retrieve the tailoring treatise from Lakeside Grotto",
           },
           {
             id: "da-side-flight-night",
             label: "Flight in the Night",
-            detail: "Norgandian Settlement · complete Oh, to be in Vermund and Sealed History · Ilda’s store",
+            detail: "Ilda after Oh, to Be in Vermund · escort her to the Sealed Study at night and return the letter to Dorin",
           },
           {
             id: "da-side-bout-passage",
@@ -673,47 +713,62 @@ export const darkArisenWalkthroughSections: GuideSection[] = [
           {
             id: "da-side-howl-dark",
             label: "A Howl in the Dark",
-            detail: "Northwall Campground · after The Castle in the Ice",
+            detail: "Morgus at Northwall Campground after Sticks and Stones · hunt at night with holy damage",
           },
           {
             id: "da-side-quilt-feather",
             label: "Quilt Me Down With a Feather",
-            detail: "Norgandian Settlement · after The Stranger in the Snowfield · Firebird Cloak",
+            detail: "Aymond after The Castle in the Ice · bring intact plumes from Gagana’s nest",
           },
           {
             id: "da-side-snatching-beast",
             label: "The Snatching-Beast",
-            detail: "Norgan Snowfield · after Sealed History",
+            detail: "Wash at Mountain Stronghold · deliver all five unopened packs at Northwall Campground",
           },
           {
             id: "da-side-hals-treasure",
             label: "Hal’s Treasure Hunt",
-            detail: "Norgandian Settlement · after the village-defense prerequisite · Frostbright Ring",
+            detail: "Hal · check after The Castle in the Ice and Village Defense · Frostbright Ring",
           },
           {
             id: "da-side-keepsake",
             label: "A Keepsake, for Your Sake",
-            detail: "Norgandian Settlement · settlement quests and Into Rancor · Proficiency-related reward",
+            detail: "Consult Polyeidus about the northern tremor · possible Treatise on Proficiency",
           },
           {
             id: "da-side-temple",
             label: "Back to the Temple",
-            detail: "Norgandian Settlement · after Reunion and Quilt Me Down With a Feather · protect Aymond",
+            detail: "Meet Aymond at Castletown Campground after Quilt Me Down with a Feather · protect him at Mordria Temple",
           },
           {
             id: "da-side-beyond",
             label: "Beyond Ruin-Night",
-            detail: "Norgandian Settlement · after Into Rancor",
+            detail: "Norgandian Inn · look for Eir’s letter after daylight returns",
           },
           {
             id: "da-side-hound-bone",
             label: "A Hound and His Bone",
-            detail: "Norgandian Settlement · after A Direwolf Delicacy · Lupinity-related reward",
+            detail: "After A Direwolf Delicacy · track Skoll with Freki and carry him safely home to Ilsa",
+          },
+          {
+            id: "da-side-obelisks",
+            label: "The Obelisks of Benediction",
+            detail: "Find an Obelisk in Norgan · Offering Flames unlock more purchases",
+          },
+          {
+            id: "da-side-village-defense",
+            label: "Village Defense",
+            detail: "Check with Dorin by the settlement bonfire · defend the village overnight",
+          },
+          {
+            id: "da-side-stranger-snowfield",
+            label: "The Stranger in the Snowfield",
+            detail: "Check with Amos after The Truant Soldier · look for Aymond at camps and on the road",
           },
           {
             id: "da-side-no-spoils",
             label: "No Spoils Get Left Behind",
-            detail: "Putrid Copse · after Sealed History · protect Chrona",
+            detail: "Chrona after The Castle in the Ice · recover lost loot in Putrid Copse",
           },
         ],
       },
@@ -721,6 +776,34 @@ export const darkArisenWalkthroughSections: GuideSection[] = [
         type: "links",
         title: "Relic, skill, and quest references",
         items: [
+          {
+            label: "TheClick — Norgan quest index and alternate rewards",
+            url: "https://www.theclick.gg/dragons-dogma-2-norgan-side-quests/",
+          },
+          {
+            label: "AllThings.how — Jiera’s first appraisal",
+            url: "https://allthings.how/dragon-s-dogma-2-dark-arisen-relics-of-the-past-walkthrough-spoils-and-jiera-s-appraisal/",
+          },
+          {
+            label: "VGC — Hal’s Treasure Hunt",
+            url: "https://www.videogameschronicle.com/guide/dd2-dark-arisen-hals-treasure-hunt-quest-guide/",
+          },
+          {
+            label: "VGC — Reaching the Far Shore and tailoring",
+            url: "https://www.videogameschronicle.com/guide/dd2-dark-arisen-transmog-how-to-change-armor-appearance/",
+          },
+          {
+            label: "Push Square — Obelisk map and permanent upgrades",
+            url: "https://www.pushsquare.com/guides/dragons-dogma-2-dark-arisen-all-obelisk-locations-and-vocation-skill-unlocks",
+          },
+          {
+            label: "KeenGamer — Obelisk costs and skill exceptions",
+            url: "https://www.keengamer.com/articles/guides/dragons-dogma-2-dark-arisen-all-obelisk-locations/",
+          },
+          {
+            label: "DD2 field guide — Maister spirits during Ruin-Night",
+            url: "https://dragonsdogma2.org/maister-skills/",
+          },
           {
             label: "Game8 — Spoils explained",
             url: "https://game8.co/games/Dragons-Dogma-2/archives/631338",
@@ -768,11 +851,11 @@ export const darkArisenWalkthroughSections: GuideSection[] = [
           },
           {
             title: "Clear the weapon dungeons first",
-            body: "Devilkin Hollow, Daemon’s Corral, and Sunken Spire supply fixed first-clear weapons. Match the second and third dungeons to your vocation for the biggest immediate upgrade.",
+            body: "Devilkin Hollow, Daemons’ Corral, and Sunken Spire supply fixed first-clear weapons. Match the second and third dungeons to your vocation for the biggest immediate upgrade.",
           },
           {
             title: "Return with the Empowered Godsbane Blade",
-            body: "Interminable Corridor and most Battahl dungeons require it for entry; Daemon’s Corral and Sunken Spire need it for their final rooms. Other dungeons impose party-weight, vocation, loadout, or weapon-skill restrictions.",
+            body: "Interminable Corridor and most Battahl dungeons require it for entry; bring it to open sealed rooms inside Daemons’ Corral and Sunken Spire as well. Other dungeons impose party-weight, vocation, loadout, or weapon-skill restrictions.",
           },
           {
             title: "Finish the Unmoored trio during the endgame",
@@ -791,13 +874,13 @@ export const darkArisenWalkthroughSections: GuideSection[] = [
             "Hexfinger, Dread Tusk, Calycate Scepter, Proving Ground Compass, Offering Flame",
           ],
           [
-            "Daemon’s Corral",
-            "Vermund · Empowered Godsbane Blade for the final room",
+            "Daemons’ Corral",
+            "Vermund · bring the Empowered Godsbane Blade for sealed rooms",
             "Scarbrand, Prickled Pomander, Nerodia, Mystic Eye, Offering Flame",
           ],
           [
             "Sunken Spire",
-            "Vermund · Empowered Godsbane Blade for the final room",
+            "Vermund · bring the Empowered Godsbane Blade for sealed rooms",
             "Memento Draco, Iridian Sigils, Kinslayer, Cavicorn Bow, Staunch Sabatons, Offering Flame",
           ],
           [
@@ -807,12 +890,12 @@ export const darkArisenWalkthroughSections: GuideSection[] = [
           ],
           [
             "Mired Conduit",
-            "Battahl · late-game trial",
+            "Battahl · complete four Lost Rites first",
             "Allegoric Plate, Meteoric Cuisses, Offering Flame",
           ],
           [
             "Embersand Mine",
-            "Battahl · no grimoires or enchanted weapons",
+            "Battahl · remove grimoires, enchanted weapons and elemental weapon skills from the whole party",
             "Glory Laurel, Eldritch Threnody, Canopy of Plenty, Padarn’s Wrap, Offering Flame",
           ],
           [
@@ -823,7 +906,7 @@ export const darkArisenWalkthroughSections: GuideSection[] = [
           [
             "Precipitous Catacombs",
             "Battahl · Arisen must be Archer or Magick Archer",
-            "Catamount Jacket, Glasrew Galea, Ring of Dragonsbane, 26,000 gold, Offering Flame",
+            "Portcrystal and Offering Flame below the Drake arena, plus Catamount Jacket and Glasrew Galea",
           ],
           [
             "Wyrmsblood Arena",
@@ -833,12 +916,12 @@ export const darkArisenWalkthroughSections: GuideSection[] = [
           [
             "Molten Gauntlet",
             "Unmoored World · available only after reaching that endgame state",
-            "Reaper’s Tread, Triumpher’s Guerdon, Treatise on Generosity, plus Evil Eye drops and other chest loot; Ephemeral Key instead of an Offering Flame",
+            "Reaper’s Tread, Triumpher’s Guerdon, Treatise on Generosity, Horns of Moloch and Thorns of Agony",
           ],
           [
             "Seafloor Sepulcher",
             "Unmoored World · complete before the final beacon",
-            "Pyrolytic Cloth, Circumventor’s Burthen, and one vocation weapon chosen with the single-use Ephemeral Key; Ephemeral Key reward",
+            "Pyrolytic Cloth, Circumventor’s Burthen and a choice of vocation weapon. Each Ephemeral Key opens one chest.",
           ],
           [
             "Final Proving Ground",
@@ -851,7 +934,7 @@ export const darkArisenWalkthroughSections: GuideSection[] = [
         type: "callout",
         tone: "warning",
         title: "First-clear loot is one-time; dungeons are repeatable",
-        body: "The nine regular-world dungeons award their unique weapons, armor, rings, and Offering Flames once; the three Unmoored trials use Ephemeral Keys instead. Repeat clears give gold and Ferrystones in the final chest instead, while random loot and upgrade materials such as Brinebeast Ore and Fragments can still be farmed. Most dungeons respawn after two to three in-game days, lose their entry restrictions on later runs, and can rotate bosses; Devilkin Hollow is the exception that remains completed. Do not sell or dismantle a unique reward expecting the same chest to replace it.",
+        body: "Each regular-world trial contains a single Offering Flame. The seabed trials have none. Store unique gear you might want later. When a cleared trial’s map icon signals a reset, inspect its entry conditions and revisit it for materials. Reports differ on Devilkin Hollow’s reset behavior.",
       },
       {
         type: "table",
@@ -890,7 +973,7 @@ export const darkArisenWalkthroughSections: GuideSection[] = [
           },
           {
             id: "da-lr-daemon",
-            label: "Daemon’s Corral",
+            label: "Daemons’ Corral",
             detail: "Vermund · Scarbrand, Prickled Pomander, Nerodia",
           },
           {
@@ -906,17 +989,17 @@ export const darkArisenWalkthroughSections: GuideSection[] = [
           {
             id: "da-lr-mired",
             label: "Mired Conduit",
-            detail: "Battahl",
+            detail: "Battahl · requires four completed Lost Rites",
           },
           {
             id: "da-lr-embersand",
             label: "Embersand Mine",
-            detail: "Battahl · no grimoires or enchanted weapons",
+            detail: "Battahl · remove grimoires, enchanted weapons and elemental weapon skills from the whole party",
           },
           {
             id: "da-lr-shrouded",
             label: "Shrouded Warren",
-            detail: "Battahl · Arisen and main pawn only",
+            detail: "Battahl · Arisen and main pawn only. Search the hidden Lich chamber for the Flame.",
           },
           {
             id: "da-lr-precipitous",
@@ -949,6 +1032,18 @@ export const darkArisenWalkthroughSections: GuideSection[] = [
         type: "links",
         title: "Lost Rites and Hard Mode references",
         items: [
+          {
+            label: "AllThings.how — the Corral’s three pens and Cyclops chamber",
+            url: "https://allthings.how/daemons-corral-walkthrough-in-dragon-s-dogma-2-dark-arisen-cyclops-and-rewards/",
+          },
+          {
+            label: "AllThings.how — Seafloor Sepulcher, Ephemeral Key and weapon enhancement",
+            url: "https://allthings.how/how-to-get-and-upgrade-the-evil-eye-weapon-in-dragon-s-dogma-2-dark-arisen/",
+          },
+          {
+            label: "KeenGamer — trial restrictions and hidden Offering Flames",
+            url: "https://www.keengamer.com/articles/guides/dragons-dogma-2-dark-arisen-all-12-lost-rites-dungeon-locations-and-rewards/",
+          },
           {
             label: "Game8 — Lost Rites locations and rewards",
             url: "https://game8.co/games/Dragons-Dogma-2/archives/625530",

@@ -602,7 +602,7 @@ const fortuneWeaveGuideBase: Guide = {
             { id: "fe-dietrich-complete", label: "Dietrich’s Part I path complete" },
             { id: "fe-theodora-complete", label: "Theodora’s Part I path complete" },
             { id: "fe-leda-complete", label: "Leda’s Part I path complete" },
-            { id: "fe-war-complete", label: "Part II: War complete" },
+            { id: "fe-war-complete", label: "Part II · War cleared or skipped for each army I want in Part III" },
             { id: "fe-salvation-complete", label: "Part III: Salvation complete" },
             { id: "fe-survivors", label: "Aswan, Tahonia, and Klapka survivor conditions checked" },
           ],
@@ -696,7 +696,7 @@ const fortuneWeaveGuideBase: Guide = {
             {
               question: "Can I reach the ending without doing everything?",
               answer:
-                "Yes. One Part I path can unlock Part II, and later War paths can be skipped. That is faster but less complete and gives you less control over unit development.",
+                "Yes. One Part I path opens War. To bring all four armies into Part III, clear War for each leader. After the first War run, use the in-game Skip option for subsequent paths if you want the EXP without playing the battles manually.",
             },
             {
               question: "Casual or Classic?",
@@ -786,6 +786,30 @@ export const fireEmblemFortunesWeaveGuide: Guide = {
   ...fortuneWeaveGuideBase,
   sections: [
     ...fireEmblemIntegratedSections,
+    {
+      id: "fe-progress",
+      navLabel: "Progress",
+      kicker: "Route tracker",
+      title: "Campaign and Paralogues",
+      summary: "Track the four paths, the endgame and the nine base-game Paralogues.",
+      icon: "list",
+      blocks: [
+        ...orderedSections.flatMap((section) =>
+          section.blocks.filter((block) => block.type === "checklist"),
+        ),
+        {
+          type: "links",
+          title: "Campaign references",
+          items: [{
+            label: "RPG Site · War and army carryover",
+            url: "https://www.rpgsite.net/guide/21325-fire-emblem-fortunes-weave-part-2-war-walkthrough",
+          }, {
+            label: "RPG Site · All nine base-game Paralogues",
+            url: "https://www.rpgsite.net/guide/21387-fire-emblem-fortunes-weave-paralogues-how-to-access-all-paralogue-battles-where-to-find-them",
+          }],
+        },
+      ],
+    },
     feTipsSection,
     feBuildsSection,
     dlcFaqSection,

@@ -758,7 +758,7 @@ const yuGiOhGuideBase: Guide = {
           tone: "warning",
           title: "Pack contents are not an online-legal deck list",
           body:
-            "Some cards listed here are Forbidden under the April 2020 Advanced Format list used for online play—for example Pot of Greed, Harpie’s Feather Duster, Graceful Charity, and Heavy Storm. They can remain collection or PvE curiosities, but do not put them into an online deck. Use 1 copy of each Limited card, 2 of each Semi-Limited card, and up to 3 of an Unlimited card.",
+            "A card can appear in a pack even when ranked play restricts it. Check the game’s own list before buying packs for a ranked deck. The April 2020 tabletop TCG list can differ.",
         },
         {
           type: "table",
@@ -1035,6 +1035,19 @@ export const yuGiOhLinkEvolutionGuide: Guide = {
   ...yuGiOhGuideBase,
   sections: [
     ...yuGiOhIntegratedSections,
+    {
+      id: "ygo-scenarios",
+      navLabel: "Scenario index",
+      kicker: "Campaign reference",
+      title: "Campaign scenarios by series",
+      summary: "Check the scenario number, title and duelists when following a pack unlock or replaying a duel. Numbering restarts in each series.",
+      icon: "list",
+      blocks: yuGiOhGuideBase.sections.flatMap((section) =>
+        section.blocks.filter(
+          (block) => block.type === "table" && block.columns[1] === "Scenario",
+        ),
+      ),
+    },
     ygoTipsSection,
     ygoBuildsSection,
     ygoDeckAppendixSection,

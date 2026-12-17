@@ -70,3 +70,7 @@ The shared UI, search index, routes, and progress calculations will pick up the 
 - Guide progress is stored under the `savepoint-progress-v1` local-storage key.
 - Progress is device- and browser-specific; there is no backend or account sync.
 - External guide references are linked from the relevant source section rather than copied wholesale.
+
+## Accuracy and regression checks
+
+Read the [December 2026 review](docs/accuracy-review.md) for corrected examples, scope and unresolved questions. Run `npm test` to validate the exported guide data. The same checks run before `npm run build`. They check internal consistency and selected regressions. New claims about quest triggers, ranked limits or rewards still need evidence for the relevant version of the game.

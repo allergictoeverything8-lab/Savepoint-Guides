@@ -12,6 +12,105 @@ const stageNames = [
   "Unmoored World",
 ];
 
+const stageReferences: { label: string; url: string }[][] = [
+  [
+    {
+      label: "Gamer Guides — Beetle east of Melve and capacity boost",
+      url: "https://www.gamerguides.com/dragons-dogma-2/database/implements/implements/golden-trove-beetle-1",
+    },
+    {
+      label: "Gamer Guides — Waterfall Cave books and Wight",
+      url: "https://www.gamerguides.com/dragons-dogma-2/guide/exploration/caves/waterfall-cave-walkthrough",
+    },
+  ],
+  [
+    {
+      label: "June 2026 patch — Eternal Ferrystone and Portcrystal rewards",
+      url: "https://www.dsogaming.com/patches/dragons-dogma-2-june-10-patch-released-fully-detailed/",
+    },
+    {
+      label: "PowerPyx — Both Trevo Mine weapons",
+      url: "https://www.powerpyx.com/dragons-dogma-2-greatsword-archistaff-location/",
+    },
+    {
+      label: "Gamer Guides — Myfyr chest",
+      url: "https://www.gamerguides.com/dragons-dogma-2/database/weapons/bows/myfyr",
+    },
+    {
+      label: "Gamer Guides — Ring of Awareness chest",
+      url: "https://www.gamerguides.com/dragons-dogma-2/database/armor/rings/ring-of-awareness",
+    },
+  ],
+  [
+    {
+      label: "Gamer Guides — Stormwind Cave",
+      url: "https://www.gamerguides.com/dragons-dogma-2/database/dungeons/vermund-dungeons/stormwind-cave",
+    },
+    {
+      label: "Gamer Guides — Sigurd at the Coastal Hut",
+      url: "https://www.gamerguides.com/dragons-dogma-2/database/locations/points-of-interest/coastal-hut",
+    },
+  ],
+  [
+    {
+      label: "Gamer Guides — Ancient Battleground keys and Infernal Edge",
+      url: "https://www.gamerguides.com/dragons-dogma-2/guide/exploration/miscellaneous/ancient-battlefield-walkthrough-rewards-quests-and-more/",
+    },
+    {
+      label: "GamesRadar+ — How the spy changes your border permit",
+      url: "https://www.gamesradar.com/dragons-dogma-2-arisens-shadow/",
+    },
+    {
+      label: "PowerPyx — Beastren Mask and border crossing",
+      url: "https://www.powerpyx.com/dragons-dogma-2-nation-of-the-lambent-flame-walkthrough/",
+    },
+    {
+      label: "PowerPyx — Rodge’s rescue trigger",
+      url: "https://www.powerpyx.com/dragons-dogma-2-prey-for-the-pack-walkthrough/",
+    },
+  ],
+  [
+    {
+      label: "PowerPyx — Glimmercoal and the Regalia Sword",
+      url: "https://www.powerpyx.com/dragons-dogma-2-dulled-steel-cold-forge-walkthrough/",
+    },
+    {
+      label: "Gamer Guides — Weapon upgrade costs",
+      url: "https://www.gamerguides.com/dragons-dogma-2/database/weapons/swords/",
+    },
+  ],
+  [
+    {
+      label: "GameSkinny — Cinderspine and Molten Fury locations",
+      url: "https://www.gameskinny.com/tips/how-to-find-the-best-endgame-fire-weapons-in-dragons-dogma-2/",
+    },
+    {
+      label: "PowerPyx — Sara’s cave escort and sword hand-in",
+      url: "https://www.powerpyx.com/dragons-dogma-2-steeled-resolve-blazing-forge-walkthrough/",
+    },
+  ],
+  [
+    {
+      label: "Push Square — Sphinx rewards and arrow autosave",
+      url: "https://www.pushsquare.com/guides/dragons-dogma-2-all-sphinx-riddle-answers-locations-and-rewards",
+    },
+    {
+      label: "PowerPyx — A New Godsway and Wyrmslife Crystals",
+      url: "https://www.powerpyx.com/dragons-dogma-2-a-new-godsway-walkthrough/",
+    },
+    {
+      label: "Gamer Guides — Dragonsbreath Tower encounter variants",
+      url: "https://www.gamerguides.com/dragons-dogma-2/guide/exploration/caves/dragonsbreath-tower-walkthrough",
+    },
+  ],
+  [
+    {
+      label: "Gamer Guides — Vanguarder’s Greaves map and stats",
+      url: "https://www.gamerguides.com/dragons-dogma-2/database/armor/leg-armor/vanguarders-greaves/",
+    },
+  ],
+];
+
 const priorityLabel = {
   now: "Detour now",
   "on-the-way": "On the way",
@@ -30,19 +129,15 @@ const summaryRows = dd2TreasuresByStage.flatMap((pickups, stageIndex) =>
 const treasureBlocks: GuideBlock[] = dd2TreasuresByStage.flatMap(
   (pickups, stageIndex) => [
     {
-      type: "prose" as const,
-      title: `${stageIndex + 1}. ${stageNames[stageIndex]}`,
-      body: [
-        `Take these pickups when the route reaches ${stageNames[stageIndex]}. “Detour now” means the power is worth interrupting the story; “On the way” means loot it only while the nearby quest already takes you there; “Come back later” means the reward is not worth forcing at the first opportunity.`,
-      ],
-    },
-    {
       type: "treasure" as const,
       id: `dd2-treasure-stage-${stageIndex + 1}`,
-      title: `${stageNames[stageIndex]}: treasure and power-up pickups`,
-      summary:
-        "A curated power route, not an exhaustive chest list. Each entry explains the exact pickup, when to make the detour, and why the reward matters.",
+      title: `${stageIndex + 1}. ${stageNames[stageIndex]}`,
       pickups,
+    },
+    {
+      type: "links" as const,
+      title: `Sources for ${stageNames[stageIndex]}`,
+      items: stageReferences[stageIndex],
     },
   ],
 );
@@ -53,15 +148,15 @@ export const dd2TreasureRouteSection: GuideSection = {
   kicker: "Dragon’s Dogma 2 · Story-timed pickups",
   title: "Treasure worth leaving the story for",
   summary:
-    "A chronological treasure and power-up route: which chests, fixed crystals, capacity upgrades, vocation unlocks, and enhancement materials are worth a detour, exactly where they are, and when to go get them.",
+    "Selected chests, travel points, vocation unlocks and enhancements in story order. Priorities are recommendations and depend on your party.",
   icon: "gem",
   blocks: [
     {
       type: "callout",
       tone: "tip",
-      title: "Not every chest deserves a detour",
+      title: "Fast travel after the June 2026 update",
       body:
-        "Use this section at each story break. Detour now marks build-changing pickups; On the way marks loot to collect while a quest is already taking you there; Come back later marks rewards that are inefficient or dangerous to force early. The main story route links back here so you can decide before wandering off.",
+        "Talk to Brant during Seat of the Sovran for the reusable Eternal Ferrystone. Activate the new fixed Portcrystals in Melve, Checkpoint Rest Town and Volcanic Island Camp. Reserve your portable crystals for other destinations. On older versions, plan around single-use Ferrystones and fewer fixed stops.",
     },
     {
       type: "links",
@@ -88,43 +183,5 @@ export const dd2TreasureRouteSection: GuideSection = {
       rows: summaryRows,
     },
     ...treasureBlocks,
-    {
-      type: "links",
-      title: "Treasure and location references",
-      items: [
-        {
-          label: "Game8 — Golden Trove Beetles",
-          url: "https://game8.co/games/Dragons-Dogma-2/archives/448466",
-        },
-        {
-          label: "Game8 — Portcrystals",
-          url: "https://game8.co/games/Dragons-Dogma-2/archives/Portcrystals",
-        },
-        {
-          label: "IGN — Myfyr in Forgotten Tunnel",
-          url: "https://www.ign.com/wikis/dragons-dogma-2/Myfyr_(Forgotten_Tunnel)",
-        },
-        {
-          label: "Windows Central — Vernworth Castle Vault",
-          url: "https://www.windowscentral.com/gaming/dont-miss-this-dragons-dogma-2-vernworth-castle-vault-with-lots-of-early-game-loot-heres-how-to-get-in",
-        },
-        {
-          label: "Game8 — Stormwind Cave",
-          url: "https://game8.co/games/Dragons-Dogma-2/archives/451163",
-        },
-        {
-          label: "Game8 — Mountain Base Cave",
-          url: "https://game8.co/games/Dragons-Dogma-2/archives/450947",
-        },
-        {
-          label: "IGN — Weapons and Wyrmfire",
-          url: "https://www.ign.com/wikis/dragons-dogma-2/Weapons",
-        },
-        {
-          label: "Game8 — A New Godsway",
-          url: "https://game8.co/games/Dragons-Dogma-2/archives/A-New-Godsway",
-        },
-      ],
-    },
   ],
 };

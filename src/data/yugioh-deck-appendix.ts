@@ -2,7 +2,6 @@ import type { DeckBuild, GuideBlock, GuideSection } from "../types";
 import { deckBuildsA } from "./yugioh-deck-data-a";
 import { deckBuildsB } from "./yugioh-deck-data-b";
 import { deckBuildsC } from "./yugioh-deck-data-c";
-import { banlist2020Source } from "./banlist-2020";
 import { canonicalCardName, cardNameAliases } from "./yugioh-card-aliases";
 import { getCardDuelAcquisition } from "./yugioh-duel-sources";
 import { packUnlocks, cardAcquisitions } from "./yugioh-card-acquisition";
@@ -15,7 +14,7 @@ import { getDeckRecipe } from "./yugioh-deck-recipes";
  */
 const ownedDeckNotes = [
   "ABC Union",
-  "Vampires with Dreadking Balerdroch and Zombie World support",
+  "Vampires with Doomking Balerdroch and Zombie World support",
   "Blue-Eyes Chaos MAX",
   "Gravekeeper’s",
 ];
@@ -26,9 +25,8 @@ const isOwnedDeck = (deck: DeckBuild) =>
   /gravekeeper|vampire|\babc\b/i.test(`${deck.archetype} ${deck.name}`);
 
 /**
- * April 2020 Advanced Format substitutions. These keep the recommendations
- * legal for Link Evolution online play. Some are sidegrades rather than
- * exact replacements; the legality note on each card explains the change.
+ * Legacy edits made against the tabletop list. They affect the displayed
+ * build notes and are not a validation of the separate recipe data.
  */
 const bannedReplacements: Array<[string, string]> = [
   ["Pot of Greed", "Pot of Duality"],
@@ -161,8 +159,8 @@ function sanitizeDeck(deck: DeckBuild): DeckBuild {
     source: canonicalizeText(replace(deck.source)),
     legalityNote:
       substitutions.size > 0
-        ? `April 2020 substitutions: ${Array.from(substitutions).join("; ")}.`
-        : "April 2020 list checked; no forbidden cards in the shell.",
+        ? `Earlier edits based on the tabletop list included ${Array.from(substitutions).join(", ")}. Check the in-game limits before ranked play.`
+        : undefined,
   };
 }
 
@@ -273,40 +271,48 @@ const overviewRows = ygoDeckBuilds.map((deck) => [
 export const ygoDeckAppendixSection: GuideSection = {
   id: "ygo-deck-appendix",
   navLabel: "Deck appendix",
-  kicker: `${ygoDeckBuilds.length} exact 40-card recipes`,
+  kicker: `${ygoDeckBuilds.length} suggested 40-card recipes`,
   title: "Deck Build Appendix: anime archetypes and meta engines",
-  summary: `A large, Link Evolution-specific deck-building appendix with ${ygoDeckBuilds.length} complete 40-card Main Deck recipes. Every list has exact copy counts, April 2020 legality, pack/Challenge/Campaign acquisition data, and an Extra Deck section where needed.`,
+  summary: `Explore ${ygoDeckBuilds.length} draft builds with 40-card Main Decks, suggested Extra Decks and reported card locations. The power ratings are opinions. Some combos, card locations and copy limits still need in-game testing.`,
   icon: "sword",
   blocks: [
     {
       type: "callout",
-      tone: "tip",
-      title: "How to use these shells — April 2020 legal",
+      tone: "warning",
+      title: "Check the game’s Forbidden & Limited list before spending DP",
       body:
-        "Every recipe is exactly 40 Main Deck cards, with Extra Deck cards listed separately. Copy counts are exact and already obey the April 2020 Advanced Format list used by Link Evolution online play: Limited cards appear once, Semi-Limited cards twice, and Unlimited cards at up to three copies. Every card shows its booster pack and unlock scenario, plus a Duelist Challenge or campaign duel when one is listed. Use the in-game deck editor as the final check before saving.",
+        "Link Evolution uses its own list for ranked play. Earlier drafts used the April 2020 tabletop TCG list, which can give different answers. None of these builds has been certified for ranked play. In the deck editor, check each card across the Main, Extra and Side Decks combined. Allow zero copies of Forbidden cards, one of Limited cards, two of Semi-Limited cards and three otherwise.",
     },
     {
       type: "callout",
       tone: "info",
-      title: "Already in your collection",
-      body: `The appendix does not duplicate the decks you already own: ${ownedDeckNotes.join(
+      title: "Deck coverage",
+      body: `Decks outside this appendix include ${ownedDeckNotes.join(
         ", ",
-      )}. The remaining shells are intended to be strong and fun first, not claims that every anime theme is top-tier. “Meta pick” is reserved for the strongest Link Evolution-era engines; “Strong rogue” and “Fun rogue” describe the rest.`,
+      )}. The labels describe suggested power levels. Matchups, your available cards and the game’s limits affect each deck’s performance.`,
     },
     {
       type: "callout",
       tone: "info",
-      title: "Card-name and location validation",
+      title: "How to check a card location",
       body:
-        "Card names and acquisition locations were cross-referenced against YGOPRODeck’s Link Evolution location database and Yugipedia’s pack unlock tables. Anime-only or misnamed entries were corrected to real in-game card names; the Sacred Beast shell was removed because its support could not be verified in the database. Per-card locations take precedence over older theme-source summaries. If your version differs, trust the in-game Card Shop and Challenge pools.",
+        "Start with the location beside the individual card. A deck’s theme notes cover only a starting pack. Check the exact card name and the Link Evolution edition in the sources below before grinding a specific opponent.",
     },
     {
       type: "links",
       title: "Find the cards and verify your version",
       items: [
         {
-          label: `Legality baseline — ${banlist2020Source.label}`,
-          url: banlist2020Source.url,
+          label: "Link Evolution Pro — ranked Forbidden & Limited list",
+          url: "https://www.linkevolutionpro.com/forbidden-limited-list",
+        },
+        {
+          label: "Konami — card text and summoning conditions",
+          url: "https://www.db.yugioh-card.com/yugiohdb/card_search.action?request_locale=en",
+        },
+        {
+          label: "Yugipedia — Syrus Truesdale pack, including Cyber Dragon Nova and Cyber Twin Dragon",
+          url: "https://yugipedia.com/wiki/Syrus_Truesdale_pack_(Link_Evolution)",
         },
         {
           label: "YGOProDeck — Link Evolution card and location database",
@@ -339,7 +345,7 @@ export const ygoDeckAppendixSection: GuideSection = {
       tone: "info",
       title: "Save DP with the pack and duel columns",
       body:
-        "Every card in every 40-card recipe lists its booster pack and unlock scenario. Challenge sources marked “2 sources” are confirmed by both YGOPRODeck and Link Evolution Pro; “reported” sources appear in one database. Campaign entries are single-source reports. Uncorroborated API-only Challenge claims were removed. Counts in the pack table are unique cards used by the recipes, not copies to buy; check the in-game pool before farming.",
+        "“2 sources” means both stored datasets name every displayed Challenge opponent for the card. “Reported” means at least one opponent lacks an exact name match, or the location comes from a single source. Campaign locations are single-source reports. Drops are random. The pack table counts distinct card names, regardless of how many copies the recipes suggest.",
     },
     {
       type: "table",

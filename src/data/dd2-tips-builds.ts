@@ -32,7 +32,7 @@ export const dd2TipsSection: GuideSection = {
       items: [
         {
           title: "Use manual saves and safe beds for different jobs",
-          body: "Make a pause-menu manual save before timed quests, major choices, or anything that can kill a quest NPC. Inns and houses provide safer fallback saves. A field autosave can preserve a failed state or an awkward encounter, so reloading alone may not undo it; current versions also offer more save-slot flexibility than launch-era guides describe.",
+          body: "From Title Update 3.2, use Pause → System → Save outside combat for an Interim Save before a risky choice. Each of the three adventure slots has its own Autosave, Interim Save and Last Inn Rest Save. Sleeping at an inn or your dwelling updates the inn checkpoint. Camping does not.",
         },
         {
           title: "Treat an hourglass as an immediate assignment",
@@ -40,7 +40,7 @@ export const dd2TipsSection: GuideSection = {
         },
         {
           title: "Build the party around coverage",
-          body: "Thief into Mystic Spearhand is a smooth Arisen opener, while a Mage main pawn supplies healing, cleansing, boons, and elemental coverage. Hire one frontline pawn and one ranged or elemental pawn rather than four copies of your own role. If you play the healer yourself, bring a Mage from the Rift; do not move the main pawn to Sorcerer unless another reliable healer covers the party.",
+          body: "Try Thief into Mystic Spearhand for the Arisen and Mage for your main pawn. A frontline hire and a ranged attacker cover gaps. If you play Mage yourself, use the extra spot for damage or crowd control. For a Sorcerer main pawn, consider hiring a Mage to keep healing available.",
         },
         {
           title: "Command pawns before fighting their pathing",
@@ -48,31 +48,31 @@ export const dd2TipsSection: GuideSection = {
         },
         {
           title: "Respect the load-bar thresholds",
-          body: "Each party member has a separate load state: Very Light, Light, Average, Heavy, Very Heavy, and Overencumbered. Heavy and Very Heavy slow movement and put more pressure on stamina; Overencumbered removes dashing and jumping. Spread loot across the party, store or sell surplus, and use the Fighter’s Thews augment, carrying rings, and Golden Trove Beetles. Use each beetle from the inventory for a permanent 0.15 kg increase for both the Arisen and main pawn.",
+          body: "Check each character’s load. Heavy and Very Heavy slow movement and make stamina harder to manage. Distribute loot, store surplus and equip carrying rings. Fighter rank 6 offers Thew for 1,800 DCP. Consume a Golden Trove Beetle for a permanent 0.15 kg increase in carrying capacity for both you and your main pawn.",
         },
         {
-          title: "Budget stamina before sprinting, dodging, or climbing",
-          body: "Sprinting, dodging, weapon skills, and clinging all compete for the same stamina pool, and complete exhaustion leaves you exposed. Start climbs and boss attempts at a lighter load, keep a reserve for dismounting or evasion, and use recovery tools such as Controlled Fall and Mystic Spearhand’s Ravinour’s Hond instead of spending the whole bar on offense.",
+          title: "Keep stamina in reserve for a retreat",
+          body: "Save enough stamina to disengage before you exhaust yourself. As a Thief, use Controlled Fall to recover from knockdowns. As a Mystic Spearhand, use Thef’s Hond or Ravinour’s Hond at close range to replenish stamina. A charged barrier protects nearby allies but slows natural stamina recovery.",
         },
         {
           title: "Set up fast travel before an errand needs it",
-          body: "Activate fixed town Portcrystals on arrival, place portable Portcrystals where repeated objectives converge, and use Ferrystones from the map when walking would consume an in-game day. Oxcarts advance time, can be ambushed, and stop working in the Unmoored World. Use the travel options in your version rather than hoarding every Ferrystone for a theoretical emergency.",
+          body: "On the June 2026 update or later, speak to Captain Brant when you reach Vernworth in Seat of the Sovran to receive the reusable Eternal Ferrystone. Activate fixed Portcrystals as you pass and place portable ones near repeated objectives. Check the map for destinations. Oxcarts cost time and stop running in the Unmoored World.",
         },
         {
           title: "Keep a revival plan for important NPCs",
-          body: "Use a Wakestone directly on a fallen NPC, or find the body through the regional morgue or charnel house; Game8 lists a 5,000-gold body-location fee in the relevant interface. Three Wakestone Shards combine into one Wakestone. Act promptly because bodies can eventually be buried, and save the one-use Eternal Wakestone for a mass-casualty emergency rather than an ordinary mistake.",
+          body: "Carry a Wakestone on the Arisen to revive a fallen NPC. Three Wakestone Shards form one. If the body has moved, search the regional morgue or charnel house. Paying the attendant 5,000 gold marks the chosen coffin with a candle. You still need the Wakestone.",
         },
         {
           title: "Level the character and rank the vocation separately",
-          body: "XP raises character level and stats; Discipline Points raise the currently selected vocation and unlock its skills and augments. Switching at a Vocation Guild does not reset either track. Buy the core weapon skills for the role you are actually playing, then favor augments such as Thews, Endurance, Exaltation, Mettle, or Vitality that remain useful after the next vocation swap.",
+          body: "XP raises character level. Earn Discipline Points while using a vocation to rank it up, then spend points at a guild. Changing vocations preserves progress. Start with your main skills, then buy transferable augments such as Mettle for physical defense or Endurance for extra stamina.",
         },
         {
           title: "Put teachings and reusable augments before completionism",
-          body: "A maister teaching and a small set of cross-vocation augments usually improve a build more than buying every skill in the guild. Prioritize the current route’s teachings: Thief techniques in the Nameless Village, Sigurd’s Mystic Spearhand connection after Readvent of Calamity, and vocation-specific maisters as their questlines become available. Fund the next build only when you can equip its weapon and use its core skills.",
+          body: "Get both Thief teachings in the Nameless Village. Ask Sigurd about his fighting style immediately after the dragon battle in Melve to unlock Mystic Spearhand. Its maister skill, Wild Furie, is a separate reward for raising his affinity. Try helping him fight at Dragonsbreath Tower.",
         },
         {
           title: "Camp, rest, and travel at night deliberately",
-          body: "Sleeping at an inn, house, or camp can overwrite an interim save, and Unmoored World destruction is primarily rest-driven. Before resting, check pawns for red or flickering eyes, coughing, headaches, lethargy, or ignored orders; current patches include a direct cure. Night also matters for NPC schedules and exploration: many characters appear only at night, benches or inns advance time, and Golden Trove Beetles glow after dark.",
+          body: "Sleeping advances time and may cost you a timed objective. In the Unmoored World, limit rests until you have dealt with the regional threats. Outside timed quests, plan nighttime visits around NPC schedules and look for glowing Golden Trove Beetles.",
         },
         {
           title: "Retreat while retreat is still cheap",
@@ -84,7 +84,7 @@ export const dd2TipsSection: GuideSection = {
       type: "callout",
       tone: "warning",
       title: "Do not sleep through a possible Dragonsplague outbreak",
-      body: "The plague can incubate before its symptoms are obvious. Red or flickering eyes, headaches, coughing, lethargy, altered or aggressive dialogue, and ignored commands are warning signs; a terminal case can cause a massacre when you rest in town. Current patches provide a direct cure. On older versions, forfeit or dismiss the affected pawn safely, or kill and revive/re-summon them as appropriate.",
+      body: "Look for flickering red eyes, headaches and unusual defiance together. A terminal case can devastate a town when you sleep there. Casual Mode allows recovery without that calamity. From Title Update 3.2, treat an infected pawn with Dragonsbaulk Draught. Check Ibrahim’s Scrap Store or combine a Wyrmslife Crystal with an Allheal Elixir.",
     },
     {
       type: "table",
@@ -101,7 +101,7 @@ export const dd2TipsSection: GuideSection = {
         ],
         [
           "The party keeps running out of stamina on a climb or boss",
-          "Move from Heavy or Very Heavy toward Average or lighter, distribute heavy loot, then invest in Thews, carrying rings, beetles, stamina augments, and a shorter damage rotation.",
+          "Move from Heavy or Very Heavy toward Average or lighter, distribute heavy loot, then invest in Thew, carrying rings, beetles, stamina augments, and a shorter damage rotation.",
         ],
         [
           "The main pawn will not follow commands",
@@ -109,7 +109,7 @@ export const dd2TipsSection: GuideSection = {
         ],
         [
           "A quest NPC is not at the marked location",
-          "Check the time of day, quest prerequisites, and whether an earlier choice changed the schedule. Advance time with a bench or inn, revisit at night if appropriate, and check the morgue before assuming the quest is broken.",
+          "Check the quest prerequisites, NPC schedule and morgue. Before you advance time at a bench or inn, check active hourglass objectives. A long wait may fail one.",
         ],
         [
           "An enemy takes too long and every attempt consumes supplies",
@@ -126,24 +126,28 @@ export const dd2TipsSection: GuideSection = {
       title: "Tips references",
       items: [
         {
-          label: "Game8 — Weight and carrying capacity",
-          url: "https://game8.co/games/Dragons-Dogma-2/archives/448650",
+          label: "Capcom — saves, resting and fast travel restrictions",
+          url: "https://www.capcom-support.com/hc/en-us/articles/13194547904540-Dragon-s-Dogma-2-Frequently-Asked-Questions-All-Platforms",
         },
         {
-          label: "RPS — Dragonsplague identification and removal",
-          url: "https://www.rockpapershotgun.com/dragons-dogma-2-dragonsplague-identify-get-rid-of",
+          label: "Title Update 3.2 — save slots and changes to skills",
+          url: "https://www.pushsquare.com/news/2026/09/colossal-game-changing-dragons-dogma-2-patch-3-2-out-now-on-ps5",
         },
         {
-          label: "Game8 — NPC revival and morgues",
-          url: "https://game8.co/games/Dragons-Dogma-2/archives/448867",
+          label: "Gamer Guides — Fighter’s Thew rank and cost",
+          url: "https://www.gamerguides.com/dragons-dogma-2/database/augments/fighter/thew",
         },
         {
-          label: "PC Invasion — Recovering sold key items",
-          url: "https://www.pcinvasion.com/CAN-YOU-RECOVER-SOLD-ITEMS-IN-DRAGONS-DOGMA-2-ANSWERED/",
+          label: "All Things How — finding and crafting Dragonsbaulk Draught",
+          url: "https://allthings.how/dragon-s-dogma-2-how-to-cure-dragonsplague/",
         },
         {
-          label: "Game8 — Vocation unlocks",
-          url: "https://game8.co/games/Dragons-Dogma-2/archives/446002",
+          label: "Gamer Guides — morgue candles and Wakestones",
+          url: "https://www.gamerguides.com/dragons-dogma-2/guide/walkthrough/achievements/achievement-guide/",
+        },
+        {
+          label: "PowerPyx — vocation unlocks",
+          url: "https://www.powerpyx.com/dragons-dogma-2-how-to-unlock-all-vocations-character-classes/",
         },
       ],
     },
@@ -157,6 +161,6 @@ export const dd2BuildsSection: GuideSection = {
   kicker: "Suggested vocation builds",
   title: "Vocation builds: skills, augments, and maisters",
   summary:
-    "Start with Thief for mobility and weak-point damage, unlock Mystic Spearhand after Readvent of Calamity and switch once its core skills are affordable, and keep a Mage main pawn covering healing and support. The existing build tables, skill priorities, maister routes, prose, and references are preserved; prioritize augments that remain useful across vocation swaps.",
+    "Try Thief for weak-point damage, then unlock Mystic Spearhand after the dragon battle in Melve. Use the six-slot builds and rank costs below to plan your purchases and keep a Mage pawn ready to heal.",
   blocks: buildsDetailed.blocks.map((block) => ({ ...block })),
 };

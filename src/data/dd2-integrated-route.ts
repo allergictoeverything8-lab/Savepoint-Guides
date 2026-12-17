@@ -45,6 +45,7 @@ function fromDetailedQuest(
     steps: block.steps,
     choices: block.choices,
     tips: block.tips,
+    timed: block.timed,
     ...overrides,
   };
 }
@@ -62,9 +63,9 @@ const dd2IntegratedBase: GuideSection[] = [
     id: "dd2-integrated-route",
     navLabel: "Integrated route",
     kicker: "Story + side quests + power",
-    title: "The complete chronological route",
+    title: "A story route with optional power stops",
     summary:
-      "Read this like a traditional story-first FAQ. Follow the numbered main-story checkpoints; when the route says to take a break, use the matching Optional Content chapter for equipment, money, and permanent unlocks, then return at the named story beat. Story-only players can skip every optional chapter.",
+      "Follow the eight stages in order. The numbered detours explain which rewards to aim for and when to come back. Finish active rescues before resting or traveling. Suggested cleanup points leave room for error and may be earlier than a quest’s last possible day.",
     icon: "compass",
     blocks: [
       {
@@ -74,25 +75,26 @@ const dd2IntegratedBase: GuideSection[] = [
         stages: [
           {
             story: "Prologue → Tale’s Beginning → In Dragon’s Wake",
+            timed: ["Ordeals of a New Recruit", "Brothers Brave and Timid"],
             summary:
-              "Create the Arisen, then the main pawn at Borderwatch. Use the road to Vernworth to learn combat and clear the early escorts.",
+              "Create the Arisen and a main pawn. Mark the exact spot where you pick up your first Seeker’s Token in this playthrough. A later Sphinx riddle sends you back there on a timer.",
             objectives: [
               "In Gaoled Awakening, follow Fiska, speak to Rook, carry a boulder back to the marked placement area, take a weapon, and survive the gorgon encounter. Jump at the cliff to finish the escape.",
               "Follow Justinn to Borderwatch for Tale’s Beginning. Create a Mage main pawn for reliable healing, hire one frontline pawn and one ranged or elemental pawn, then sleep at the inn when the guard stops you leaving.",
               "Leave by Borderwatch’s southern gate and go straight to Accardo’s harpy fight for Ordeals of a New Recruit. Return to Phill before doing any shopping or exploration.",
               "Enter Melve, follow the priority markers into the ruins, and attack the dragon during the flashback until it takes your heart. Wake in Ulrika’s house, speak to Lennart at Tristan’s Inn, then find Gregor and Dahlia near the entrance.",
-              "Before accepting Gregor’s departure, find Ian near Tristan’s Inn and finish Brothers Brave and Timid. Fit the other Melve and Borderwatch errands around that escort.",
+              "Activate Melve’s Portcrystal on updated versions. Before leaving with Gregor, look for Ian near the inn and rescue Norbert if offered. Revisit Melve for errands whose NPCs have yet to appear.",
               "Accompany Gregor’s company toward Vernworth. At the rock-blocked river, reveal the Cyclops, break the upstream obstruction to release the water, and keep Gregor’s soldiers alive while damaging the eye and legs.",
-              "Reach Vernworth and answer Captain Brant’s questioning to finish In Dragon’s Wake. At night, meet him in the Stardrop Inn and choose one investigation to complete Seat of the Sovran.",
+              "Reach Vernworth and answer Captain Brant’s questions. The next stage covers his nighttime briefing and the travel item it unlocks.",
             ],
             detour: {
-              title: "Lifetaker and the Borderlands reward sweep",
+              title: "Early rescues and the first step toward Lifetaker",
               when:
                 "After reaching Melve in In Dragon’s Wake, before you leave with Gregor’s company. The Beren follow-up is finished on the Vernworth side of the trip.",
               why:
-                "These are short, local interruptions with permanent power: the Lifetaker greatsword, Ring of Exultation, Homespun Cloak, Stoutness Extract, and the opening steps of the Warrior, Mage, and Sorcerer maister routes. Ordeals of a New Recruit and Brothers Brave and Timid also protect NPC outcomes that matter later.",
+                "The Ring of Exultation and Homespun Cloak are useful early rewards. Starting Beren’s and Trysha’s requests here lets you gather the missing pieces on later trips.",
               returnWhen:
-                "Return to the Vernworth road when Ordeals of a New Recruit, Brothers Brave and Timid, Nesting Troubles, Medicament Predicament, and The Provisioner’s Plight are turned in and Claw Them Into Shape is underway. After the Cyclops, finish Beren’s Final Lesson before starting Brant’s investigation list.",
+                "Finish active rescues before setting out with Gregor. You need Humphrey in Vernworth to advance Claw Them Into Shape. Return to Beren after recruiting him, then revisit Moonglow Garden for Beren’s Final Lesson and Lifetaker.",
             },
             sideQuests: [
               {
@@ -115,7 +117,7 @@ const dd2IntegratedBase: GuideSection[] = [
                 name: "Ordeals of a New Recruit",
                 start: "Phill at Borderwatch’s southern gate after the first night.",
                 finish: "Immediately. Rescue Accardo from harpies south of the outpost before returning to Phill.",
-                reward: "400 XP, Lantern Oil, a small gold reward, and Accardo survives",
+                reward: "400 XP, 100 gold and Lantern Oil in the original release",
                 timed: true,
                 steps: [
                   "Accept Phill’s alarm at the southern gate and run straight south down the main road without clearing roadside camps.",
@@ -124,21 +126,21 @@ const dd2IntegratedBase: GuideSection[] = [
                   "Confirm Accardo is safe, then return to Borderwatch and report to Phill for the Lantern Oil.",
                 ],
                 tips: [
-                  "Do not stop to loot on the way out. Accardo’s survival is the objective, and he can die while you are exploring.",
+                  "Run straight to the fight once Phill asks for help. Leave roadside loot for the return trip.",
                 ],
               },
               {
                 name: "Claw Them Into Shape",
                 start: "Beren at Moonglow Garden, west/southwest of Borderwatch, after early In Dragon’s Wake progress.",
-                finish: "Recruit Humphrey in Vernworth, bring Beren three one-handed swords, then survive the bridge fight and Cyclops scene.",
-                reward: "1,200 XP and 4,500 gold",
+                finish: "Send Humphrey from Vernworth and supply three swords. After the spar, follow Beren to the injured soldier.",
+                reward: "1,200 XP and 4,500 gold in the original release. The June 2026 update adds a Guardian’s Tome.",
                 steps: [
                   "Speak to Beren at Moonglow Garden about his recruiting problem and accept the request.",
                   "Travel to Vernworth’s Merchant Quarter and find Humphrey near Clovis’ Barberie; exhaust his dialogue and tell him about Beren.",
                   "Obtain three one-handed swords from vendors or loot and return them to Beren. Leave and re-enter the area if his dialogue does not advance.",
                   "Spar with Beren and try to force him out of the ring; losing or stepping out does not block completion.",
                   "When Eli calls for help, follow Beren toward the rope bridge and defeat the enemies along the route.",
-                  "Continue through the wounded-soldier and Cyclops scene, then speak to Beren to conclude the quest.",
+                  "Find the injured soldier and listen to the report. The Cyclops fight itself belongs to Beren’s Final Lesson.",
                 ],
                 tips: [
                   "If Beren is absent from his tent, check Borderwatch’s training area and advance time before returning to Moonglow Garden.",
@@ -162,31 +164,31 @@ const dd2IntegratedBase: GuideSection[] = [
               },
               {
                 name: "Spellbound",
-                start: "Trysha at Eini’s house, north of Melve and northwest of Borderwatch, after early In Dragon’s Wake progress.",
-                finish: "Collect five genuine grimoires across later regions and return before A New Godsway. Do not use forgeries on Trysha.",
+                start: "Speak to Trysha alone at Eini’s Home, north of Melve. Come back when her grandparents have stepped outside.",
+                finish: "Give her at least three different genuine grimoires. Keep originals for Trysha if you also want Myrddin’s teaching.",
                 reward: "2,000 XP, 3,000 gold, Cast Stone, Meteoron from Trysha, and Celestial Paean from Eini",
                 steps: [
-                  "Accept Trysha’s request for five grimoires and plan to supply genuine copies for the best ending.",
+                  "Trysha lists five titles. Pick three different originals from the following sources. Before handing them over, have Ibrahim copy those three for Myrddin or reserve a separate set for him.",
                   "Find Let There Be Light in Myrddin’s Home in Checkpoint Rest Town by climbing the damaged right-hand wall to the balcony and searching the study.",
-                  "Buy Fulminous Shield from the camping-kit merchant near Melve’s entrance, or use the stock available in your version.",
-                  "Find Nation’s Death Knell in a second-floor room near the upward stairs in the Ancient Battleground.",
-                  "Prepare for a Lich, then open the glowing chest on Waterfall Cave’s second floor for Howling Blizzard.",
+                  "Buy Fulminous Shield from Dudley in Melve.",
+                  "If you take Nation’s Death Knell from the Ancient Battleground, let Oskar finish ringing the bell in Tolled to Rest first.",
+                  "Waterfall Cave offers a faster pair. The chest on 2F holds Howling Blizzard and Nation’s Death Knell and triggers a Wight encounter.",
                   "Obtain Towering Earth from Waldhar after The Caged Magistrate relocates him to the Gracious Hand’s Vaults.",
-                  "Return all five genuine books to Trysha and let several in-game days pass for her studies.",
+                  "Give Trysha three different originals and confirm that you are done collecting. Leave her to study for several days.",
                   "Return during her uncontrolled casting, evade spells until she tires, then grab her instead of attacking. Return after another day for the conclusion.",
                 ],
                 choices: [
                   {
-                    label: "Give Trysha all five genuine grimoires",
-                    result: "Unlocks the full reward and both maister teachings, Meteoron and Celestial Paean.",
+                    label: "Keep the originals for Trysha",
+                    result: "After you stop her safely, speak to both Trysha and Eini for their teachings. Raise affinity if needed.",
                   },
                   {
-                    label: "Use forgeries or an incomplete set",
-                    result: "Produces a reduced or unfavorable outcome. Save forgeries for Myrddin’s separate appraisal.",
+                    label: "Give Ibrahim’s copies to Myrddin",
+                    result: "Myrddin accepts convincing forgeries. Giving them to Trysha risks losing her teaching.",
                   },
                 ],
                 tips: [
-                  "Do not open Waterfall Cave’s glowing chest while unprepared for a Lich. This is a knowledge quest, not an efficient early gold farm.",
+                  "Keep Trysha’s Turquoise Ring. Wearing it can help explain to Myrddin how you learned Meteoron.",
                 ],
               },
               {
@@ -197,7 +199,7 @@ const dd2IntegratedBase: GuideSection[] = [
                 steps: [
                   "Buy a Fruit Roborant from Runne’s Apothecary, or combine Greenwarish or Morningtide with a dried-fruit ingredient.",
                   "Return to Flora outside the apothecary and hand over the medicine.",
-                  "Collect the Ring of Exultation and keep the apothecary discount in mind for later purchases.",
+                  "Collect the Ring of Exultation. Auriol offers the shop discount in Vernworth.",
                   "After reaching Vernworth, look for Flora near Auriol’s Shop to continue the pawn-specialization connection.",
                 ],
                 tips: [
@@ -239,20 +241,20 @@ const dd2IntegratedBase: GuideSection[] = [
               },
             ],
             power:
-              "A balanced party, the Missive, the Lifetaker, early crafting knowledge, and the first pieces of the Beren/Trysha maister routes.",
+              "You have the party and the first steps toward the Beren and Trysha rewards. Return for Lifetaker after recruiting Humphrey in Vernworth.",
           },
           {
             story: "Seat of the Sovran → first Brant investigations",
             summary:
               "Open the early Vernworth chains now so their waiting periods and item hunts mature while you complete Brant’s short assignments.",
-            timed: ["Disa’s Plot", "Oxcart Courier", "Prey for the Pack", "Till Death Do Us Part"],
+            timed: ["Oxcart Courier", "Prey for the Pack", "Till Death Do Us Part"],
             objectives: [
-              "Leave the interrogation room and decide whether to protect the fleeing young man. At night, meet Captain Brant in the Stardrop Inn, hear his plan, and choose one investigation to complete Seat of the Sovran.",
-              "Return to Brant on later nights to accept Disa’s Plot, Monster Culling, and The Caged Magistrate. Do Disa’s Plot first: enter the castle at night, take the Marcher disguise from the Guardhouse, find the Torn Letter in the 2F Castle Offices, and escape over the rooftops.",
+              "Decide whether to protect the fleeing young man. Meet Brant at the Stardrop Inn at night and accept an investigation. With the June 2026 update, talking to him during Seat of the Sovran gives you the reusable Eternal Ferrystone. Activate Vernworth’s Portcrystal before leaving.",
+              "Ask Brant about Disa’s Plot, Monster Culling and The Caged Magistrate. You can take all three in one visit. For Disa’s Plot, enter between midnight and dawn, take the Marcher armor from the Guardhouse, find the Torn Letter in the upstairs office and escape through the window.",
               "Start Vocation Frustration with Klaus in the Vocation Guild and Roderick at his smithy. Travel west/northwest to Trevo Mine and clear its goblins while Monster Culling is active.",
-              "In Trevo Mine, take the right branch for the Two-Hander greatsword and the lower northern bridge-chamber route for the Grievous Horns archistaff. Rescue the soldiers before leaving.",
+              "In Trevo Mine, take the right fork for the Two-Hander. Go through the door left of its chest, descend to the bottom of the bridge chamber and follow the dark eastern passage for Grievous Horns. Rescue the soldiers before leaving.",
               "Return both weapons to Klaus to unlock Warrior and Sorcerer, then report the Torn Letter to Brant at night. Keep the Marcher armor for later castle infiltration.",
-              "Take the Optional Content 2 break before leaving Vernworth: clear the immediate Oxcart Courier, Prey for the Pack, and Till Death Do Us Part timers, and start the longer item/masquerade chains without trying to finish Battahl-dependent steps early.",
+              "Recruit Humphrey while you’re in the Merchant Quarter. Plan Oxcart Courier for the Melve trip, Till Death Do Us Part for the Misty Marshes and Prey for the Pack for Checkpoint Rest Town. Finish each rescue as soon as you start it.",
             ],
             detour: {
               title: "Warrior, Sorcerer, and Vernworth’s long-tail quest setup",
@@ -261,7 +263,7 @@ const dd2IntegratedBase: GuideSection[] = [
               why:
                 "This break unlocks Warrior and Sorcerer, the archive, courtly/masquerade access, the Vernworth house, early rings, and several gold-rich outcomes. It also starts quests with waiting periods and multi-region item hunts so they are ready when their next NPC appears.",
               returnWhen:
-                "Return to Brant’s story assignments when Vocation Frustration, The Ornate Box, and The Heel of History are secured; the immediate Oxcart, wolf-rescue, and Dullahan timers are resolved; and Gift of the Bow, Saint of the Slums, A Beggar’s Tale, Daphne’s requests, the sculptor, Myrddin, and the Jadeite Orb are started. Finish Battahl- and later-masquerade-dependent steps when their regions open.",
+                "Return to Brant after the Trevo Mine turn-ins and any active rescues. Visit Kendrick for The Heel of History when Waldhar needs a refuge. Use the remaining cards on return trips as their NPCs and prerequisites become available.",
             },
             sideQuests: [
               quest("vocation-frustration-detailed", "Vocation Frustration"),
@@ -283,7 +285,7 @@ const dd2IntegratedBase: GuideSection[] = [
                   "Board the Melve-bound oxcart promptly and choose Doze Off. Resolve any raid without abandoning the delivery.",
                   "Find Lennart in Melve—usually near the village well in the morning—and hand him Margit’s letter.",
                   "Return to Vernworth by oxcart and report to Donovan at the northern station.",
-                  "Collect the 5,000 gold and Miner’s Hosen; completing the delivery also restores normal oxcart use at the station.",
+                  "Collect Donovan’s reward. Activate the town Portcrystals so you can make future trips without waiting on a cart.",
                 ],
                 tips: [
                   "Do not accept this before a long detour. If Donovan is absent, pass time and check again in the morning.",
@@ -304,15 +306,15 @@ const dd2IntegratedBase: GuideSection[] = [
           {
             story: "Monster Culling → return to Melve",
             summary:
-              "This is the first mandatory-feeling power detour. Resolve the dragon and Harve chain before continuing Brant’s list toward the coronation.",
+              "Return to Melve before the coronation for the dragon encounter, then help Ulrika in Harve.",
             objectives: [
-              "Clear all three Monster Culling assignments: the goblins and soldiers in Trevo Mine, the saurians and soldiers in Harve’s Stormwind Cave, and the goblin/saurian freight attack beside the wide eastern wooden bridge.",
-              "Speak to the soldiers after each encounter, then return to Brant at the Stardrop Inn at night to report all three assignments.",
+              "Check the three Monster Culling markers. Finish any outstanding Trevo Mine rescue, clear Stormwind Cave in Harve and protect the freight convoy near the eastern bridge. Speak to each group of soldiers before leaving.",
+              "On the way out of the cave, help Harve with the first Scaly Invaders attack if it triggers. Report all three assignments to Brant at night. From the June 2026 update onward you also get a portable Portcrystal.",
               "After at least one Brant assignment and several days away, return to Melve and trigger Readvent of Calamity. Attack the dragon’s swollen pustules to force a retreat and protect villagers where practical.",
               "Find Sigurd after the battle and ask about his fighting style to unlock Mystic Spearhand. Speak to Lennart and Ulrika, leave for roughly a day, then complete the overnight scene at Ulrika’s house.",
-              "Travel to Harve, confirm Ulrika is safe, and report to Lennart to finish Readvent. Complete Scaly Invaders’ two surface waves with 2–3 days away from Harve between them.",
-              "After Ulrika becomes involved in Harve’s defense, enter Stormwind Cave for Trouble on the Cape, defeat the saurians attacking Zoran, and escort him back so Ulrika becomes chief.",
-              "Before returning to Vernworth, resolve The Arisen’s Shadow from Optional Content 3. Choose Brant’s captured-agent route if you want the flexible Battahl border permit.",
+              "On the return trip, clear the second Scaly Invaders attack if it has appeared. Give the village a few days between waves. Find Ulrika in Harve and make sure you report her safety to Lennart in Melve.",
+              "For Ulrika’s outcome, wait for her to reach Harve before resolving Trouble on the Cape. Join her in Stormwind Cave, defeat the saurians and escort Zoran back to the village.",
+              "Back in Vernworth, check for The Arisen’s Shadow. If it hasn’t triggered, advance Brant’s other investigations and check again before the coronation. Capture the spy if you want the unrestricted border permit.",
             ],
             detour: {
               title: "Mystic Spearhand and Harve before the coronation",
@@ -321,7 +323,7 @@ const dd2IntegratedBase: GuideSection[] = [
               why:
                 "Sigurd supplies the first major advanced-vocation power spike. Harve’s chain adds the Ring of Grit, a Ferrystone, Ulrika’s support and romance route, and protection against villager losses that complicate Home Is Where the Hearth Is.",
               returnWhen:
-                "Return to Vernworth after Readvent of Calamity, Scaly Invaders, and Trouble on the Cape are resolved, Sigurd’s vocation is unlocked, and Bermudo has been dealt with. Do not start Feast of Deception with any of these still open.",
+                "Once you’ve helped Melve and Harve, resume Brant’s investigations in Vernworth. Review The Arisen’s Shadow there and finish the capture route before agreeing to the coronation.",
             },
             sideQuests: [
               quest("readvent-calamity-detailed", "Readvent of Calamity"),
@@ -329,12 +331,12 @@ const dd2IntegratedBase: GuideSection[] = [
               quest("trouble-on-the-cape-detailed", "Trouble on the Cape"),
               {
                 name: "The Arisen’s Shadow",
-                start: "After several Brant assignments, exhaust Brant’s nighttime Stardrop Inn dialogue until he mentions the stalker.",
+                start: "After completing an objective for Brant, walk around Vernworth. Watch for a hooded man tailing you and a warning from your pawns.",
                 finish: "Draw out and grab Bermudo in Vernworth before Feast of Deception. Refuse his bribe, let Brant arrest him, then return after three days for the captured-agent report.",
                 reward: "1,000 XP and 4,000 gold on the capture route; Brant’s flexible Border Entry Permit after the Feast",
-                timed: true,
+                timed: false,
                 steps: [
-                  "Exhaust Brant’s dialogue at the Stardrop Inn at night until he asks you to roam Vernworth and draw out the stalker.",
+                  "Check the Merchant Quarter after advancing Brant’s investigations. You do not need a separate assignment from him to start the pursuit.",
                   "Walk through the city, especially the Common Quarter, and watch for pawn warnings or a hooded man shadowing you.",
                   "When Bermudo approaches, grab him quickly before he can draw his weapons or escape. If he runs, chase and grab rather than attacking him.",
                   "Exhaust his dialogue and refuse to let him go. Demanding compensation instead ends the quest early for 5,000 gold but loses the captured-agent intelligence.",
@@ -361,25 +363,26 @@ const dd2IntegratedBase: GuideSection[] = [
           },
           {
             story: "The Caged Magistrate → The Nameless Village → The Stolen Throne → An Unsettling Encounter",
+            timed: ["Every Rose Has Its Thorn · after offering help"],
             summary:
-              "Finish Brant’s investigations while their linked side quests are available, then close Wilhelmina and the early-story cleanup before the Feast.",
+              "Wrap up Brant’s investigations and the Melve chain. Start building Wilhelmina’s affinity and check whether her investigation is available.",
             objectives: [
-              "For The Caged Magistrate, use Brant’s Gaol Key in Vernworth Castle Gaol Tower, free Waldhar, and learn that he needs a book-filled refuge.",
-              "Complete The Heel of History with Kendrick to open the Gracious Hand Vaults, show Malcolm’s archive to Waldhar, escort him out through the dungeon exit, and report to Brant at night.",
-              "For The Nameless Village, travel through the Eastern Forest around the landslide, exhaust Flaude’s dialogue in the Old Noble Manor, then clear the Depths obstacle course to meet Srail. Return Darragh’s Bill of Arrest to Brant.",
+              "Use Brant’s Gaol Key to speak with Waldhar in Vernworth Castle Gaol Tower. He will agree to leave if you can find him a place with plenty of books.",
+              "Complete The Heel of History with Kendrick. Tell Waldhar about Malcolm’s archive and escort him out. If you want a reusable Gaol Key, have Ibrahim copy it before reporting to Brant, who takes back the original.",
+              "For The Nameless Village, go around the landslide through the Eastern Forest. Speak to Flaude in the Old Noble Manor, then go outside and descend the ladder northwest of the manor. Cross the obstacles, meet Srail and return Darragh’s Bill of Arrest to Brant.",
               "For The Stolen Throne, obtain courtly clothes and Brant’s Eventide Mask. Enter Vernworth Hall on an eligible masquerade night, open the suspicious rear wall, follow the balcony into the Rose Chateau, and report to Brant at night.",
               "For An Unsettling Encounter, enter Allard’s Chambers between midnight and dawn, press the eastern wall’s indented section, take the Battahli-Crested Letter, escape through the window, and report to Brant.",
               "Return to occupied Melve and complete Home Is Where the Hearth Is: enter over the wall or bribe the guard, supply Lennart with four swords, repel the soldiers, then meet Ulrika at Harve’s pier by day and night.",
-              "Use Optional Content 4 for Wilhelmina’s three-day investigation, Waldhar’s spectacles, and the next masquerade exchange. Then equip courtly clothes, make a save, and only then tell Brant you are ready for the coronation.",
+              "Finish Masked Correspondence and check on Wilhelmina. If you offer to help her, finish the evidence hunt within three days. If her scene hasn’t triggered, try again immediately after the Feast. Save before telling Brant you’re ready.",
             ],
             detour: {
               title: "Wilhelmina, court intrigue, and early-story closure",
               when:
                 "Immediately after An Unsettling Encounter and the occupied-Melve return, before telling Brant you are ready for Feast of Deception.",
               why:
-                "This is the last safe break for the Ring of Benevolence, Ring of Accrual, Winter’s Path, the Paragon Staff opportunity, Ulrika’s romance, and several NPC survival outcomes. Wilhelmina’s evidence quest has a real three-day failure window once started.",
+                "Protect Ulrika’s route and the spy investigation before the coronation. Waldhar’s spectacles can be collected on a castle visit. Wilhelmina’s three-day deadline begins when you agree to help.",
               returnWhen:
-                "Return to Brant only when Home Is Where the Hearth Is, Every Rose Has Its Thorn, A Magisterial Amenity, and A Noble Exchange are resolved, and the older Readvent/Harve/Arisen’s Shadow cleanup is no longer pending. Keep the courtly outfit equipped for the Feast.",
+                "Check Readvent of Calamity, The Arisen’s Shadow and Sven’s letter before agreeing to the Feast. Keep your courtly outfit and mask. A Noble Exchange is a later masquerade quest in Optional Content 5.",
             },
             sideQuests: [
               quest("home-hearth-detailed", "Home Is Where the Hearth Is"),
@@ -411,10 +414,9 @@ const dd2IntegratedBase: GuideSection[] = [
                   "This is a separate follow-up, not part of Waldhar’s prison escape. Recheck his dialogue after time has passed if the request is not immediately offered.",
                 ],
               },
-              quest("noble-exchange-detailed", "A Noble Exchange"),
             ],
             power:
-              "Both Thief teachings, the Ring of Accrual, the Ring of Benevolence, and the last major early-story power rewards are now secured.",
+              "Both Thief teachings are available. The Ring of Benevolence depends on completing Wilhelmina’s quest.",
           },
           {
             story: "Feast of Deception → Nation of the Lambent Flame → Bakbattahl",
@@ -423,23 +425,24 @@ const dd2IntegratedBase: GuideSection[] = [
             timed: ["Shadowed Prayers"],
             objectives: [
               "Equip the Courtly Tunic and Courtly Breeches and tell Brant you are ready. Attend the coronation, witness the Godsway and your main pawn’s resistance, then return to the Stardrop Inn and let time pass.",
-              "Meet Brant at night for the Battahl plan and Border Entry Permit. Finish Feast of Deception, travel to Checkpoint Rest Town, and cross with the correct permit, Ibrahim’s Beastren Mask, the royal-carriage infiltration, or another valid route.",
-              "Enter Bakbattahl’s Rockmouse’s Burrow and speak to Menella for the Battahl Residence Permit, completing Nation of the Lambent Flame.",
-              "Start Shadowed Prayers immediately and make an inn save. Attend Nadinia’s morning prayers, identify Herman by his tied-back hair and wounded right arm, and grab him before the scene ends.",
+              "Return to Brant for the entry permit. Before going south, recheck Wilhelmina and Sven. At Checkpoint Rest Town, show the permit. A human with the Beastren Border Entry Permit must also wear a Beastren Mask from Ibrahim. An unrestricted permit works without the mask.",
+              "In Bakbattahl, look for Menella by the Rockmouse’s Burrow tavern and accept the residence permit. For A Noble Exchange, revisit a Vernworth masquerade during the Battahl arc. Try again after advancing the investigation if nobody approaches.",
+              "For Shadowed Prayers, meet Menella at the entrance to Flamebearer Palace. Save before the morning scene. Grab Herman, the man with tied-back hair and a wound on his right arm, before the prayer ends.",
               "For Flickering Shadows, meet the Pathfinder, take a Small Blue Crystal Shard to Ambrosius on Olta’Battahl Coast, consult the Dragonforged at Bay Wayside Shrine, and speak to Oracle Luz at Reverent Shrine to unlock Trickster.",
-              "Continue to Harve’s Rivage Elder and witness the Seafloor Shrine rise. For Convergence, enter the new Stormwind Cave route, follow the blue glimmers, meet Rothais, and receive the Dulled Godsbane Blade.",
-              "Pause before delivering Wyrmslife Crystals. Use Optional Content 5 to resolve the empress follow-up, the Bakbattahl brawl, prisoner choices, and the region’s ring/gold quests.",
+              "Before Convergence, check for unfinished errands, especially The Phantom Oxcart. Continue to Harve’s Rivage Elder and witness the Seafloor Shrine rise. For Convergence, enter the new Stormwind Cave route, follow the blue glimmers, meet Rothais, and receive the Dulled Godsbane Blade.",
+              "A New Godsway begins after Convergence. Take the Dulled Godsbane Blade to Ambrosius in the Forbidden Magick Research Lab. Keep 15 Wyrmslife Crystals for him and finish desired detours before handing them over.",
             ],
             detour: {
               title: "Bakbattahl’s empress, prison, and gold route",
               when:
-                "After Menella’s introduction and Shadowed Prayers, before the Flickering Shadows/Convergence investigation carries you into the 15-crystal endgame preparation.",
+                "After Shadowed Prayers, start the local quests. Pair A Candle in the Storm and the Akakios deliveries with the Volcanic Island trip in the next chapter.",
               why:
                 "This break protects Nadinia, opens Trickster and the empress follow-ups, and supplies the Ring of Amplification, Ring of Momentum, Ring of Purification, Frosted Edges, substantial gold, Hugo’s job options, and the route to Raghnall’s later tower encounter.",
               returnWhen:
-                "Return to the Godsway investigation when Shadowed Prayers is safe, A Candle in the Storm and the prisoner route are underway or resolved, Welcome to Battahl and Tensions on the Highroad are complete, and every expiring Battahl card has been checked before A New Godsway.",
+                "Continue the investigation once Nadinia is safe. Resolve any urgent Hugo chase before resting. Finish The Phantom Oxcart before completing A New Godsway.",
             },
             sideQuests: [
+              quest("noble-exchange-detailed", "A Noble Exchange"),
               quest("shadowed-prayers-detailed", "Shadowed Prayers", { timed: true }),
               quest("candle-in-storm-detailed", "A Candle in the Storm"),
               quest("crossing-in-shadow-detailed", "Crossing in Shadow"),
@@ -472,7 +475,7 @@ const dd2IntegratedBase: GuideSection[] = [
                 steps: [
                   "Speak to Akakios in Bakbattahl’s Mercantile Ward and accept his Letter of Request for Ernesto.",
                   "Travel to Agamen Volcanic Island Camp and deliver Akakios’s letter to Ernesto.",
-                  "Take Ernesto’s follow-up letter east to Barbas at the Agamen Ruins/Excavation Site.",
+                  "Take the Letter of Request east to Barbas just inside the Excavation Site.",
                   "Deliver the second letter to Barbas to complete the quest and receive 2,500 XP, 20,000 gold, and a Ferrystone.",
                 ],
                 tips: [
@@ -488,18 +491,18 @@ const dd2IntegratedBase: GuideSection[] = [
             summary:
               "Use the regional story travel to secure both island vocations, finish the elf/forge chains, and unlock Dwarven enhancements before the late-story cutoff.",
             objectives: [
-              "Reach Agamen Volcanic Island through Drabnir’s Grotto or another valid southern route. On the road west of Volcanic Island Camp, give Gautstafr three wildflowers or herbs and protect him on the escort to Geyser Hamlet.",
+              "You can reach Agamen Volcanic Island early through Drabnir’s Grotto in southern Battahl. Give Gautstafr three herbs, visit Windwalker’s Home, then escort him to the hot springs at Geyser Hamlet.",
               "At Geyser Hamlet, speak to Cliodhna again for Spellbow’s Paradox and Martyr’s Bolt. Supply Lamond with three Newt Liqueurs to unlock Warfarer, then speak again for Grandmaster’s Path and Rearmament.",
               "For A Trial of Archery, hire a Woodland Wordsmith pawn, meet Glyndwr on the Sacred Arbor route, clear the Ancestral Chamber path, and move Doireann away from the ogre when Glyndwr’s arrow makes it release her.",
-              "Advance The Ailing Arborheart through Doireann and Brokkr’s Smithy. For Out of the Forest, Into the Forge, supply a rotten apple and rotten fish, escort Doireann to Sara, and collect all six Scalecinder piles promptly.",
+              "Start The Ailing Arborheart with Doireann. If Sara is busy, finish the two Regalia Sword quests below before asking her for scalecinder.",
               "For Dulled Steel, Cold Forge, take Roman’s sword to Brokkr’s Smithy and gather at least 15 Glimmercoal in Digger’s Ruins. For Steeled Resolve, Blazing Forge, return through Sara’s waiting stages and clear Mountain Base Cave before speaking to her.",
-              "Escort Sara out before the Blazehammer cools, return the Restored Regalia Sword to Roman in Vernworth Castle’s garden, and confirm Sara is free to continue the Arborheart work.",
-              "Leave the island only after Magick Archer, Warfarer, the elf evacuation setup, and Dwarven enhancements are secured or consciously deferred until before A New Godsway’s crystal turn-in.",
+              "Escort Sara out before the Blazehammer cools and return the sword to Roman in Vernworth. Finish the Arborheart chain by giving Doireann a rotten apple and rotten fish. Escort her to Sara, then collect the six green scalecinder piles quickly in the cave.",
+              "Before the 15-crystal turn-in, check your island unlocks, the elf evacuation setup and Dwarven enhancements. The elves and Roman are back in Vermund.",
             ],
             detour: {
               title: "Island vocations and the Regalia forge",
               when:
-                "When Convergence and the Battahl investigation open Agamen Volcanic Island, before delivering the 15 Wyrmslife Crystals.",
+                "Use Drabnir’s Grotto once you can handle the southern Battahl road. You can go before Convergence. The later Spellseal Door route requires the Empowered Godsbane Blade.",
               why:
                 "This is the biggest midgame build break: Magick Archer and Warfarer, Martyr’s Bolt and Rearmament, the Repeller Bow/Heavenly Shot route, Dwarven enhancements, and the elf questline that makes Sacred Arbor’s later evacuation much easier.",
               returnWhen:
@@ -532,14 +535,15 @@ const dd2IntegratedBase: GuideSection[] = [
           },
           {
             story: "A New Godsway → The Guardian Gigantus",
+            timed: ["Riddle of Rumination · seven days"],
             summary:
               "Treat the 15-Wyrmslife turn-in as the conservative cleanup deadline. Finish the build and Sphinx, then use the upper Moonglint Tower threshold for final preparation.",
             objectives: [
               "Before turning in crystals, use Optional Content 7 to finish the Sphinx, remaining maisters/vocation unlocks, romances, and regional quests. Reserve 15 Wyrmslife Crystals for Ambrosius.",
-              "Farm two drakes if necessary: the drake northeast of the Nameless Village and the drake atop Dragonsbreath Tower are practical targets. A Thief can also use Pilfer or Plunder while a drake is down.",
+              "Check your Wyrmslife Crystal total first. Try the dragon at Dragonsbreath Tower southwest of Bakbattahl or the drake at the Ancient Battleground. A Thief can try Pilfer or Plunder. Reserve another eight crystals if buying the Dragonforged’s Unmaking Arrow for Talos.",
               "Deliver 15 crystals to Ambrosius in the Forbidden Magick Research Lab, let a day pass, and return in the morning for the Empowered Godsbane Blade.",
               "Enhance weapons and armor, set vocation skills and augments, fill healing supplies, and make an interim save. Follow Phaesus through the Spellseal Door only when ready for Guardian Gigantus.",
-              "During Guardian Gigantus, attack glowing stakes for Wakestone Shards if desired, but do not treat the construct fight as mandatory. Resolve Raghnall’s Clash and Conclusion on Moonglint Tower if its prerequisites are complete.",
+              "For When Wills Collide, stop Talos early by breaking all the glowing stakes. A fast option for an Archer is the Unmaking Arrow as Talos approaches the bridge. The story advances if you ignore him, but you risk losing that later quest.",
               "Stop before the upper tower objective to rest and resupply. Do not petrify Talos with a Medusa Head if you want When Wills Collide; crossing the upper threshold begins the Legacy transition.",
             ],
             detour: {
@@ -547,7 +551,7 @@ const dd2IntegratedBase: GuideSection[] = [
               when:
                 "After A New Godsway begins but before delivering 15 Wyrmslife Crystals to Ambrosius; Clash and Conclusion is resolved later on Moonglint Tower.",
               why:
-                "The Sphinx supplies the one-use Eternal Wakestone, 100,000 gold, the Ring of Ambition, and other unique rewards. This is also the last safe point to finish maisters, vocation unlocks, romances, and gear before the ending sequence.",
+                "The Sphinx offers a one-use Eternal Wakestone, 100,000 gold, the Ring of Ambition and other rewards. Treat this as a suggested cleanup stop. Individual quests have their own cutoffs.",
               returnWhen:
                 "Return to Ambrosius when all ten Sphinx riddles and the Eternal Wakestone chest are complete, ‘Ware the Corrupted Beasts is resolved, 15 crystals are reserved, and the party is geared. On Moonglint Tower, resolve Raghnall before crossing the upper threshold.",
             },
@@ -559,18 +563,18 @@ const dd2IntegratedBase: GuideSection[] = [
                 reward: "Eternal Wakestone, 100,000 gold, Ring of Ambition, Portcrystal, Sealing Phial, duplicated item, and other riddle rewards",
                 timed: true,
                 steps: [
-                  "Prepare portable Portcrystals, camping supplies, a bow-capable Archer or Warfarer, and a pawn whose Moniker is SphinxParent, SphinxFather, or SphinxMother. Note where you found your first Seeker’s Token.",
-                  "At Mountain Shrine, solve Eyes by taking the Sealing Phial chest just above/behind the opened ruin’s entrance, Madness by placing your main pawn on the pedestal, and Wisdom by using the correctly monikered pawn.",
-                  "For Conviction, offer an accepted item such as a Portcrystal and collect the duplicate. For Rumination, retrieve the Finder’s Token from your first Seeker’s Token location and return within seven in-game days, collecting anything left at Mountain Shrine first.",
-                  "Reach Frontier Shrine by following the river west from below Checkpoint Rest Town’s bridge. Solve Reunion by finding the Sphinx there.",
-                  "For Differentiation, bring the twin shown in the riddle—Dante from Checkpoint Rest Town’s Vermund side or Vergil from the Battahl side—and carry him back with a Ferrystone. For Futility, carry Maurits from Mural Byway to the amphora instead of transporting the fragile vessel.",
-                  "For Recollection, place the number of statues already credited, including Reunion: 6 immediately after Reunion, then 7/8/9 after one/two/three additional Frontier riddles. For Contest, equip the Ring of Derision, defeat or throw the summoned opponent from the arena, then unequip it.",
-                  "After the tenth riddle and reward conversation, switch to Archer or Warfarer and attack promptly. Weaken the Sphinx into the purple-necklace/arrow-ready phase and fire the Unmaking Arrow only after combat has properly started.",
+                  "Mark your first Seeker’s Token location as soon as you collect it. Bring portable Portcrystals, a Ferrystone and a Capcom pawn with the SphinxParent, SphinxFather or SphinxMother moniker. For the arrow finish, bring a physical bow and switch to Archer or Warfarer before the last riddle.",
+                  "For Eyes, turn around inside the opened ruin, loot the chest above the doorway and present the Sealing Phial. For Madness, place your main pawn or beloved on the pedestal. For Wisdom, present the pawn with the Sphinx moniker.",
+                  "Offer a Portcrystal for Conviction to duplicate it. For Rumination, retrieve the Finder’s Token from your first Seeker’s Token location this playthrough and return within seven in-game days. Missing this deadline costs the riddle reward and perfect run, but you can continue.",
+                  "At the bridge below Checkpoint Rest Town, follow the river west to the Frontier Shrine. Finding the Sphinx solves Reunion. Put a portable Portcrystal here for the return trips. The last four riddles arrive in random order.",
+                  "For Differentiation, screenshot the twin. Carry straight-haired Dante from the Vermund side or curly-haired Vergil from the Battahl side and use a Ferrystone. For Futility, bring Maurits from Bakbattahl’s Mural Byway to the fragile amphora.",
+                  "For Recollection on a perfect run, count unlocked chests at both shrines including Reunion (6 to 9). Exclude the current riddle. For Contest, the Sphinx equips the Ring of Derision. Throw your opponent off the cliff, then remove the ring.",
+                  "Before the last riddle, have a bow ready. If Recollection is still pending, consider buying an Unmaking Arrow from the Dragonforged for eight crystals as insurance. When the Sphinx says goodbye, immediately attack her hindquarters with ordinary shots to start combat. Once combat is active, equip the arrow and shoot her animal flank or hind leg. Firing triggers an autosave.",
                   "Collect the Key of Sagacity and use it on the largest chest to obtain the one-use Eternal Wakestone. Finish before the conservative A New Godsway deadline.",
                 ],
                 tips: [
                   "Do not attack before all ten riddles or waste the Unmaking Arrow before combat is active. Make a save before the finale.",
-                  "The ‘Eternal’ Wakestone is one-use. Save it for a mass-casualty event such as terminal Dragonsplague in a populated town.",
+                  "The Eternal Wakestone is single-use. It can revive multiple nearby NPCs. Save it for a mass casualty event.",
                 ],
               },
               quest("clash-conclusion-detailed", "Clash and Conclusion", {
@@ -578,7 +582,7 @@ const dd2IntegratedBase: GuideSection[] = [
                 steps: [
                   "Complete Tensions on the Highroad, then climb Moonglint Tower during The Guardian Gigantus before beginning Legacy.",
                   "Approach Raghnall and fight him alone; your pawns will not intervene.",
-                  "For the nonlethal outcome, repeatedly grapple, lift, or pin him without depleting his health until he yields. For the conventional outcome, defeat him or knock him from the tower.",
+                  "To spare him, keep moving or defend until time runs out. You can also grapple him, but avoid the edge and do not deplete his health.",
                   "Take the outcome-appropriate reward—The Exalted, 20,000 gold, and the Moonglint Key on the nonlethal route—before proceeding to the upper tower objective.",
                 ],
               }),
@@ -593,35 +597,35 @@ const dd2IntegratedBase: GuideSection[] = [
               "Use the Empowered Godsbane Blade on yourself during the Dragon flight. In the Unmoored World, minimize rests and clear evacuations in a deliberate order.",
             objectives: [
               "During Legacy, attack the Dragon to accept the battle. While riding it, crawl toward the underside and glowing heart, open the inventory, and use the Empowered Godsbane Blade on yourself.",
-              "If you instead defeated the Dragon normally and reached the throne, speak twice to the glowing Pathfinder beside it before taking the throne; he returns you to the flight for the self-use sequence.",
+              "If you defeated the Dragon normally, speak with the glowing Pathfinder by the throne during the credits and again in the crowd to replay the flight. Avoid starting New Game+ if you still want to explore the Unmoored World on this run.",
               "In Dreams Apart, enter Bakbattahl’s Forbidden Magick Research Lab and speak to Phaesus to recover your main pawn. Bring Wakestones, Allheal Elixirs, and pawn-healing supplies.",
               "For Halls of the First Dawn, cross the seabed to Seafloor Shrine, activate its Portcrystal, and speak to Rothais and Luz. Oxcarts no longer work and unnecessary rests advance destruction.",
-              "Clear Bakbattahl’s red beacon for A Scholarly Pursuit and resolve Civil Unrest, then secure Sacred Arbor and the Excavation Site before the fog advances.",
-              "Complete The Regentkin’s Resolve in Vernworth and The Importance of Aiding Ernesto on Volcanic Island. Handle Talos promptly and avoid petrifying him; finish any remaining exploration now.",
-              "After every desired evacuation and When Wills Collide, activate the new Seafloor Shrine beacon only when exploration is finished. Use the Godsbane Blade, avoid the Dragon’s attacks, and complete the final controlled climb/encounter.",
+              "Clear the trials near Vernworth, Sacred Arbor and Bakbattahl. With your pawn back, visit the fallen Talos on Agamen Volcanic Island if marked, then clear any remaining regional red beams. Leave the red beam at Seafloor Shrine alone.",
+              "With Halls of the First Dawn underway, evacuate the five settlements. Complete Civil Unrest, Wandering Roots, Shepherd of the Pawns, The Regentkin’s Resolve and The Importance of Aiding Ernesto.",
+              "Once you have finished the regional trials, evacuations and exploration, use the Godsbane Blade on the final red beacon at Seafloor Shrine. Avoid the Dragon’s attacks and finish the climb.",
             ],
             detour: {
               title: "The Unmoored evacuation sweep",
               when:
                 "Immediately after recovering your main pawn and activating Seafloor Shrine, before excessive rests or the final beacon.",
               why:
-                "Evacuations preserve settlements and their rewards, including 35 Wyrmslife Crystals from A Scholarly Pursuit and substantial crystal rewards elsewhere. The elf and forge work completed earlier makes Sacred Arbor much faster and safer.",
+                "Clearing trials protects regions. Evacuations save residents and earn Wyrmslife Crystals. Completing the Arborheart quests earlier gives the elves a faster evacuation route.",
               returnWhen:
-                "There is no return to the old world. Return to the final Seafloor Shrine beacon only after the desired settlements are evacuated, Talos’s When Wills Collide battle is watched, and every remaining exploration goal is complete. The final beacon ends Unmoored exploration.",
+                "Finish every desired evacuation, any remaining regional trials and exploration before activating the final red beacon at Seafloor Shrine. When Wills Collide is conditional on the state of Talos.",
             },
             sideQuests: [
               {
                 name: "A Scholarly Pursuit",
                 start: "After entering the Unmoored World, respond to the red beacon outside Flamebearer Palace with the Godsbane Blade.",
                 finish: "Protect Phaesus, destroy the artifacts, and finish the relic encounter before the fog removes the opportunity.",
-                reward: "35 Wyrmslife Crystals and Bakbattahl’s relic objective",
+                reward: "Bakbattahl trial cleared and Wyrmslife Crystals. Published walkthroughs report 30 or 35.",
                 timed: true,
                 steps: [
                   "Approach the beam outside Flamebearer Palace and present/use the Godsbane Blade to summon the small Dragon relic and begin Phaesus’s investigation.",
                   "Follow Phaesus as he searches for a route to the relic, keeping him alive when enemies appear along the approach.",
                   "Enter through the Forbidden Magick Research Lab and clear the enemies blocking the party’s path.",
-                  "Destroy the artifacts or statues maintaining the obstruction while avoiding meteor markers and continuing to protect Phaesus.",
-                  "Complete the relic encounter before leaving the area or advancing the fog, then collect the 35 Wyrmslife Crystals.",
+                  "Follow Phaesus around the obstruction and approach the fallen dragon statue from behind. Watch for impact markers and revive Phaesus with a Wakestone if needed.",
+                  "Check the quest completion and crystal payout before leaving Bakbattahl.",
                 ],
                 tips: [
                   "Phaesus’s survival and the relic objective matter more than clearing every nearby enemy. Keep healing ready and avoid unnecessary rests afterward.",
@@ -629,16 +633,16 @@ const dd2IntegratedBase: GuideSection[] = [
               },
               {
                 name: "Civil Unrest",
-                start: "After Halls of the First Dawn, speak to Manella near Bakbattahl’s oxcart area.",
-                finish: "Resolve the northern brawl, marketplace argument, and Vocation Guild duel, then report to Nadinia or Manella before the city is lost.",
-                reward: "20,000 XP, 20,000 gold, 35 Wyrmslife Crystals, Allheal Elixir, and Bakbattahl evacuation",
+                start: "After starting Halls of the First Dawn, speak to Menella near Bakbattahl’s oxcart area.",
+                finish: "Resolve the three disputes, report to Menella and follow the palace objective before the city is lost.",
+                reward: "Bakbattahl evacuated. The peaceful route can award 20,000 XP, 20,000 gold, 35 Wyrmslife Crystals and an Allheal Elixir.",
                 timed: true,
                 steps: [
-                  "Speak to Manella to learn about the three conflicts preventing Bakbattahl’s evacuation.",
+                  "Speak to Menella to learn about the three conflicts preventing Bakbattahl’s evacuation.",
                   "Go to the northern brawl and take the citizens’ beating without escalating until they tire and disperse.",
                   "In the central marketplace, tell the two arguing men Neither of you are wrong, then give non-rotten fruit to the child so they can settle their dispute.",
                   "Enter the Vocation Guild and agree to bear witness to the duel; watch until the combatants stop fighting and reconcile.",
-                  "Report to Nadinia in her chambers if she survived Shadowed Prayers. Otherwise, report to Manella, who takes her place.",
+                  "Report to Menella first. Follow her instructions to speak to Nadinia in the palace. If someone has died, revive them with a Wakestone where possible.",
                 ],
                 tips: [
                   "Carry non-rotten fruit before starting the marketplace step. Nadinia’s presence depends on saving her during Shadowed Prayers.",
@@ -646,7 +650,7 @@ const dd2IntegratedBase: GuideSection[] = [
               },
               {
                 name: "Wandering Roots",
-                start: "After Halls of the First Dawn, speak to Glyndwr near Sacred Arbor’s entrance; hire a Woodland Wordsmith pawn if you cannot understand Elvish.",
+                start: "After starting Halls of the First Dawn, speak to Glyndwr near Sacred Arbor’s entrance; hire a Woodland Wordsmith pawn if you cannot understand Elvish.",
                 finish: "Prove the Arborheart can flourish elsewhere or persuade Taliesin through repeated daily conversations before Sacred Arbor is lost.",
                 reward: "20,000 XP, 25,000 gold, 30 Wyrmslife Crystals, and Sacred Arbor evacuation",
                 steps: [
@@ -662,66 +666,66 @@ const dd2IntegratedBase: GuideSection[] = [
               },
               {
                 name: "Shepherd of the Pawns",
-                start: "After Halls of the First Dawn, travel to the Excavation Site and defeat the golem near the entrance.",
+                start: "After starting Halls of the First Dawn, travel to the Excavation Site and defeat the golem near the entrance.",
                 finish: "Help Henrique free the inmates, retrieve the Diminished Godsway, and return it to him before the site is lost.",
                 reward: "20,000 XP, 15,000 gold, 30 Wyrmslife Crystals, and Excavation Site evacuation",
                 steps: [
                   "Defeat the golem at the Excavation Site and speak to Henrique when he asks for help evacuating the pawns.",
                   "Follow Henrique to the holding area and accept the Overseers’ Lodge Key.",
-                  "Go northwest to the inmates still locked in their cells and persuade them to evacuate.",
-                  "Head east from the inmates, unlock the Overseers’ Lodge with Henrique’s key, and retrieve the Diminished Godsway.",
+                  "Return to the gate where you fought the golem and look for the locked hut on the hill.",
+                  "Use Henrique’s key to open the lodge and take the Diminished Godsway.",
                   "Return the Diminished Godsway to Henrique so he can complete the evacuation.",
-                  "If practical, clear the nearby red beacon/lesser dragon before leaving so you do not need to backtrack during the final beacon sequence.",
+                  "Check the map for a remaining island trial. Which threats need your attention depends on what happened to Talos.",
                 ],
                 tips: [
-                  "Start Halls of the First Dawn first so evacuees have the Seafloor Shrine hub available. The nearby red beacon is optional but efficient to clear now.",
+                  "Speak to Rothais at Seafloor Shrine to start the evacuation effort. The final red beacon there ends exploration.",
                 ],
               },
               {
                 name: "The Regentkin’s Resolve",
-                start: "After Halls of the First Dawn, speak to Captain Brant in Vernworth’s Stardrop Inn, then Sven in the castle.",
+                start: "After starting Halls of the First Dawn, speak to Captain Brant in Vernworth’s Stardrop Inn, then Sven in the castle.",
                 finish: "Bring Disa to Sven and secure Allard’s oxcarts, then report back to complete Vernworth’s evacuation.",
                 reward: "Vernworth evacuation and its associated completion rewards",
                 steps: [
                   "Speak to Brant in the tavern and learn that Sven is organizing the evacuation, then find Sven upstairs in Vernworth Castle.",
                   "Go to Disa’s chambers down the hall, listen to her refusal, and grab/carry her to Sven so he can persuade her to leave.",
                   "Travel to the west/northwest oxcart station, where Allard has reserved the carts for his own riches.",
-                  "Draw your weapon to intimidate Allard; if necessary, attack/suppress him until he flees, then claim the oxcarts for the evacuation.",
+                  "If Allard is present, draw your weapon or tackle him until he flees. Secure the oxcarts for the evacuation.",
                   "Return to Sven and confirm that Disa and the transport are secured so Vernworth can evacuate.",
                 ],
                 tips: [
-                  "The Ornate Box can provide an alternate way to handle Disa if you kept it. Intimidation is the direct oxcart solution; do not leave Allard in control of the station.",
+                  "If Allard died during Wilhelmina’s quest, check the oxcart station and speak with the driver instead of waiting for Allard.",
                 ],
               },
               {
                 name: "The Importance of Aiding Ernesto",
-                start: "After Halls of the First Dawn, speak to Ernesto near Volcanic Island Camp’s northern gate.",
-                finish: "Defeat the dragon threatening Gautstafr and Cliodhna, escort the couple back, persuade Lamond, and report to Ernesto.",
-                reward: "Volcanic Island Camp evacuation; completing The Sotted Sage beforehand makes Lamond easier to persuade",
+                start: "After starting Halls of the First Dawn, speak to Ernesto near Volcanic Island Camp’s northern gate.",
+                finish: "Escort Gautstafr and Cliodhna to camp, speak with Lamond, then report to Ernesto.",
+                reward: "Volcanic Island Camp evacuation, 20,000 XP, 15,000 gold and 40 Wyrmslife Crystals",
                 steps: [
                   "Speak to Ernesto, who agrees to evacuate but asks you to convince Gautstafr and Cliodhna at Windwalker’s Home.",
-                  "Travel to their home and deal with the dragon near the red beacon; defeating it removes the couple’s immediate objection and supplies Wyrmslife Crystals.",
-                  "Escort Gautstafr and Cliodhna back to camp. Carrying Gautstafr is faster, and a placed camp Portcrystal plus Ferrystone can shorten the return while Cliodhna follows.",
+                  "Enter Windwalker’s Home and speak with the couple. Clear any threats blocking their route. A separate dragon fight is not a universal requirement.",
+                  "Escort the couple back. Carry Gautstafr if he lags. With the camp Portcrystal active, you can use a Ferrystone while carrying him. Check that Cliodhna arrives too.",
                   "Report to Ernesto, then intercept Lamond on his way toward the hot geysers/hot springs.",
-                  "Exhaust Lamond’s dialogue and persuade him to evacuate; prior completion of The Sotted Sage and Newt Liqueur gifts help.",
+                  "Ask Lamond to guard the couple on their way to safety.",
                   "Return to Ernesto with all three holdouts committed to confirm Volcanic Island Camp’s evacuation.",
                 ],
                 tips: [
-                  "Clear the dragon rather than trying to persuade the couple through ordinary dialogue alone. Prior Sotted Sage progress is the useful preparation.",
+                  "If the couple will not move, check your active objectives, nearby enemies and any unresolved regional trial.",
                 ],
               },
               {
                 name: "When Wills Collide",
-                start: "After the Halls of the First Dawn objectives, speak to Ambrosius or approach Talos’s resting place north of Volcanic Island Camp.",
-                finish: "Promptly after the evacuation work, before excessive rests. Watch Talos fight the Purgener Dragon and only then use the final Seafloor Shrine beacon.",
-                reward: "Opens the final beacon and the true-ending sequence",
+                start: "After Dreams Apart, take your main pawn to the Talos marker on Agamen Volcanic Island if the construct survived. Its location depends on where you stopped it.",
+                finish: "Visit promptly after recovering your pawn. You can finish evacuations afterward.",
+                reward: "Talos can resolve island trials for you. Check the map for any remaining regional beams.",
                 timed: true,
                 steps: [
-                  "Finish the desired evacuation objectives, then approach the broken Guardian Gigantus/Talos resting place or speak to Ambrosius in the Forbidden Magick Research Lab.",
-                  "Do not petrify Talos with a Medusa Head; let the Unmoored sequence transfer your main pawn’s soul into Talos.",
-                  "Stand clear and watch Talos battle the Purgener Dragon until the fight ends. You do not need to defeat the dragon yourself.",
-                  "Listen for the Pathfinder and confirm that the final red beacon has appeared by Seafloor Shrine. Finish any remaining exploration before touching it.",
-                  "Use the Godsbane Blade on the final beacon, avoid the Dragon’s attacks, and follow the controlled climb/encounter through the true ending.",
+                  "Check Talos’s condition. If it was destroyed, fight the remaining regional trials yourself and continue without this quest.",
+                  "Approach the fallen construct with your main pawn and follow Phaesus when the scene begins.",
+                  "Stay nearby as Talos fights. How many threats it handles depends on how early you stopped it during The Guardian Gigantus.",
+                  "Clear any remaining regional trials. You can still complete evacuation quests after the final red beacon appears.",
+                  "When you are ready to end exploration, use the Godsbane Blade on the red beacon at Seafloor Shrine and complete the final climb.",
                 ],
                 tips: [
                   "The final beacon is the point of no return for Unmoored exploration. Clear settlement rewards, red beacons, and any desired NG+ preparation first.",
@@ -729,7 +733,7 @@ const dd2IntegratedBase: GuideSection[] = [
               },
             ],
             power:
-              "The true ending and the maximum post-game quest/reward retention. After this, NG+ is the efficient place for remaining builds and missed outcomes.",
+              "The true ending and rewards from the settlements you evacuated. After this, NG+ is the efficient place for remaining builds and missed outcomes.",
           },
         ],
       },
@@ -766,33 +770,48 @@ const dd2IntegratedBase: GuideSection[] = [
       },
       {
         type: "table",
-        title: "Missable timeline: when content disappears",
-        columns: ["Content", "No longer available / safe cutoff", "Consequence"],
+        title: "Missable timeline and suggested cleanup",
+        columns: ["Content", "When to act", "Consequence"],
         rows: [
           [
             "Ordeals of a New Recruit, Brothers Brave and Timid",
             "Immediately after starting Ordeals; Brothers should be completed on the first Melve visit before leaving for Vernworth.",
-            "Accardo or the brothers can die; Ian’s later help can be lost.",
+            "Rescue the recruits and escort both brothers back safely to keep Ian’s later help available.",
           ],
           [
-            "Readvent of Calamity, Home Is Where the Hearth Is, The Arisen’s Shadow",
-            "Before completing Feast of Deception.",
+            "Readvent of Calamity and The Arisen’s Shadow",
+            "Resolve both before telling Brant you’re ready for Feast of Deception. Check the Melve follow-up on your next visit.",
             "Ulrika’s route and captured-agent outcome can be lost; Mystic Spearhand remains recoverable later.",
           ],
           [
             "Every Rose Has Its Thorn",
-            "The hidden Rolf/peephole setup should be done before the Battahl transition; once started, the evidence deadline is three days.",
+            "Check Wilhelmina before the Feast and again just after it. You have three days to find evidence once you offer to help.",
             "Wilhelmina can be jailed and her romance lost.",
           ],
           [
-            "Hourglass quests: Disa’s Plot, Oxcart Courier, Till Death Do Us Part, Prey for the Pack, Shadowed Prayers, Out of the Forest Into the Forge",
-            "Immediately after acceptance; the game does not show a reliable exact countdown.",
-            "NPCs can die and follow-up quests can close. Do not start them before a power detour or repeated rests.",
+            "Oxcart Courier, Till Death Do Us Part and Prey for the Pack",
+            "Prioritize the delivery or rescue once accepted. Check the quest log before sleeping.",
+            "Long detours can cost you the objective or the NPC you are trying to save.",
+          ],
+          [
+            "Disa’s Plot",
+            "Enter the castle between midnight and dawn.",
+            "This is an entry window. If you miss it, try the next night after resolving active rescues.",
+          ],
+          [
+            "Shadowed Prayers, Out of the Forest, Into the Forge and Steeled Resolve, Blazing Forge",
+            "Watch for short timed scenes during the prayer, the scalecinder search and the hot hammer escort.",
+            "Get in position before the scene begins. The scene timer differs from a multi-day quest deadline.",
+          ],
+          [
+            "A Game of Wits",
+            "Mark your first Seeker’s Token. The seven-day clock begins when you receive Rumination.",
+            "Missing it costs that riddle’s reward. For the arrow finale, equip a physical bow before the final answer.",
           ],
           [
             "Gift of the Bow, A Veil of Gossamer Clouds, A Game of Wits, A Beggar’s Tale, The Gift of Giving, Saint of the Slums, Spellbound, The Sotted Sage, Tolled to Rest, The Phantom Oxcart, Put a Spring in Thy Step",
-            "Before starting A New Godsway, the conservative cutoff used by this guide.",
-            "The quests become unavailable and their rewards/follow-ups are lost for that playthrough.",
+            "Suggested cleanup before handing Ambrosius the 15 Wyrmslife Crystals in A New Godsway.",
+            "This is a planning checkpoint. Some quests remain open longer. Finish The Phantom Oxcart before completing A New Godsway.",
           ],
           [
             "Clash and Conclusion",
@@ -815,54 +834,15 @@ const dd2IntegratedBase: GuideSection[] = [
         type: "links",
         title: "Integrated-route references",
         items: [
-          {
-            label: "Powerpyx — Side-quest availability",
-            url: "https://www.powerpyx.com/dragons-dogma-2-all-side-quests/",
-          },
-          {
-            label: "Game8 — Missables and points of no return",
-            url: "https://game8.co/games/Dragons-Dogma-2/archives/447927",
-          },
-          {
-            label: "Game8 — What to do before coronation",
-            url: "https://game8.co/games/Dragons-Dogma-2/archives/449610",
-          },
-          {
-            label: "Game8 — Unmoored World",
-            url: "https://game8.co/games/Dragons-Dogma-2/archives/449759",
-          },
-          {
-            label: "Game8 — The Arisen’s Shadow",
-            url: "https://game8.co/games/Dragons-Dogma-2/archives/The-Arisens-Shadow",
-          },
-          {
-            label: "Game8 — Oxcart Courier",
-            url: "https://game8.co/games/Dragons-Dogma-2/archives/Oxcart-Courier",
-          },
-          {
-            label: "Game8 — A Magisterial Amenity",
-            url: "https://game8.co/games/Dragons-Dogma-2/archives/A-Magisterial-Amenity",
-          },
-          {
-            label: "Game8 — Civil Unrest",
-            url: "https://game8.co/games/Dragons-Dogma-2/archives/450312",
-          },
-          {
-            label: "Game8 — Wandering Roots",
-            url: "https://game8.co/games/Dragons-Dogma-2/archives/450033",
-          },
-          {
-            label: "Game8 — Shepherd of the Pawns",
-            url: "https://game8.co/games/Dragons-Dogma-2/archives/450321",
-          },
-          {
-            label: "Rock Paper Shotgun — When Wills Collide",
-            url: "https://www.rockpapershotgun.com/dragons-dogma-2-when-wills-collide-quest-walkthrough",
-          },
-          {
-            label: "GameFAQs — Classic walkthrough FAQ structure example",
-            url: "https://gamefaqs.gamespot.com/wii/943732-okami/faqs/76318",
-          },
+          { label: "June 2026 update · Travel and reward changes", url: "https://www.dsogaming.com/patches/dragons-dogma-2-june-10-patch-released-fully-detailed/" },
+          { label: "PowerPyx · Spellbound", url: "https://www.powerpyx.com/dragons-dogma-2-spellbound-walkthrough/" },
+          { label: "PowerPyx · The Sorcerer’s Appraisal", url: "https://www.powerpyx.com/dragons-dogma-2-the-sorcerers-appraisal-walkthrough/" },
+          { label: "PowerPyx · The Arisen’s Shadow", url: "https://www.powerpyx.com/dragons-dogma-2-the-arisens-shadow-walkthrough/" },
+          { label: "PowerPyx · Disa’s Plot", url: "https://www.powerpyx.com/dragons-dogma-2-disas-plot-walkthrough/" },
+          { label: "PowerPyx · A Noble Exchange", url: "https://www.powerpyx.com/dragons-dogma-2-a-noble-exchange-walkthrough/" },
+          { label: "PowerPyx · Every Rose Has Its Thorn", url: "https://www.powerpyx.com/dragons-dogma-2-every-rose-has-its-thorn-walkthrough/" },
+          { label: "Push Square · Sphinx answers and finale", url: "https://www.pushsquare.com/guides/dragons-dogma-2-all-sphinx-riddle-answers-locations-and-rewards" },
+          { label: "PowerPyx · When Wills Collide", url: "https://www.powerpyx.com/dragons-dogma-2-when-wills-collide-walkthrough/" },
         ],
       },
     ],
@@ -929,7 +909,7 @@ const dd2OptionalSpecs: OptionalContentSpec[] = [
     navLabel: "Optional 4 · Vernworth III",
     title: "Optional Content 4 — Wilhelmina and final Vernworth cleanup",
     summary:
-      "The complete three-day Wilhelmina investigation, occupied-Melve resolution, Waldhar’s spectacles, and the Paragon Staff masquerade exchange.",
+      "Wilhelmina’s investigation, the occupied village of Melve and Waldhar’s spectacles. Recheck Wilhelmina just after the coronation if needed.",
     storySectionId: "dd2-vernworth-feast",
     storyLabel: "Vernworth III story",
     stageIndexes: [3],
@@ -940,7 +920,7 @@ const dd2OptionalSpecs: OptionalContentSpec[] = [
     navLabel: "Optional 5 · Battahl",
     title: "Optional Content 5 — Bakbattahl, the empress, and the prisoner routes",
     summary:
-      "Separate full cards for the empress chain, Raghnall, the phantom oxcart, Coral Snake prisoners, Jarle, Isaac, and Akakios.",
+      "The post-coronation masquerade in Vernworth, the empress chain, Raghnall, the phantom oxcart, Coral Snake prisoners, Jarle, Isaac and Akakios.",
     storySectionId: "dd2-battahl",
     storyLabel: "Battahl story",
     stageIndexes: [4],
@@ -1131,12 +1111,12 @@ const dd2VernworthMelveRegion = makeDD2Region(
     [
       "Nameless Village Depths",
       "Beneath the Old Noble Manor",
-      "Srail’s Thief teaching and the obstacle-course treasure route",
+      "Srail’s Formless Feint and the obstacle-course treasure route",
     ],
     [
       "Old Noble Manor",
       "Northern end of the Nameless Village",
-      "Flaude’s Blades of the Pyre and the entrance to the Depths",
+      "Flaude’s Blades of the Pyre. The ladder to the Depths is outside, northwest of the manor.",
     ],
     [
       "Vermund Charnel House",
@@ -1280,11 +1260,11 @@ const dd2EndgameRegion = makeDD2Region(
     [
       "Dragonsbreath Tower",
       "Wyrmsblood Forest",
-      "A practical drake for Wyrmslife Crystals and Sigurd’s Mystic Spearhand teaching",
+      "A dragon fight for Wyrmslife Crystals and Sigurd’s Mystic Spearhand teaching",
     ],
     [
-      "Drake northeast of the Nameless Village",
-      "Eastern Vermund",
+      "Ancient Battleground drake",
+      "Northeast of Checkpoint Rest Town",
       "A second practical Wyrmslife Crystal source",
     ],
     [
@@ -1321,7 +1301,7 @@ const dd2UnmooredRegion = makeDD2Region(
     [
       "Flamebearer Palace beacon",
       "Outside the palace",
-      "A Scholarly Pursuit and 35 Wyrmslife Crystals",
+      "A Scholarly Pursuit and a Wyrmslife Crystal reward",
     ],
     [
       "Sacred Arbor and the Excavation Site",
@@ -1330,8 +1310,8 @@ const dd2UnmooredRegion = makeDD2Region(
     ],
     [
       "Talos’s resting place",
-      "North of Volcanic Island Camp",
-      "When Wills Collide and the final beacon sequence",
+      "Look for the Talos icon on Agamen Volcanic Island",
+      "When Wills Collide if the construct survived. Check for remaining island trials afterward.",
     ],
   ],
 );
@@ -1345,13 +1325,14 @@ export const dd2IntegratedSections: GuideSection[] = [
       {
         type: "callout",
         tone: "info",
-        title: "Two ways to use the same walkthrough",
-        body: "Story-only players should follow the numbered stage objectives and ignore the optional-name lists. Completionists should stop at each named detour, open its numbered Optional Content chapter for the full quest cards, and return when the stated condition is met. The regional sections repeat the same story checkpoints with local treasure notes; they are navigation aids, not separate playthrough paths.",
+        title: "Before you advance",
+        body: "These stages include optional upgrades. Watch for active rescues and story cutoffs. The 15-crystal hand-in is a suggested cleanup point. Gold amounts from older walkthroughs may differ on 2026 builds.",
       },
       {
         type: "links",
         title: "Treasure and power-up route",
         items: [
+          { label: "Check off base-game milestones", url: "/game/dragons-dogma-2/start-here" },
           {
             label: "Open Treasure & power-ups — know when to leave the story for loot",
             url: "/game/dragons-dogma-2/dd2-treasure-route",
@@ -1389,7 +1370,7 @@ export const dd2IntegratedSections: GuideSection[] = [
     id: "dd2-missables",
     navLabel: "Missable timeline",
     kicker: "Reference",
-    title: "When every missable disappears",
+    title: "Quest deadlines and recommended stops",
     summary:
       "Use this as a quick deadline check while following either the full route or the regional sections.",
     icon: "flag",

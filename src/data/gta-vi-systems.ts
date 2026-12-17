@@ -48,7 +48,7 @@ export const gtaSystemsSections: GuideSection[] = [
           [
             "Randy’s high-end vehicles",
             "Chapter 3, Clonin’ Keys / Zorrusso",
-            "Upward of $30,000 per vehicle. Randy’s Wish List covers 22 high-end models and accepts tracked vehicles; condition still matters.",
+            "Payout varies by model and condition. Check Randy’s in-game Wish List for eligible vehicles. The Advanced Tracker unlock follows ¡Dale Mamba! and Randy’s call.",
           ],
           [
             "Demolition Derby",
@@ -112,7 +112,7 @@ export const gtaSystemsSections: GuideSection[] = [
           },
           {
             title: "Understand trackers",
-            body: "Standard trackers restrict modification until registration. Advanced trackers report the vehicle unless you keep moving quickly.",
+            body: "Standard Tracker registration opens during Chapter 3. For Advanced Tracker vehicles, deliver the Mamba GT and wait for Randy’s call before trying Pay ’n’ Spray.",
           },
           {
             title: "Register and store",

@@ -176,7 +176,7 @@ export function GuidePage() {
           <div className="guide-hero__tags">
             <span>{guide.spoilerLevel}</span>
             <span>{guide.sections.length} chapters</span>
-            <span>{questCount} detailed quests</span>
+            <span>{questCount} guide cards</span>
             <span>{itemIds.length} checkpoints</span>
           </div>
           <div className="guide-hero__actions">
@@ -226,7 +226,7 @@ export function GuidePage() {
           >
             <div>
               <strong>{percent}%</strong>
-              <span>complete</span>
+              <span>checked</span>
             </div>
           </div>
           <p>

@@ -1,5 +1,4 @@
 import type { GuideSection } from "../types";
-import { banlist2020Source } from "./banlist-2020";
 
 export const ygoTipsSection: GuideSection = {
   id: "ygo-tips",
@@ -200,9 +199,9 @@ export const ygoBuildsSection: GuideSection = {
     {
       type: "callout",
       tone: "info",
-      title: "April 2020 online-play legality",
+      title: "Check ranked restrictions",
       body:
-        "These shells follow the April 2020 Advanced Format list. Use 1× Monster Reborn and 1× Raigeki where listed, and no more than 3 copies of an Unlimited card. Pot of Greed, Graceful Charity, Harpie’s Feather Duster, and other Forbidden cards are not legal in online decks even if they appear in packs or PvE. Check the in-game legality indicator before saving a list.",
+        "The 2020 rules update changed summoning rules. Link Evolution still has a separate Forbidden & Limited list for ranked play. Check your deck in-game before farming an extra copy or taking a campaign deck online.",
     },
     {
       type: "table",
@@ -386,8 +385,8 @@ export const ygoBuildsSection: GuideSection = {
           url: "/game/yugioh-legacy-link-evolution/ygo-deck-appendix",
         },
         {
-          label: `Legality baseline — ${banlist2020Source.label}`,
-          url: banlist2020Source.url,
+          label: "Link Evolution Pro — ranked Forbidden & Limited list",
+          url: "https://www.linkevolutionpro.com/forbidden-limited-list",
         },
         {
           label: "Gamepretty — Early Demise deck and acquisition route",

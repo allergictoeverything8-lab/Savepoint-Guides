@@ -26,19 +26,19 @@ const dd2DarkArisenBaseSection: GuideSection = {
             "After Vernworth opens the expansion, pause ordinary progression long enough to claim the early proving-ground rewards. This is the first deliberate equipment break, not a requirement to finish all 12 dungeons immediately.",
           timed: [],
           objectives: [
-            "Reach Vernworth during Seat of the Sovran. The expansion is not available from the Unmoored World, so start it before committing to that endgame state.",
+            "Reach Vernworth during Seat of the Sovran. Finish the Norgan campaign before entering the Unmoored World. The three seabed Lost Rites belong to the Unmoored World itself.",
             "At night, find Captain Brant in Vernworth’s Stardrop Inn and choose About the uncovered ruins. He directs you toward Darkhorde Cave, southwest of Malachite Forest.",
             "Enter Devilkin Hollow, clear its introductory trial, and claim the Proving Ground Compass, Offering Flame, and fixed weapon rewards.",
-            "Use the compass from your inventory to reveal the other proving grounds. Clear Daemon’s Corral and Sunken Spire when their weapon rewards suit your vocations.",
-            "Take the first Offering Flames and new weapon skills to the Obelisks of Benediction. Spend on the party you actually field instead of saving every unlock for later.",
+            "Use the compass from your inventory to mark the proving grounds. Use it again in the Unmoored World for the seabed trials. Clear Daemons’ Corral and Sunken Spire when their weapon rewards suit your vocations.",
+            "Save your Offering Flames for Norgan. The Obelisks of Benediction are in that region, so you can only spend Flames once you have traveled there.",
             "Return to Brant when you are roughly level 40 and ready for the northern expedition. Choose About the new Arisen to begin Norgan; leave blade-locked rooms and Unmoored trials for their proper chapters.",
           ],
           detour: {
             title: "Power break 1 — fixed weapons before the Norgan jump",
-            when: "After Devilkin Hollow, with a short return after Daemon’s Corral and Sunken Spire.",
+            when: "After Devilkin Hollow, with a short return after Daemons’ Corral and Sunken Spire.",
             why: "The first-clear chests provide deterministic weapons and Offering Flames, making this a faster and more reliable upgrade than ordinary early XP grinding.",
             returnWhen:
-              "The accessible Vermund first-clear chests are looted, the best weapon is equipped, and your initial Obelisk purchases are made. Resume with Brant’s new-Arisen dialogue rather than attempting locked final rooms.",
+              "Once you have equipped the useful loot, resume the base game or start Chilling Tidings with Brant. Save locked chests for a return trip with the Empowered Godsbane Blade.",
           },
           sideQuests: [
             {
@@ -46,7 +46,7 @@ const dd2DarkArisenBaseSection: GuideSection = {
               start:
                 "Captain Brant’s About the uncovered ruins dialogue at night in Vernworth’s Stardrop Inn.",
               finish:
-                "Clear the introductory proving ground once; unlike most Lost Rites, Devilkin Hollow remains completed rather than becoming a routine respawn farm.",
+                "Clear the introductory trial once to get the compass. Do not count on repeat clears for another Offering Flame.",
               reward:
                 "Hexfinger, Dread Tusk, Calycate Scepter, Proving Ground Compass, and an Offering Flame.",
               timed: false,
@@ -59,28 +59,19 @@ const dd2DarkArisenBaseSection: GuideSection = {
                 "Equip the best fixed weapon for your current vocation, then return to the story route or continue to the other Vermund weapon dungeons.",
               ],
               tips: [
-                "The unique first-clear loot is not replaced if sold or dismantled. Repeat-clear chests generally downgrade to gold and Ferrystones.",
+                "Store unique equipment you might want later. A repeat clear does not guarantee another copy.",
               ],
             },
             {
-              name: "Daemon’s Corral",
-              start:
-                "Reveal the proving ground with the Proving Ground Compass after Devilkin Hollow.",
-              finish:
-                "Clear the accessible route now. Its final treasure room requires the Empowered Godsbane Blade, so return later if the party lacks it.",
-              reward:
-                "Scarbrand, Prickled Pomander, Nerodia, Mystic Eye, and an Offering Flame on the first clear.",
+              name: "Daemons’ Corral",
+              start: "Use the Proving Ground Compass and enter through Timeworn Shaft near Vernworth.",
+              finish: "Clear the three pens, check the spiral door and return with the Empowered Godsbane Blade if a seal blocks you.",
+              reward: "Mystic Eye, Scarbrand, Prickled Pomander, Nerodia and an Offering Flame.",
               timed: false,
               steps: [
-                "Select Daemon’s Corral from the revealed map markers and travel there with equipment suited to the reward you want.",
-                "Check the entry and trial rules before entering; do not assume a later restriction has already been lifted on this first run.",
-                "Clear the enemies and encounters along the main route while preserving enough resources for the final room.",
-                "If the Empowered Godsbane Blade is unavailable, note the locked final-room objective and leave rather than treating the dungeon as incomplete forever.",
-                "Return with the empowered blade when available, open the final room, and claim the fixed first-clear equipment and Offering Flame.",
-                "Compare the rewards with your equipped gear immediately; a fixed weapon is only a power spike if the party can actually use it.",
-              ],
-              tips: [
-                "Match this dungeon and Sunken Spire to your vocations. There is little value in rushing both if neither reward improves the active party.",
+                "Break each pen’s barrier and defeat the enemies. The first run is reported to include two Serpents, a Minotaur and two Garms in successive pens.",
+                "Check the chests to the right of the spiral door for the Mystic Eye. Examine the door to continue.",
+                "Defeat the Cyclops and open the stone chest between the two kneeling statues for the Flame and weapons.",
               ],
             },
             {
@@ -88,7 +79,7 @@ const dd2DarkArisenBaseSection: GuideSection = {
               start:
                 "Use the Proving Ground Compass after Devilkin Hollow to reveal the Vermund dungeon.",
               finish:
-                "Complete the first-clear route and return with the Empowered Godsbane Blade for the final room if necessary.",
+                "Return with the Empowered Godsbane Blade for any sealed treasure room you skip.",
               reward:
                 "Memento Draco, Iridian Sigils, Kinslayer, Cavicorn Bow, Staunch Sabatons, and an Offering Flame.",
               timed: false,
@@ -98,7 +89,7 @@ const dd2DarkArisenBaseSection: GuideSection = {
                 "Advance through the spire, clearing encounters and checking side treasure rooms as you go.",
                 "At the Empowered Godsbane Blade gate, either use the blade to continue or record the room for a later return.",
                 "Claim the first-clear chest, including the Offering Flame and any weapon or armor that improves the current build.",
-                "Spend the new Flame at an Obelisk before resuming Norgan preparation; do not leave the upgrade sitting unused in inventory.",
+                "Keep the Flame until you can reach the Norgan Obelisk for the vocation you want to improve.",
               ],
             },
             {
@@ -113,10 +104,10 @@ const dd2DarkArisenBaseSection: GuideSection = {
               steps: [
                 "Obtain the Empowered Godsbane Blade before planning the restricted route. For Interminable Corridor, reduce the whole party to Very Light so the entry condition is satisfied.",
                 "Clear Interminable Corridor and claim rewards including the Ophidian Diadem, Ring of Imperception, Fleetstride Cuisses, Kibisis Coat, Band of Dunscaith, capes, and Offering Flame.",
-                "At Mired Conduit in Battahl, treat it as a late-game trial, clear the route, and collect the Allegoric Plate, Meteoric Cuisses, and Offering Flame.",
-                "Before Embersand Mine, remove grimoires and enchanted weapons; enter within that restriction and claim the Glory Laurel, Eldritch Threnody, Canopy of Plenty, Padarn’s Wrap, and Flame.",
-                "For Shrouded Warren, bring only the Arisen and main pawn. Clear it as a duo for Lex Talionis, Insidiator’s Boots, gold, Dragonsbane and Exorcism rings, and the Flame.",
-                "For Precipitous Catacombs, switch the Arisen to Archer or Magick Archer before entry and use that vocation to complete the trial.",
+                "For Mired Conduit, finish four Lost Rites first. Enter through the Coral Snakes’ Hideout in Battahl, defeat the Evil Eye and collect the Allegoric Plate, Meteoric Cuisses and Offering Flame.",
+                "For Embersand Mine, remove grimoires, enchanted weapons and elemental weapon skills from the whole party. Check for fire, ice, lightning and holy skills if the door stays shut.",
+                "Bring only your main pawn to Shrouded Warren. The 100,000-gold chest is easy to mistake for the end. Search the hidden Lich chamber for the Offering Flame.",
+                "Enter Precipitous Catacombs as an Archer or Magick Archer. Search below the Drake arena for an Offering Flame and a Portcrystal.",
                 "For Wyrmsblood Arena, equip no more than two weapon skills on the Arisen, defeat the arena encounters, and claim the fixed armor, Crown of Blades, and Flame.",
                 "Take every Offering Flame to an Obelisk of Benediction. Later repeat runs generally drop their entry restrictions, but first-clear unique chests do not replenish.",
               ],
@@ -131,45 +122,37 @@ const dd2DarkArisenBaseSection: GuideSection = {
               finish:
                 "Finish all three before activating the final Seafloor Shrine beacon; the point-of-no-return warning matters more than dungeon order.",
               reward:
-                "Unmoored equipment, Treatise on Generosity, Ephemeral Keys and a chosen vocation weapon, Dragonslayer’s Mantles, the Dogma Demolisher pawn badge, rings, and upgrade materials.",
+                "Unmoored equipment, Treatise on Generosity, an Ephemeral Key for a chosen vocation weapon, Dragonslayer’s Mantles, the Dogma Demolisher pawn badge, rings, and upgrade materials.",
               timed: true,
               steps: [
                 "Enter the Unmoored World with enough time and resources to finish the expansion trials before the last Seafloor Shrine beacon.",
-                "Clear Molten Gauntlet and search its rewards for Reaper’s Tread, Triumpher’s Guerdon, Treatise on Generosity, Evil Eye drops, and an Ephemeral Key instead of a normal Offering Flame.",
-                "Clear Seafloor Sepulcher and use its single-use Ephemeral Key deliberately on the vocation weapon you most need.",
-                "Complete both other Unmoored trials to satisfy Final Proving Ground’s prerequisites, then prepare for its achievement-related encounters.",
+                "Try Seafloor Sepulcher first. Defeat the Evil Eye and inspect the weapon vault. Each Ephemeral Key opens just one chest, so check the vocation before you spend it.",
+                "Enhance the weapon and apply Wyrmfire if you have the materials. Equip it at the next fallen Evil Eye and check for the absorption prompt. Search Molten Gauntlet for the Treatise on Generosity, Reaper’s Tread and Triumpher’s Guerdon.",
+                "Clearing both dungeons unlocks the Final Proving Ground. Prepare supplies before starting its sequence of ten fights. You cannot leave midway.",
                 "Defeat Final Proving Ground and claim the two Dragonslayer’s Mantles, Dogma Demolisher badge, rings, and enhancement materials.",
                 "Leave the Unmoored route only after the trio is complete, then resume the endgame story before the final beacon is activated.",
               ],
               tips: [
-                "The Unmoored trials use Ephemeral Keys rather than the regular-world Offering Flame economy.",
+                "The seabed trials grant no Offering Flames. The Seafloor Sepulcher vault is the place to look for an Ephemeral Key.",
               ],
             },
             {
-              name: "Offering Flames, Obelisk skills, and advanced forms",
-              start:
-                "Claim an Offering Flame from a regular-world Lost Rites first clear and visit an Obelisk of Benediction.",
-              finish:
-                "Repeatable and untimed. Buy for the active party now, then return after the Norgan story for Maister skills.",
-              reward:
-                "New vocation weapon skills, advanced forms, and post-story Maister skills.",
+              name: "The Obelisks of Benediction",
+              start: "Find an Obelisk of Benediction in Norgan after Chilling Tidings. There are nine, one per vocation except Warfarer.",
+              finish: "Buy the base skill when you discover the monument. Return during Ruin-Night after Reunion for the Maister challenge.",
+              reward: "Weapon skills, a permanent stat increase and a temporary bonus to Spoils drops.",
               timed: false,
               steps: [
-                "Finish a regular-world proving ground and take its Offering Flame from the first-clear rewards.",
-                "At the relevant Obelisk, spend 2,500 Discipline Points on the new base skill for a vocation you actively use.",
-                "Earn the advanced form by meeting its normal requirement: generally 5,000 DCP with the base version already learned.",
-                "Spend the Offering Flame from the nine regular-world Lost Rites to unlock the advanced form instead of leaving it in storage.",
-                "For Trickster, check both new base/advanced pairs rather than assuming it follows the single-skill pattern of other vocations.",
-                "After the Norgan main quest, return to the Obelisk and defeat the Maister spirit to unlock the additional Maister skill.",
-                "Equip the new skill and test it before returning to the story; if farming Spoils, consider the 7,000-DCP vocation drop-rate boost that lasts 24 hours.",
-              ],
-              tips: [
-                "Norgan Relic equipment cannot use the base-game blacksmith upgrade route, so skill and augment choices carry more of the build.",
+                "Budget 2,500 DCP for most base skills. Brontide and Shadebind Bolt are listed at 5,000 each. Trickster has two skill lines.",
+                "Offer one Flame at the chosen Obelisk to unlock the rest of its menu. Purchases still cost Discipline Points.",
+                "Learn the base skill before its upgrade. Budget 5,000 DCP for the upgrade and 5,000 for the one-time stat boost.",
+                "Prioritize lasting upgrades before spending 7,000 DCP on a temporary Spoils bonus.",
+                "During Ruin-Night, return to the Obelisk and defeat its Maister spirit. Plan this visit before beating Satanachia to avoid needing a second Ruin-Night.",
               ],
             },
           ],
           power:
-            "Fixed first-clear weapons, Relic-independent Obelisk skills, and advanced forms give the party a real early upgrade. This break ends as soon as those rewards are equipped; blade-locked and Unmoored dungeons stay on the later route.",
+            "Equip the early weapons now. Save the Flames for Norgan and the sealed rooms for your return with the Empowered Godsbane Blade.",
         },
         {
           story: "Chapter 2 — Norgan Act I: Chilling Tidings to Sealed History",
@@ -178,7 +161,7 @@ const dd2DarkArisenBaseSection: GuideSection = {
           timed: [],
           objectives: [
             "Choose Brant’s About the new Arisen dialogue at night. Rest at Shakir’s Inn for the nightmare, return to Brant, and question the soldiers; Waldhar is optional background in the gaol or Gracious Hand archives depending on The Caged Magistrate.",
-            "Investigate the fallen griffin southwest of Melve. The Arboreal Walkway oxcart is the practical approach; meet Pekdre, pack Heatstones and stamina supplies, and confirm the flight only when ready for Norgan.",
+            "Investigate the fallen griffin southwest of Melve. The Arboreal Walkway oxcart is the practical approach; meet Pekdre and stock up on stamina recovery items. Gather Heatstones after reaching Norgan.",
             "After landing, push north toward the wooden fort and Norgandian Settlement rather than fighting everything on the road. Activate the settlement Portcrystal and confirm the Eternal Ferrystone is available.",
             "Take the settlement power break below. Relics of the Past and Hammer and Tongs are the priority unlocks; Sticks and Stones and In for a Hare, in for a Hound make subsequent travel and Relic hunting safer and more productive.",
             "Resume with Jiera’s Rumbles in the North. Activate Rivercave Campground’s Portcrystal, climb the ruined stairs and frozen river, and damage the Fallen Dragon’s front limbs until roughly two to three health bars trigger the scripted finish. Report to Dorin afterward.",
@@ -192,27 +175,19 @@ const dd2DarkArisenBaseSection: GuideSection = {
               "Immediately after Chilling Tidings, with another short pass after Seeking the Sage and Sealed History unlock more requests.",
             why: "Appraisal converts Spoils into equipment, Hal supplies deterministic crafting, Heatstones blunt whiteout attrition, and Freki improves Relic-pile searches. These unlocks matter more than rushing north undergeared.",
             returnWhen:
-              "Relics of the Past and Hammer and Tongs are complete, Heatstone crafting is available, and Freki is recruited or her quest is underway. Finish Rumbles in the North and Seeking the Sage before spending time on lower-priority requests.",
+              "Once you have appraisal and crafting, continue with Rumbles in the North. Start Seeking the Sage and get the Spirit Compass before taking the Heatstone detour.",
           },
           sideQuests: [
             {
               name: "Relics of the Past",
-              start:
-                "Speak to Jiera in the Norgandian Settlement after Chilling Tidings.",
-              finish:
-                "Complete immediately on arrival; appraisal underpins the rest of Norgan’s equipment loop.",
-              reward:
-                "3,000 XP and permanent access to Jiera’s Spoils appraisal.",
+              start: "Talk to Jiera near the settlement bonfire after Chilling Tidings.",
+              finish: "Complete this before spending time farming Spoils.",
+              reward: "3,000 XP and access to appraisal.",
               timed: false,
               steps: [
-                "Find Jiera in the settlement and accept her request for relics before leaving on the northern story route.",
-                "Collect the requested relics around the settlement and nearby Norgan terrain, using the quest markers to identify the correct objects.",
-                "Return the full request to Jiera and complete the appraisal demonstration.",
-                "Open the Appraisal menu and test it on a Spoils item so the new equipment or resource result is clear.",
-                "From now on, appraise new Spoils toward the active vocations and exchange unwanted results for resources instead of hoarding unidentified pieces.",
-              ],
-              tips: [
-                "This is the highest-priority settlement quest. Later Relic and crafting advice assumes appraisal is already unlocked.",
+                "Bring Jiera one unidentified Spoils item. A pickup is in the wreckage in the second waterfall pool at Valgr Ravine.",
+                "Ask Jiera about relics and use the Rift Crystals she gives you to appraise the item.",
+                "Use her separate trade option to exchange unwanted Spoils for Rift Crystals.",
               ],
             },
             {
@@ -236,155 +211,121 @@ const dd2DarkArisenBaseSection: GuideSection = {
             },
             {
               name: "Sticks and Stones",
-              start:
-                "Begin Seeking the Sage and speak to Morgus at Broken Bridge.",
-              finish:
-                "Complete before long whiteout journeys so Heatstone recipes are available when exposure becomes the real threat.",
-              reward: "Heatstone recipes.",
+              start: "During Seeking the Sage, collect the Spirit Compass and Climbing Hook. Find Morgus at the broken bridge northwest of the settlement.",
+              finish: "Do this before a long expedition into the snowfields.",
+              reward: "Two Heatstone recipes, 3,000 XP and 10,000 gold.",
               timed: false,
               steps: [
-                "Start Seeking the Sage, then make the trip to Broken Bridge and speak to Morgus to accept the request.",
-                "Read Morgus’s material list and keep it active while travelling so gathering does not require a separate backtracking trip.",
-                "Follow the marked gathering objectives and collect the requested sticks and stones rather than substituting similarly named materials.",
-                "Return the completed material request to Morgus and confirm the Heatstone recipes have been added.",
-                "Craft Heatstones before the next long expedition. They protect the party for a duration; shelter or an inn is still needed to recover Stamina already lost to Chilled.",
-              ],
-              tips: [
-                "Thermal equipment delays Chilled, while Warming Salves address frostbite and ice-bound. They are not interchangeable with Heatstones.",
+                "Accompany Morgus to the first abandoned firepit or ask for the locations and go alone.",
+                "Clear nearby enemies, then hit the abandoned firepit until it breaks. Pick up the Heatstone. Repeat until you have three in your inventory.",
+                "Deliver all three Heatstones to Ryatt in the Norgandian Settlement.",
+                "Craft spares for the next whiteout. Heatstones prevent further loss of maximum Stamina. Use shelter or a Vitalic Drench to recover what you already lost.",
               ],
             },
             {
               name: "In for a Hare, in for a Hound",
-              start:
-                "Speak to Ilsa in the Norgandian Settlement and accept her request.",
-              finish:
-                "Complete early in Norgan so Freki can join Relic-pile searches.",
-              reward: "Freki’s recruitment and assistance locating Relic piles.",
+              start: "Look for Ilsa near the northern exit of the settlement after Chilling Tidings.",
+              finish: "If Ilsa has no request yet, return after exploring outside the village.",
+              reward: "Freki can track hidden Relic piles.",
               timed: false,
               steps: [
-                "Find Ilsa in the Norgandian Settlement and start the hound quest before heading into the snowfield.",
-                "Follow the active quest marker to Ilsa’s indicated objective and complete the hound-related encounter or errand in order.",
-                "Return to Ilsa for the turn-in and confirm that Freki has joined the settlement party support.",
-                "Feed Freki meat before a Relic-hunting trip so she can help locate piles.",
-                "Use the next gathering run to test her tracking, then return to the main Norgan quest with a fresh supply of Spoils to appraise.",
-              ],
-              tips: [
-                "Freki is a search aid, not a substitute for appraisal. Bring the Spoils she helps uncover back to Jiera.",
+                "Hunt an alpine hare in one of the indicated areas and bring Ilsa the Alpine Hare Meat.",
+                "After she feeds Freki, follow the hound to the coastal chest. Loot it and report to Ilsa.",
+                "Give Freki a Scrag of Beast when you want help locating more Spoils.",
               ],
             },
             {
               name: "Oh, to be in Vermund",
-              start:
-                "Norgandian Settlement after completing Relics of the Past.",
-              finish:
-                "Complete the settlement request and retain it as the prerequisite for Flight in the Night.",
-              reward:
-                "Quest completion and progress toward Flight in the Night, which opens Ilda’s store.",
+              start: "Check with Ilda at her handcart in the settlement after Rumbles in the North.",
+              finish: "Complete before Flight in the Night.",
+              reward: "Materials, Rift Crystals and access to Ilda’s escort quest.",
               timed: false,
               steps: [
-                "Finish Relics of the Past so the settlement request can appear.",
-                "Return to the Norgandian Settlement and accept Oh, to be in Vermund from its quest giver.",
-                "Use the active quest marker to reach the current objective and complete the request in the order shown by the log.",
-                "Return to the settlement for the turn-in, then check whether Sealed History is also complete; Flight in the Night needs both prerequisites.",
-              ],
-              tips: [
-                "The imported guide lists this quest’s unlock and follow-up but not objective-level locations. Follow the in-game marker rather than guessing at a route.",
+                "Check inn storage first. Gather a Rabbit Pelt, a Noonbloom and a spare Courtly Tunic on one trip to Vermund.",
+                "A rabbit outside Vernworth can supply the pelt. Gather the flower at the marked patch or buy one at Aella’s Flower Stand.",
+                "Keep a court outfit for any unfinished Vernworth quests. Deliver the three items to Ilda one at a time in that order.",
               ],
             },
             {
               name: "When the Culling Gets Tough",
-              start:
-                "Norgandian Settlement after completing Seeking the Sage.",
-              finish:
-                "Turn in the request to open Bout of Passage.",
-              reward:
-                "Quest completion and access to Bout of Passage.",
+              start: "Check with Dwayne in the Norgandian Settlement as you finish Seeking the Sage.",
+              finish: "Finish both hunts and help Ilsa before moving on to Bout of Passage.",
+              reward: "Ring of Brawling and access to Bout of Passage.",
               timed: false,
               steps: [
-                "Finish all three Sage’s Wisdom riddles and conclude Seeking the Sage.",
-                "Return to the Norgandian Settlement and accept When the Culling Gets Tough.",
-                "Prepare a combat-ready party, then follow the quest marker to the marked culling objective.",
-                "Complete the encounter and any remaining log objectives before leaving the area.",
-                "Return to the settlement, turn in the request, and check the newly available Bout of Passage.",
-              ],
-              tips: [
-                "The source index documents the unlock chain but not individual targets; use the live objective list for the exact enemy or destination.",
+                "Take Dwayne outside the settlement and clear a group of monsters with him. Let him train for a day or two, then return for a second hunt.",
+                "After the second outing, speak to Dwayne at the inn. Come back the next day and talk to Dorin.",
+                "Follow Dwayne east to Ilsa. Clear the attackers, including the griffin, and speak to Dwayne.",
               ],
             },
             {
               name: "Bout of Passage",
-              start:
-                "Norgandian Settlement after When the Culling Gets Tough.",
-              finish:
-                "Complete the passage challenge and return for the settlement turn-in.",
-              reward:
-                "The exact reward is not listed in the imported guide; check the in-game offer before accepting.",
+              start: "Ask Dwayne in the settlement about the contest after When the Culling Gets Tough.",
+              finish: "Prepare for an unarmed bout.",
+              reward: "The outcome affects the XP and Rift Crystals awarded.",
               timed: false,
               steps: [
-                "Complete When the Culling Gets Tough and return to the settlement.",
-                "Accept Bout of Passage and review its active conditions before choosing a destination.",
-                "Prepare the equipment and party required by the current objective, then follow the marker to the bout.",
-                "Finish the marked challenge without abandoning the quest midway, and collect any completion reward shown in the log.",
-                "Return to the Norgandian Settlement to close the request before resuming the Norgan story.",
-              ],
-              tips: [
-                "This is a named follow-up, not part of a generic settlement sweep. Complete its prerequisite first so the correct quest is offered.",
+                "Talk to Dwayne about the rite and review the contest conditions.",
+                "Participate in the fistfight and check the result with Dwayne.",
               ],
             },
             {
               name: "A Direwolf Delicacy",
-              start:
-                "Norgandian Settlement after In for a Hare, in for a Hound.",
-              finish:
-                "Complete Freki’s follow-up request and unlock the next hound quest in the chain.",
-              reward:
-                "Quest completion and access to A Hound and His Bone.",
+              start: "Return to Ilsa after In for a Hare, in for a Hound and Rumbles in the North.",
+              finish: "Finish this before looking for the missing pup.",
+              reward: "Hound’s Scent Pouch and access to A Hound and His Bone.",
               timed: false,
               steps: [
-                "Finish In for a Hare, in for a Hound so Freki’s follow-up becomes available.",
-                "Return to the Norgandian Settlement and accept A Direwolf Delicacy.",
-                "Read the requested delicacy objective and follow the active marker while gathering supplies on the normal Norgan route.",
-                "Complete the marked handoff or encounter, then return to the settlement rather than assuming the quest ends in the field.",
-                "Turn in the request and check for A Hound and His Bone before starting another long expedition.",
-              ],
-              tips: [
-                "Keep this chain with the Freki unlock. The source index establishes the order but does not provide a reliable item-location route.",
+                "Ask Dorin what treat Freki likes. You need a Snowdeer Bone.",
+                "Hunt a Snowdeer in northeastern Norgan and bring the bone to Ilsa. Check back with her later.",
               ],
             },
             {
               name: "A Hound and His Bone",
-              start:
-                "Norgandian Settlement after A Direwolf Delicacy.",
-              finish:
-                "Finish the hound chain and claim its Lupinity-related reward.",
-              reward: "Lupinity-related reward.",
+              start: "After A Direwolf Delicacy, check back with Ilsa about the missing pup Skoll.",
+              finish: "Bring Skoll back safely for the Lupinity route.",
+              reward: "The successful rescue can grant the Treatise on Lupinity.",
               timed: false,
               steps: [
-                "Complete A Direwolf Delicacy and revisit the settlement quest giver.",
-                "Accept A Hound and His Bone and inspect the current bone-related objective in the quest log.",
-                "Travel to the marked objective with Freki’s support available and complete the request as directed.",
-                "Return to the settlement for the final handoff and collect the reward.",
-                "If the reward grants the Lupinity augment, read its Treatise and equip it at camp; it reduces jump and dash Stamina use while the hound accompanies you.",
-              ],
-              tips: [
-                "The imported index identifies the Lupinity connection but not the exact intermediate route, so keep the quest active while following its marker.",
+                "Ask Hal to show you where Skoll plays. Search between the rocks for Skoll’s Snowdeer Bone.",
+                "Show the bone to Ilsa, then give it to Freki. Follow her to a cave southwest of the village.",
+                "Carry the injured pup back to Ilsa on foot. Set him down to fight if necessary and pick him up again.",
+                "Use the Treatise on Lupinity to learn the Arisen augment that saves Stamina while traveling with a hound.",
               ],
             },
             {
               name: "The Truant Soldier",
-              start:
-                "Norgandian Settlement after Sealed History.",
-              finish:
-                "Resolve the soldier’s marked objective and return to the settlement for Spoils.",
-              reward: "Spoils.",
+              start: "Once the Commission clears the east exit of Mountain Stronghold, speak to Chrona near Wash in the stronghold hall.",
+              finish: "Rescue Amos promptly and check the quest log for the camp follow-up.",
+              reward: "35,000 XP and 25,000 gold. Ask Amos about the Ancient Map of Derelict Passage for Soul Searching.",
               timed: false,
               steps: [
-                "Complete Sealed History, including the Sealed Study research wait, to unlock the request.",
-                "Return to the Norgandian Settlement and accept The Truant Soldier.",
-                "Follow the marker toward the soldier’s indicated location, keeping the party supplied for the northern route.",
-                "Complete the encounter, escort, or handoff shown by the active objective without assuming it ends at the first conversation.",
-                "Return to the settlement for the turn-in and receive the Spoils reward.",
-                "Take the Spoils to Jiera for appraisal before resuming the Castle in the Ice story route.",
+                "Take the east elevator out of Mountain Stronghold and head northeast into the snowfield. Listen for Amos near the ruined tower.",
+                "Fight off the attackers on the ledge and speak to Amos. He can return to camp on his own.",
+                "If the log asks you to check in with Amos, find him at Northwall Campground. Look for his follow-up, The Stranger in the Snowfield.",
+              ],
+            },
+            {
+              name: "Village Defense",
+              start: "Check with Dorin beside the settlement bonfire after Rumbles in the North, especially after helping Dwayne.",
+              finish: "Commit to the night watch when you are ready to stay for the fight.",
+              reward: "Ring of Toppling and more crafting options at Hal’s forge. The XP and Rift Crystals vary.",
+              timed: false,
+              steps: [
+                "Agree to guard the settlement while Dorin looks after Hal.",
+                "Stay with the defenders, repel the attackers and defeat the Snowfoot. Check Hal’s forge after the watch.",
+              ],
+            },
+            {
+              name: "The Stranger in the Snowfield",
+              start: "After rescuing Amos, check Northwall Campground or the Sealed Study for his request.",
+              finish: "Locate the merchant Aymond before tackling the rest of his requests.",
+              reward: "Introduces Aymond and his shop.",
+              timed: false,
+              steps: [
+                "Speak to Amos about the stranger even if you have already met Aymond.",
+                "Look for the traveling merchant with a lantern and a large pack around campsites, the settlement and the snowfield roads.",
+                "Check in with Amos and Aymond as directed. Ask Amos about the old passage map for Soul Searching.",
               ],
             },
           ],
@@ -410,139 +351,91 @@ const dd2DarkArisenBaseSection: GuideSection = {
             title: "Power break 3 — spend Norgan progress before Reunion",
             when:
               "After The Castle in the Ice, while Soul Searching and Where There’s a Will, There’s a Way are opening the mid-to-late request chain.",
-            why: "This is the last comfortable pause before the final boss. Transmog, settlement rewards, new augments, and appraised upgrades all improve the party without requiring post-game unlocks.",
+            why: "This is the last comfortable pause before the final boss. Prioritize the Frostbright Ring and appraised upgrades for combat. Tailoring only changes appearance.",
             returnWhen:
               "Reaching the Far Shore is complete if available, the useful unlocked requests are turned in, and the best appraised equipment is equipped. Finish both intertwined story quests and defeat the Fallen Dragon before starting post-Reunion cleanup.",
           },
           sideQuests: [
             {
               name: "Reaching the Far Shore",
-              start:
-                "Progress Soul Searching; the quest route uses the Norgandian Settlement and Sealed Study.",
-              finish:
-                "Complete before post-Reunion cleanup if you want Norgan armor transmog available for the rest of the route.",
-              reward:
-                "Tailor Equipment at Hal, allowing appraised Norgan armor to change appearance.",
+              start: "Check with Jiera in the settlement after The Castle in the Ice. Ask Ryatt how to cross Lake Norgan.",
+              finish: "Recover the treatise and hand it to Hal to enable tailoring.",
+              reward: "Tailor Equipment at Hal’s forge. Changing appearance is cosmetic.",
               timed: false,
               steps: [
-                "Advance Soul Searching until the Far Shore request becomes available.",
-                "Start from the indicated settlement or Sealed Study contact and follow the active route objectives in order.",
-                "Complete the shore/travel objectives shown in the log, keeping Heatstones and the Spirit Compass available for whiteout navigation.",
-                "Return for the final turn-in and confirm that Tailor Equipment has unlocked at Hal’s forge.",
-                "Use Tailor Equipment on appraised Norgan armor to select a preferred appearance without discarding its Relic stats and enhancements.",
-                "Equip the finished set and return to Soul Searching or Where There’s a Will, There’s a Way.",
-              ],
-              tips: [
-                "Base-game armor is not generally made transmoggable by this unlock; the documented use is appraised Norgan armor.",
+                "Fight Fimbl north of Mountain Stronghold, inside the stronghold, then over the lake. Use the ballistae on the western shore in the last fight.",
+                "Once Fimbl falls, rest a day and cross the frozen lake to Lakeside Grotto. Open the chest there for the tailoring treatise.",
+                "Visit Jiera and take the book to Hal. Choose Tailor Equipment and check which armor can receive an appearance you have collected.",
               ],
             },
             {
               name: "Flight in the Night",
-              start:
-                "Norgandian Settlement after both Oh, to be in Vermund and Sealed History.",
-              finish:
-                "Complete the request chain and check Ilda’s newly opened store.",
-              reward:
-                "Quest completion and access to Ilda’s store.",
+              start: "After Oh, to Be in Vermund, speak to Ilda once Polyeidus has moved to the Sealed Study.",
+              finish: "Begin at nightfall. Aim to reach the scholar before dawn and return the letter immediately.",
+              reward: "Ilda’s shop with Heatstones and other supplies.",
               timed: false,
               steps: [
-                "Verify that Oh, to be in Vermund and Sealed History are both complete.",
-                "Return to the Norgandian Settlement and accept Flight in the Night.",
-                "Follow the active request marker through its current objectives, completing each handoff before advancing the main story.",
-                "Return to the settlement for the turn-in and confirm that Ilda’s store is available.",
-                "Browse Ilda’s stock for useful supplies before leaving, then resume the Lorade story route.",
-              ],
-              tips: [
-                "The source index confirms both prerequisites and Ilda’s store, but not the intermediate objective locations.",
+                "Activate the Sealed Study Portcrystal in advance. Meet Ilda while Dorin is on patrol.",
+                "Lead her to the fishing spot for salmon, the Winterweed Blossom and the coldstools beside the bones near the ruins. Defend her when enemies ambush the party.",
+                "Escort her into Polyeidus’s chamber at the Sealed Study. Return to Dorin by the settlement bonfire and deliver her letter.",
               ],
             },
             {
               name: "A Howl in the Dark",
-              start:
-                "Northwall Campground after The Castle in the Ice.",
-              finish:
-                "Resolve the campground request and return to the castle/Mordria route.",
-              reward:
-                "The exact reward is not listed in the imported guide; check the quest offer in game.",
+              start: "After Sticks and Stones, check with Morgus inside Northwall Campground when you can explore the snowfield.",
+              finish: "Hunt at night and bring a source of holy damage.",
+              reward: "Reward for retrieving Morgus’s pendant.",
               timed: false,
               steps: [
-                "Complete The Castle in the Ice and make sure the Northwall Campground route is active.",
-                "Travel to Northwall Campground and accept A Howl in the Dark.",
-                "Prepare for a snowfield trip with Heatstones and the Spirit Compass before following the request away from shelter.",
-                "Use the active marker to locate the howl’s source and complete the marked encounter or investigation.",
-                "Return to the quest contact for the turn-in, then rejoin the main route toward Lorade Castletown and Mordria.",
+                "Use the Spirit Compass to track the Blackdog in the snowfield near Gagana’s Grotto.",
+                "Dispel its protective aura with a holy weapon or a Mage’s Empyrean. Attack while it is vulnerable.",
+                "Loot the Fallen Pendant and give it to Morgus at Northwall Campground.",
               ],
             },
             {
               name: "The Snatching-Beast",
-              start:
-                "Norgan Snowfield after Sealed History.",
-              finish:
-                "Complete the snowfield hunt and return to the quest contact.",
-              reward:
-                "The exact reward is not listed in the imported guide; check the quest offer in game.",
+              start: "Find Wash at Mountain Stronghold once the eastern path to Norgan Snowfield opens.",
+              finish: "Return all five packs unopened for the best reward.",
+              reward: "A full delivery can earn 40,000 XP, 30,000 gold and three level 3 Ancient Spoils, plus supplies.",
               timed: false,
               steps: [
-                "Finish Sealed History and enter Norgan Snowfield with cold-weather supplies.",
-                "Locate The Snatching-Beast quest start and accept the hunt.",
-                "Follow the active trail or marker to the beast’s indicated area rather than searching the entire snowfield blindly.",
-                "Prepare for close combat, complete the marked beast encounter, and collect any objective items shown in the log.",
-                "Return to the quest contact for the turn-in, then resume the Castle in the Ice or Soul Searching route.",
+                "Track the Snowfoot to its cave in the snowfield. Pick up two supply packs in the entrance passages.",
+                "Fight the Snowfoot and search the chamber for three more packs. Check the rear ledge and cave wall.",
+                "Bring the five unopened packs to Wash at Northwall Campground. Choose to keep searching if you are short.",
               ],
             },
             {
               name: "No Spoils Get Left Behind",
-              start:
-                "Putrid Copse after Sealed History.",
-              finish:
-                "Protect Chrona through the marked encounter and complete the turn-in.",
-              reward:
-                "The exact reward is not listed in the imported guide; check the quest offer in game.",
+              start: "Look for Chrona after The Castle in the Ice. Her missing loot is in Putrid Copse.",
+              finish: "Recover the lost haul while exploring the area for Soul Searching.",
+              reward: "50,000 gold and 80,000 XP are reported for completion.",
               timed: false,
               steps: [
-                "Complete Sealed History, then travel to Putrid Copse with a party that can control groups of enemies.",
-                "Find and accept No Spoils Get Left Behind before advancing the Lorade Castletown objective.",
-                "Review Chrona’s protection condition and position the party so enemies cannot surround the back line.",
-                "Use area attacks to clear threats quickly while keeping Chrona alive through the marked encounter.",
-                "Confirm the protection objective is complete, collect the turn-in reward, and return to Soul Searching.",
+                "Ask Chrona about the ambush and the Spoils she left behind.",
+                "Search Putrid Copse for the missing haul. Check the quest log for the recovery objective before returning to Chrona.",
               ],
             },
             {
               name: "Quilt Me Down With a Feather",
-              start:
-                "Norgandian Settlement after The Stranger in the Snowfield.",
-              finish:
-                "Complete the request for the Firebird Cloak and satisfy the prerequisite for Back to the Temple.",
-              reward: "Firebird Cloak.",
+              start: "Check with the traveling merchant Aymond after The Castle in the Ice. Complete The Stranger in the Snowfield if you have yet to meet him.",
+              finish: "Finish the plume request before looking for Back to the Temple.",
+              reward: "Opens Aymond’s follow-up escort quest.",
               timed: false,
               steps: [
-                "Complete The Stranger in the Snowfield first; this request depends on that quest even though both are optional.",
-                "Return to the Norgandian Settlement and accept Quilt Me Down With a Feather.",
-                "Follow the active marker through the feather-related objectives, using the log to identify each required handoff.",
-                "Return to the settlement for the final turn-in and receive the Firebird Cloak.",
-                "Equip or store the cloak for cold-weather travel, then check the post-Reunion Back to the Temple chain before leaving.",
-              ],
-              tips: [
-                "Back to the Temple requires both Reunion and this quest, so finishing it now prevents a later prerequisite detour.",
+                "Visit Gagana’s nest and collect intact firebird plumes for Aymond’s blanket.",
+                "Return the plumes to Aymond and look for his next request near the castletown campground once you have access to the temple.",
               ],
             },
             {
               name: "Hal’s Treasure Hunt",
-              start:
-                "Norgandian Settlement after the village-defense prerequisite is complete.",
-              finish:
-                "Finish Hal’s search and claim the Frostbright Ring.",
-              reward: "Frostbright Ring.",
+              start: "Look for Hal after The Castle in the Ice. Complete Village Defense if he still has no request.",
+              finish: "Do this before long snowfield journeys to benefit from the ring.",
+              reward: "Frostbright Ring and 20,000 gold.",
               timed: false,
               steps: [
-                "Confirm that the village-defense prerequisite has been satisfied before expecting Hal’s request.",
-                "Speak to Hal in the Norgandian Settlement and accept the treasure hunt.",
-                "Read his current clue, follow the active treasure markers, and complete each search stage in sequence.",
-                "Return to Hal after the final objective rather than treating the last treasure interaction as the turn-in.",
-                "Claim the Frostbright Ring, equip it if it suits the build, and resume the story route.",
-              ],
-              tips: [
-                "The imported index names the village-defense prerequisite but does not identify it more precisely; do not substitute Hammer and Tongs without checking the live unlock state.",
+                "Approach each of the four wooden posts in the snowfield until it registers on the map.",
+                "Connect the west and east posts, then the north and south posts. The treasure is below the intersection.",
+                "Break through the soft snow or enter Snowslide Pass from the north. Collect the Rusted Ring and bring it back to Hal for restoration.",
               ],
             },
           ],
@@ -556,12 +449,12 @@ const dd2DarkArisenBaseSection: GuideSection = {
           timed: [],
           objectives: [
             "After Reunion, speak to Polyeidus at Castletown Campground, then meet the Pathfinder at Abyss Ridge to begin Into Rancor and receive the Soulless Godsbane.",
-            "Use the Eye of the Sphinx from inventory to reveal purple Rancor Vortex icons. Mark four encounters and prepare appraised equipment, advanced Obelisk skills, healing, and stamina support.",
+            "During Ruin-Night, defeat the Maister spirits at the Obelisks you want to complete. Use the Eye of the Sphinx from inventory to reveal purple Rancor Vortex icons. Mark four encounters and prepare appraised equipment, advanced Obelisk skills, healing, and stamina support.",
             "Clear each Vortex’s sealed waves and minibosses, collect the rewards, and return to the Pathfinder after four are complete.",
-            "Brandish the empowered Blade of Rancor at the bridge to open Nifhel. Use the nearby camp to finalize gear, augments, food, and pawn composition before jumping.",
-            "Defeat Satanachia in Nifhel Depth. The encounter has no elemental weakness, resistances, status susceptibility, or conventional weak point to exploit; win through equipment, augments, survival, and sustained stamina.",
+            "Brandish the empowered Blade of Rancor at the bridge to open Niflhel. Use the nearby camp to finalize gear, augments, food, and pawn composition before jumping.",
+            "Defeat Satanachia in Niflhel Depth. Aim for the third eye on the head, especially when the red orb appears. Carry Wakestones and curatives for a long fight.",
             "Use Empowered Rancor encounters and repeat Vortex clears to farm high-tier Spoils and refine the build. Appraise level-5 rewards and keep the deterministic crafting fallback for weak slots.",
-            "Finish A Keepsake, for Your Sake, Back to the Temple, and Beyond Ruin-Night as their prerequisites come online, then return to free roam or New Game+ with the true ending complete.",
+            "Check for A Keepsake, for Your Sake, Back to the Temple and Beyond Ruin-Night. Finish other base-game goals before New Game+. Using the Blade of Rancor again at Abyss Ridge restarts Ruin-Night until you beat Satanachia again.",
           ],
           detour: {
             title: "Final power check — build for Rancors, not the credits",
@@ -577,7 +470,7 @@ const dd2DarkArisenBaseSection: GuideSection = {
               start:
                 "After Reunion, speak to Polyeidus at Castletown Campground and then the Pathfinder at Abyss Ridge.",
               finish:
-                "Seal four Vortexes and return to the Pathfinder to open the route to Nifhel.",
+                "Seal four Vortexes and return to the Pathfinder to open the route to Niflhel.",
               reward:
                 "Vortex loot and access to Satanachia, the 500,000 XP Into Rancor completion reward, and the true-ending route.",
               timed: false,
@@ -587,9 +480,9 @@ const dd2DarkArisenBaseSection: GuideSection = {
                 "Choose four icons and prepare for sealed arena fights with area damage, healing, and enough stamina sustain for multiple waves.",
                 "Enter a Vortex, defeat the incoming waves and minibosses, and collect the reward before the area is considered secure.",
                 "Repeat the process at three more Vortexes, returning to camp or an inn between attempts if supplies run low.",
-                "Track the four completions in the quest log and avoid starting the Nifhel sequence with objectives still unresolved.",
-                "Return to the Pathfinder at Abyss Ridge and use the empowered Blade of Rancor at the bridge when ready.",
-                "Prepare at the nearby camp, then jump from the bridge to continue Into Rancor in Nifhel Depth.",
+                "Track the four completions in the quest log and avoid starting the Niflhel sequence with objectives still unresolved.",
+                "Check that you have received the Blade of Rancor. Return to the Pathfinder at Abyss Ridge and choose Proffer the blade when ready.",
+                "Prepare at the nearby camp, then jump from the bridge to continue Into Rancor in Niflhel Depth.",
               ],
               tips: [
                 "Each Vortex seals its area and sends several minibosses as well as ordinary waves. Treat it as a sustained encounter, not a single boss pull.",
@@ -611,7 +504,7 @@ const dd2DarkArisenBaseSection: GuideSection = {
                 "Stock Heatstones, healing, and stamina supplies before travelling, and activate nearby Portcrystals to shorten repeat attempts.",
                 "Select an Empowered Rancor encounter and clear its supporting waves or minions first so the party is not surrounded during the boss phase.",
                 "During the boss phase, preserve stamina for sustained damage and recovery rather than spending the entire bar on one opening.",
-                "Use exposed attack opportunities when they appear, but do not assume an elemental exploit; Satanachia specifically has none, and each encounter should be assessed on its own behavior.",
+                "Adapt your target to the boss. For Satanachia, aim for the third eye when it starts casting.",
                 "Claim the Spoils and repeat only while the rewards improve the build or complete the post-game request cleanup.",
               ],
               tips: [
@@ -620,7 +513,7 @@ const dd2DarkArisenBaseSection: GuideSection = {
               ],
             },
             {
-              name: "Satanachia in Nifhel Depth",
+              name: "Satanachia in Niflhel Depth",
               start:
                 "Into Rancor after four Rancor Vortexes and the Pathfinder’s bridge sequence.",
               finish:
@@ -631,62 +524,49 @@ const dd2DarkArisenBaseSection: GuideSection = {
               steps: [
                 "Seal four Rancor Vortexes and return to the Pathfinder at Abyss Ridge.",
                 "Brandish the empowered Blade of Rancor at the bridge, then stop at the nearby camp before opening the fight.",
-                "Equip the best appraised weapons and armor, advanced Obelisk skills, augments, cooked meat, and a dependable healer. Do not build around an assumed Satanachia weakness.",
-                "Jump from the bridge into Nifhel Depth and engage Satanachia with a plan for a direct endurance fight.",
+                "Equip the best appraised weapons and armor, advanced Obelisk skills, augments, cooked meat, and a dependable healer. Bring a ranged option for the third eye if your party allows it.",
+                "Jump from the bridge into Niflhel Depth and engage Satanachia with a plan for a direct endurance fight.",
                 "Maintain damage only while the party can sustain it; preserve enough stamina and healing to survive the full encounter rather than relying on a short burst.",
-                "Defeat Satanachia to stop the plan, restore Norgan’s skies, and secure the true ending and Ultimate-tier Spoils opportunity.",
+                "Defeat Satanachia to restore daylight and see Norgan’s true ending. Treat the empowered rematch as a separate goal.",
               ],
               tips: [
-                "Satanachia has no elemental weakness, resistance profile to exploit, status susceptibility, or ordinary weak point. Preparation and execution replace the usual boss puzzle.",
+                "Use ranged attacks on the third eye when Satanachia channels the red orb. Interrupting the cast can prevent a dangerous hex.",
               ],
             },
             {
               name: "A Keepsake, for Your Sake",
-              start:
-                "Norgandian Settlement after the required settlement quests and Into Rancor.",
-              finish:
-                "Complete the settlement chain after Into Rancor and claim the Proficiency-related reward.",
-              reward: "Proficiency-related reward.",
+              start: "After Reunion, check for the northern tremor and consult Polyeidus. Recheck once daylight returns if the quest has not appeared.",
+              finish: "Finish the investigation and check the reward before moving on.",
+              reward: "Reported outcomes include either a Treatise on Proficiency or ten Norgan Ducats.",
               timed: false,
               steps: [
-                "Finish Into Rancor and confirm the preceding settlement quests are complete before looking for the request.",
-                "Return to the Norgandian Settlement, accept A Keepsake, for Your Sake, and review its active objectives.",
-                "Follow the marked settlement and travel objectives in order, using the completed Rancor route to shorten any return trips.",
-                "Return for the final handoff and collect the Proficiency-related reward.",
-                "If the reward includes the Proficiency Treatise, read it and equip the augment at camp; it reduces the Stamina cost of the highest form of a weapon skill.",
+                "Ask Polyeidus about the tremor to the north and track the investigation in the quest log.",
+                "If you receive the Treatise on Proficiency, use it to unlock the Arisen augment that reduces Stamina use for top-level weapon skills.",
+              ],
+              tips: [
+                "The precise condition for receiving the treatise instead of Ducats is unconfirmed.",
               ],
             },
             {
               name: "Back to the Temple",
-              start:
-                "Norgandian Settlement after both Reunion and Quilt Me Down With a Feather.",
-              finish:
-                "Complete Aymond’s protection objective and return for the quest turn-in.",
-              reward:
-                "The exact reward is not listed in the imported guide; check the quest offer in game.",
+              start: "After Quilt Me Down with a Feather, check with Aymond at Castletown Campground once Mordria Temple is accessible.",
+              finish: "Protect Aymond during the trip through the temple.",
+              reward: "Rewards depend on the outcome. The best reported results include three level 4 Ancient armor Spoils.",
               timed: false,
               steps: [
-                "Defeat the Fallen Dragon in Reunion and finish Quilt Me Down With a Feather.",
-                "Return to the Norgandian Settlement and accept Back to the Temple.",
-                "Prepare a defensive party with area control and healing, then follow the marker back to the temple objective.",
-                "Protect Aymond through the marked encounter, prioritizing threats to Aymond over optional loot or distant enemies.",
-                "Confirm Aymond’s protection objective is complete and return to the settlement for the final turn-in.",
+                "Meet Aymond to begin his expedition for his grandfather’s journal.",
+                "Stay near him in Mordria Temple, clear enemies along the way and make sure he reaches each stop safely.",
               ],
             },
             {
               name: "Beyond Ruin-Night",
-              start:
-                "Norgandian Settlement after Into Rancor.",
-              finish:
-                "Complete the post-true-ending request and close the settlement cleanup route.",
-              reward:
-                "The exact reward is not listed in the imported guide; check the quest offer in game.",
+              start: "After restoring daylight, look for a letter at the Norgandian Inn.",
+              finish: "Read Eir’s letter before triggering another Ruin-Night.",
+              reward: "100,000 XP and 8,000 Rift Crystals are reported.",
               timed: false,
               steps: [
-                "Defeat Satanachia and complete Into Rancor so the post-story request can unlock.",
-                "Return to the Norgandian Settlement and accept Beyond Ruin-Night.",
-                "Follow its active markers through the remaining post-story objectives, using Norgan Portcrystals and the Eternal Ferrystone for return trips.",
-                "Turn in the completed request at the settlement and collect any final reward shown in the quest log.",
+                "Check the spare bed in the Norgandian Inn and read the letter.",
+                "Track Eir’s follow-up in the quest log. This guide has not verified the later steps.",
               ],
             },
           ],
@@ -714,7 +594,7 @@ const dd2DarkArisenOptionalSpec: OptionalContentSpec = {
   navLabel: "Optional 9 · Dark Arisen",
   title: "Optional Content 9 — Dark Arisen dungeons, Relics, and crafting",
   summary:
-    "A standalone directory for every Dark Arisen story break: Lost Rites dungeons, fixed Relic equipment and Obelisk skills, Norgan appraisal and crafting unlocks, and the post-Reunion Rancor cleanup. Story-only readers can skip this section and resume at the return checkpoint in each chapter.",
+    "This directory covers Lost Rites gear, Obelisk skills, randomized Relics, Norgan appraisal and crafting unlocks, and post-Reunion Rancors. Story-only readers can skip this section and resume at the return checkpoint in each chapter.",
   storySectionId: "dd2-dark-arisen-integrated",
   storyLabel: "Dark Arisen story",
   stageIndexes: [0, 1, 2, 3],

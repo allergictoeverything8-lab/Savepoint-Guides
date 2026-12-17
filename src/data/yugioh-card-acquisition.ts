@@ -2050,6 +2050,10 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Soulburner Booster Pack",
     "packUnlock": "Blue Gal’s Here!"
   },
+  "Cyber Dragon Nova": {
+    "pack": "Syrus Truesdale Booster Pack",
+    "packUnlock": "Field of Screams"
+  },
   "Cyber Dragon Vier": {
     "pack": "Syrus Truesdale Booster Pack",
     "packUnlock": "Field of Screams"
@@ -2076,6 +2080,10 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Syrus Truesdale Booster Pack",
     "packUnlock": "Field of Screams",
     "challenge": "Zane Truesdale"
+  },
+  "Cyber Twin Dragon": {
+    "pack": "Syrus Truesdale Booster Pack",
+    "packUnlock": "Field of Screams"
   },
   "Cyberdark Cannon": {
     "pack": "Syrus Truesdale Booster Pack",

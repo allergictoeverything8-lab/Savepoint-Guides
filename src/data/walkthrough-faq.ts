@@ -22,12 +22,12 @@ export const faqWalkthroughSections: GuideSection[] = [
           {
             question: "When should I switch from Thief to Mystic Spearhand?",
             answer:
-              "Unlock Mystic Spearhand during Readvent of Calamity, then switch once you can afford its core skills rather than arriving with an empty bar. Winding Cut, Mirour Shelde, and Ravinour’s Hond are the practical foundation. If you prefer ranged combat, use Archer into Magick Archer instead; if you prefer heavy melee, use Fighter into Warrior.",
+              "Ask Sigurd about his fighting style after the dragon battle during Readvent of Calamity in Melve. Switch when you want to start earning Mystic Spearhand ranks. At rank 3, buy Mirour Vesture and Thef’s Hond for 450 DCP each. Add Winding Cut at rank 4, Ravinour’s Hond at 5 and Mirour Shelde at 6. On 3.2 and later, charge the barrier to include nearby pawns.",
           },
           {
             question: "Should my main pawn stay a Mage all game?",
             answer:
-              "For a first playthrough, yes, unless another party member reliably covers healing and cleansing. Sorcerer has stronger offensive casting but does not replace the Mage’s healing role. A Mage main pawn should carry High Palladium, High Anodyne, High Halidom, and an element or boon appropriate to the party. Sorcerer is a reasonable switch only when you have a backup plan.",
+              "A Mage main pawn makes healing predictable, but you can hire one while training your pawn in other vocations. Anodyne is a built-in healing field and uses no weapon slot. Try High Palladium, High Levin, High Halidom and an elemental Affinity as they unlock. With six slots, add High Celerity and Argent Succor.",
           },
           {
             question: "Can my main pawn become Mystic Spearhand, Magick Archer, Trickster, or Warfarer?",
@@ -37,12 +37,12 @@ export const faqWalkthroughSections: GuideSection[] = [
           {
             question: "Can I change my appearance or race?",
             answer:
-              "Barberies can change hair, makeup, and markings. An Art of Metamorphosis, commonly purchased for 500 Rift Crystals from a pawn-guild vendor, allows a full appearance edit at a barberie and is consumed per character. Race is locked after character creation for both the Arisen and main pawn.",
+              "A barberie handles simple edits. For a wider appearance change, get Art of Metamorphosis at the Pawn Guild and use it at a barberie. Each use costs one book. It leaves the Arisen’s race and both characters’ names and monikers unchanged.",
           },
           {
             question: "Does body type matter?",
             answer:
-              "It has practical trade-offs rather than being purely cosmetic. Larger or heavier characters generally carry more, while shorter characters tend to regenerate stamina more efficiently. There is no single mandatory min-maxed body for a successful first run. If you use a lighter build, distribute loot and invest in Thews, carrying rings, and Golden Trove Beetles.",
+              "A heavier character can usually carry more. Choose the appearance you like and manage your load by sharing equipment and supplies. If you run out of space often, try the Fighter augment Thew, carrying rings and Golden Trove Beetles.",
           },
         ],
       },
@@ -53,12 +53,12 @@ export const faqWalkthroughSections: GuideSection[] = [
           {
             question: "How does saving actually work?",
             answer:
-              "Use the pause-menu manual save before risky quest chains, and use inn or house sleeps as safer fallbacks. Field autosaves can preserve bad encounters or failed states, so simply reloading may not undo what happened. Current versions offer more save-slot flexibility than launch-era guides describe. An interim save is useful, but remember that sleeping at an inn, house, or camp can overwrite it.",
+              "Title Update 3.2 expanded the game from one adventure slot to three. Each holds an Autosave, an Interim Save and a Last Inn Rest Save. For a manual checkpoint, use Pause → System → Save outside combat. Rest at an inn or your own dwelling to set the inn checkpoint. Camping advances time without setting that checkpoint. Check the save type and timestamp before rolling back.",
           },
           {
             question: "What does the hourglass icon mean?",
             answer:
-              "It marks a quest that can resolve or fail with the passage of time. The game does not provide a dependable countdown. Accept it only when ready to act, avoid resting or long travel, and prioritize the objective. Hourglass quests can fail silently while you are doing something else.",
+              "An hourglass beside a quest means that time can change the outcome. Go directly to the objective and avoid resting or taking a long oxcart trip. A quest without an hourglass can still close when you advance the story.",
           },
           {
             question: "I missed a quest or let its timer expire. Can I recover?",
@@ -68,7 +68,7 @@ export const faqWalkthroughSections: GuideSection[] = [
           {
             question: "An NPC died. What do I do?",
             answer:
-              "Use a Wakestone directly on the body, or find the body at the regional morgue or charnel house. Game8 lists a 5,000-gold body-location fee in the relevant interface. Three Wakestone Shards can be combined into one Wakestone. Act promptly because bodies can eventually be buried and the game does not present a clear universal timer.",
+              "Use a Wakestone carried by the Arisen on the body. If the body has moved, look in the regional morgue or charnel house. The attendant can mark the coffin with a candle for 5,000 gold. Bring your own Wakestone, which forms from three Wakestone Shards.",
           },
           {
             question: "I sold a quest item. Is it gone forever?",
@@ -78,7 +78,7 @@ export const faqWalkthroughSections: GuideSection[] = [
           {
             question: "Can I finish every quest in one playthrough?",
             answer:
-              "You can preserve nearly all meaningful content, but some outcomes are mutually exclusive and some quests have branching resolutions. A no-regret route means doing the quests, not seeing every possible outcome. Use manual saves before major choices if you want to inspect an alternate result without committing to it.",
+              "Some quest outcomes exclude each other. Aim to complete the storylines you care about, then use NG+ for other outcomes. On 3.2 and later, check your Interim Save before making a choice you may want to revisit.",
           },
         ],
       },
@@ -89,22 +89,22 @@ export const faqWalkthroughSections: GuideSection[] = [
           {
             question: "Is Dragonsplague real, and how do I recognize it?",
             answer:
-              "It is real. Warning signs include glowing or flickering red eyes, headaches or coughing, lethargy, altered or aggressive dialogue, stronger combat behavior, and most importantly ignoring your orders. It can spread and incubate before obvious symptoms. At the terminal stage, resting in town can trigger a massacre. Current patches include a direct cure; on older versions, forfeit or dismiss the pawn safely, or kill and revive/re-summon them as appropriate.",
+              "Watch for glowing red eyes, headaches and unusual refusals to follow orders. In Casual Mode, a pawn can recover without triggering a town disaster. In other modes, treat suspected cases before resting in town. Use Dragonsbaulk Draught from Title Update 3.2 onward. Dismiss a suspect hire or, if your main pawn becomes forfeit, summon them again at a Riftstone. Simply reviving a downed pawn does not clear the infection.",
           },
           {
             question: "Do items rot in storage?",
             answer:
-              "Food and flowers do not age while stored. Shared storage is available through an innkeeper’s Organize Storage option or a house chest, and the same storage network is used across locations. This makes it safe to stockpile ingredients and quest supplies until needed.",
+              "Shared inn and house storage keeps perishables fresh during ordinary play. Players have reported stored food spoiling on the transition to the Unmoored World. Use or process valuable perishables before that transition as a precaution.",
           },
           {
             question: "How do I fast travel efficiently?",
             answer:
-              "Activate fixed town Portcrystals, place portable Portcrystals at places you revisit, and use Ferrystones from the map. Oxcarts advance time and can be ambushed, and they stop working in the Unmoored World. Later patches add more generous travel options than launch-era guides describe, including additional fixed Portcrystals and, in current versions, a reusable travel item.",
+              "Since the June 2026 update, the first meeting with Captain Brant in Vernworth during Seat of the Sovran grants the reusable Eternal Ferrystone. Examine fixed Portcrystals as you travel and place portable ones near repeated stops. Select a Portcrystal on the map to travel. If travel fails, exit combat and try again under open sky.",
           },
           {
             question: "A quest NPC is not where the guide says. What should I check?",
             answer:
-              "Check the time of day, whether you completed the prerequisite, and whether an earlier quest choice changed their schedule. Many NPCs appear only at night, every other night, or after a few days. Use benches or the inn to advance time, then revisit the location. If an NPC died, check the relevant morgue or charnel house before assuming the quest is permanently broken.",
+              "Check your active quest and earlier choices, then try the regional morgue. If the NPC keeps a different schedule, check for time-sensitive quests before waiting on a bench or sleeping.",
           },
           {
             question: "My pawn will not do what I want. Can I change their behavior?",
@@ -114,7 +114,7 @@ export const faqWalkthroughSections: GuideSection[] = [
           {
             question: "How hard should I expect the endgame to be?",
             answer:
-              "Difficulty options changed after launch, so old answers about there being no difficulty selector may be outdated. As practical recommendations rather than requirements, level 30 or higher with good equipment is sensible for early drakes, 40–50 is comfortable for late-story encounters, and higher is better for the Unmoored World. Gear, augments, stamina management, and party composition matter as much as raw level.",
+              "The updated game offers Casual, Normal and Hard modes. On Normal, try a first drake around level 30 with a healer and upgraded weapons. Treat levels 40–50 as a rough late-story target. Your gear, stamina management and party matter more than hitting a precise number.",
           },
           {
             question: "Can I get more Newt Liqueur for Warfarer?",
@@ -124,7 +124,7 @@ export const faqWalkthroughSections: GuideSection[] = [
           {
             question: "Should I kill the Sphinx?",
             answer:
-              "Yes, but only after all ten riddles. The conventional kill is possible and does not inherently remove the riddle rewards, but the Unmaking Arrow is the intended reliable method. Weaken her into the arrow phase, start combat properly before firing, collect the Key of Sagacity, and open the large chest for the Eternal Wakestone.",
+              "Defeat her for the Eternal Wakestone. For the arrow route, switch to Archer and equip a bow before the final riddle. After the tenth answer, start combat promptly with ordinary shots at her hindquarters. Once she fights back, equip the Unmaking Arrow and aim at her animal hindquarters, away from her head and chest. Firing saves the game even if you miss. Use the Key of Sagacity to open the large chest.",
           },
         ],
       },
@@ -133,24 +133,36 @@ export const faqWalkthroughSections: GuideSection[] = [
         title: "FAQ references",
         items: [
           {
-            label: "RPS — Dragonsplague identification and removal",
-            url: "https://www.rockpapershotgun.com/dragons-dogma-2-dragonsplague-identify-get-rid-of",
+            label: "Capcom — saving, editing your appearance and using Ferrystones",
+            url: "https://www.capcom-support.com/hc/en-us/articles/13194547904540-Dragon-s-Dogma-2-Frequently-Asked-Questions-All-Platforms",
           },
           {
-            label: "Game8 — NPC revival and morgues",
-            url: "https://game8.co/games/Dragons-Dogma-2/archives/448867",
+            label: "Title Update 3.2 — saves, six skills and Dragonsbaulk Draught",
+            url: "https://www.pushsquare.com/news/2026/09/colossal-game-changing-dragons-dogma-2-patch-3-2-out-now-on-ps5",
           },
           {
-            label: "PC Invasion — Recovering sold key items",
-            url: "https://www.pcinvasion.com/CAN-YOU-RECOVER-SOLD-ITEMS-IN-DRAGONS-DOGMA-2-ANSWERED/",
+            label: "All Things How — Eternal Ferrystone acquisition and map instructions",
+            url: "https://allthings.how/dragon-s-dogma-2-how-to-get-the-eternal-ferrystone-and-fast-travel-to-a-portcrystal/",
           },
           {
-            label: "RPS — Changing appearance",
-            url: "https://www.rockpapershotgun.com/dragons-dogma-2-change-character-appearance",
+            label: "Capcom — item storage in ordinary play",
+            url: "https://game.capcom.com/manual/dd2/en/ps5/page/6/3",
           },
           {
-            label: "Game8 — Difficulty options",
-            url: "https://game8.co/games/Dragons-Dogma-2/archives/448449",
+            label: "Steam players — reported spoilage on reaching the Unmoored World",
+            url: "https://steamcommunity.com/app/2054970/discussions/0/4352239720870277980/",
+          },
+          {
+            label: "PowerPyx — Sphinx riddles and treasure",
+            url: "https://www.powerpyx.com/dragons-dogma-2-all-sphinx-riddles-solutions/",
+          },
+          {
+            label: "Gameplay demonstration — where to aim the Unmaking Arrow",
+            url: "https://www.youtube.com/watch?v=ZNM9RXucmvg",
+          },
+          {
+            label: "GamesRadar+ — Newt Liqueur sources",
+            url: "https://www.gamesradar.com/dragons-dogma-2-newt-liqueur/",
           },
         ],
       },

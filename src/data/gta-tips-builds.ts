@@ -342,8 +342,8 @@ export const gtaBuildsSection: GuideSection = {
         ],
         [
           "Randy",
-          "High-end vehicle deliveries and the 22-model Wish List; accepts tracked vehicles.",
-          "Chapter 3 through Clonin’ Keys / Zorrusso. Upward of $30,000 per vehicle; condition still matters.",
+          "High-end deliveries from Randy’s current Wish List, including eligible tracked vehicles.",
+          "Chapter 3 through Clonin’ Keys / Zorrusso. Cash varies by model and condition. Advanced Tracker registration comes later, after ¡Dale Mamba! and Randy’s call.",
         ],
         [
           "Yasmani and the Snap Gun",

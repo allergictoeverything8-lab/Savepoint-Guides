@@ -15,7 +15,7 @@ export const endgameWalkthroughSections: GuideSection[] = [
         title: "The build rule that matters",
         body: [
           "Character level and vocation rank are separate. Character level comes from XP and drives your stats. Vocation rank is advanced with Discipline Points and unlocks that vocation’s skills and augments. Weapon skills remain tied to a compatible vocation and weapon, while unlocked augments can be equipped across vocations.",
-          "Do not buy every weapon skill just because it is available. Buy the core skills for your current role, then invest in augments that remain useful after a switch. Later updates allow more weapon-skill slots than the launch version; on a four-slot setup, use the first four priorities below and swap the flex skills situationally.",
+          "Title Update 3.2 lets you equip six weapon skills. Core skills use no weapon slots. The tables show suggested loadouts using base-game skills. On older four-slot versions, start with priorities 1–4. Use the basic skill until you reach its upgrade rank.",
         ],
       },
       {
@@ -30,8 +30,8 @@ export const endgameWalkthroughSections: GuideSection[] = [
             "Thief has excellent mobility and early damage; Mage supplies healing, cleansing, boons, and elemental coverage.",
           ],
           [
-            "After Readvent of Calamity",
-            "Unlock Mystic Spearhand; switch when you can afford its core skills",
+            "After the dragon fight in Melve",
+            "Ask Sigurd about his fighting style, then switch at a guild when you want to start ranking Mystic Spearhand",
             "Mage",
             "Mystic Spearhand combines mobility, party protection, and strong large-enemy pressure.",
           ],
@@ -51,14 +51,15 @@ export const endgameWalkthroughSections: GuideSection[] = [
       },
       {
         type: "table",
-        title: "Thief priority",
+        title: "Thief • six weapon skills",
         columns: ["Priority", "Choice", "Purpose"],
         rows: [
-          ["1", "Skull Splitter", "Reliable multi-hit damage, especially from above or against large enemies."],
-          ["2", "Draw and Quarter", "High weak-point damage and a safe disengage while clinging."],
-          ["3", "Concussive Leap", "Mobility, positioning, and access to weak points."],
-          ["4", "Implicate", "Grounds smaller or aerial enemies and capitalizes on staggered large enemies."],
-          ["Flex", "Formless Feint or Blades of the Pyre", "Stamina-based defense or high burst from the Thief maisters."],
+          ["1", "Helm Splitter → Skull Splitter (rank 5)", "Use against tall enemies so more spins connect."],
+          ["2", "Gut and Run → Draw and Quarter (rank 8)", "Cling to a weak point to deal damage as you disengage."],
+          ["3", "Concussive Step → Concussive Leap (rank 6)", "Use the blast to reposition or reach a ledge."],
+          ["4", "Ensnare → Implicate (rank 7)", "Pull small enemies in or topple a staggered large enemy."],
+          ["5", "Formless Feint", "Srail’s defensive technique drains stamina while active. Turn it off between fights."],
+          ["6", "Pilfer → Plunder (rank 8)", "Steal from vulnerable enemies. Down large targets first."],
           ["Augments", "Endurance, Exaltation, Lethality, Ambuscade, Subtlety, Verve", "Stamina first, then weak-point/opening damage. Add Mettle or Vitality while learning."],
         ],
       },
@@ -66,21 +67,22 @@ export const endgameWalkthroughSections: GuideSection[] = [
         type: "prose",
         title: "How to play Thief",
         body: [
-          "Unlock Twin Fangs for real climbing and downed-enemy follow-up damage, Bump and Lift for passive theft, and Controlled Fall for recovery. Let a frontline pawn or stagger effect create an opening. Implicate smaller enemies, or climb a large enemy and use Draw and Quarter on its weak point. Skull Splitter is strongest when you can safely attack from above.",
-          "Cutting Wind is a useful group-clear swap, Powder Blast helps with stagger setup, Plunder supports theft, and Shadow Veil supports stealth. Treat these as situational tools rather than permanent slots.",
+          "Twin Fangs is your starting heavy attack. Hold it to cling to a large target or pin a small, staggered one. Bump and Lift adds a small theft chance to Carve. Controlled Fall helps you recover from a knockdown.",
+          "Swap in Cutting Wind to close gaps or Powder Blast for a planted explosive. Flaude’s Blades of the Pyre can burn you. If you try it, activate Formless Feint first and watch your stamina.",
         ],
       },
       {
         type: "table",
-        title: "Mystic Spearhand priority",
+        title: "Mystic Spearhand • six weapon skills",
         columns: ["Priority", "Choice", "Purpose"],
         rows: [
-          ["Core", "Twein Cut, Magike Cut, Winding Cut", "Normal attacks and Winding Cut supply much of the practical damage."],
-          ["1", "Mirour Shelde", "Party-protecting barrier; maintain it as much as practical."],
-          ["2", "Ravinour’s Hond", "Stamina recovery and close-range pressure; central to the rotation."],
+          ["Core", "Twein Cut, Magike Cut, Winding Cut (rank 4)", "Normal attacks and Winding Cut supply much of the practical damage."],
+          ["1", "Mirour Vesture (rank 3) → Mirour Shelde (rank 6)", "On 3.2 and later, charge the cast to shield nearby allies. A tap protects only you."],
+          ["2", "Thef’s Hond (rank 3) → Ravinour’s Hond (rank 5)", "Drain an enemy at close range to regain stamina."],
           ["3", "Dragoun’s Foin", "Gap close and engagement."],
           ["4", "Skiedragoun’s Feste", "Evasive repositioning."],
-          ["Flex", "Seching Storm or Wild Furie", "Homing-blade pressure or burst while stamina permits."],
+          ["5", "Seching Blade → Seching Storm", "Homing blades add pressure while you attack."],
+          ["6", "Wild Furie", "Use Sigurd’s burst skill during a safe opening with stamina to spare."],
           ["Augments", "Endurance, Exaltation, Zeal, Dominance, Lethality, Voracity", "Stamina capacity and recovery first, then knockdown, weak-point damage, and sustain."],
         ],
       },
@@ -88,7 +90,7 @@ export const endgameWalkthroughSections: GuideSection[] = [
         type: "prose",
         title: "How to play Mystic Spearhand",
         body: [
-          "Apply Mirour Shelde, close with Dragoun’s Foin, and use normal or Winding Cut strings with Seching Storm. Use Ravinour’s Hond before exhaustion, reposition, and refresh the shield. Treat the vocation as a mobile hybrid rather than a stationary Warrior.",
+          "Begin with Dragoun’s Stabbe and Seching Blade. At rank 3, budget 900 DCP for Mirour Vesture and Thef’s Hond together. Charge your barrier near your party, close the gap, then strike. The barrier can break and slows natural stamina recovery. Use Hond before exhaustion and recast the barrier when needed.",
         ],
       },
       {
@@ -96,29 +98,44 @@ export const endgameWalkthroughSections: GuideSection[] = [
         title: "Mage main pawn support setup",
         columns: ["Slot", "Recommendation", "Reason"],
         rows: [
-          ["1", "High Palladium", "Reduces incoming pressure with party protection."],
-          ["2", "High Anodyne", "Reliable healing for the player and party."],
-          ["3", "High Halidom", "Cleansing and support coverage."],
+          ["Core", "Anodyne", "The Mage starts with this healing field. It takes no weapon slot."],
+          ["1", "Palladium → High Palladium (rank 4)", "The upgrade extends protection to nearby allies."],
+          ["2", "Levin → High Levin (rank 4)", "Ranged damage against small or flying targets."],
+          ["3", "Halidom → High Halidom (rank 6)", "Cures a wider range of debilitations after the upgrade."],
           ["4", "Fire, Ice, or Lightning Boon/Affinity", "Choose the element that helps the party and exploits current enemies."],
-          ["Flex", "Argent Succor, Celestial Paean, Celerity, or attack magic", "Adjust for focused healing, party support, travel, or additional damage when support is covered."],
-          ["Augments", "Perpetuation, Exaltation, Endurance, Subtlety, Apotropaism or Mettle", "Longer-lasting support, stamina, lower enemy focus, and survivability."],
+          ["5", "Celerity → High Celerity (rank 7)", "Speeds up nearby allies."],
+          ["6", "Argent Succor (rank 8) or Celestial Paean", "Choose focused healing or a party buff. The latter exhausts the caster."],
+          ["Augments", "Perpetuation, Exaltation, Endurance, Subtlety, Apotropaism, Mettle", "Longer-lasting support, stamina, lower enemy focus, and survivability."],
           ["Behavior", "Kindhearted inclination and Chirurgeon specialization", "A practical support-oriented starting point; use Help to request useful pre-casting."],
         ],
       },
       {
         type: "table",
-        title: "Every vocation unlock and maister",
+        title: "Useful cross-vocation augments",
+        columns: ["Effect", "Augment", "Rank and purchase cost"],
+        rows: [
+          ["Physical defense", "Mettle", "Fighter 2 · 300 DCP"],
+          ["Maximum stamina", "Endurance", "Archer 4 · 900 DCP"],
+          ["Carry weight", "Thew", "Fighter 6 · 1,800 DCP"],
+          ["Knockdown resistance", "Constancy", "Sorcerer 6 · 1,800 DCP"],
+          ["Knockdown power", "Dominance", "Warrior 8 · 3,000 DCP"],
+          ["Stamina recovery", "Exaltation", "Mage 9 · 5,000 DCP"],
+        ],
+      },
+      {
+        type: "table",
+        title: "Base-game vocation unlocks and maisters",
         columns: ["Vocation", "Unlock", "Maister and teaching"],
         rows: [
           [
             "Fighter",
             "Starter",
-            "Lennart in Melve: progress his and Melve’s assistance chain through Scaly Invaders and the dragon-defense sequence for Riotous Fury.",
+            "Raise Lennart’s affinity in Melve. Speak to him after Readvent of Calamity for Soldier’s Code, which teaches Riotous Fury.",
           ],
           [
             "Archer",
             "Starter",
-            "Taliesin in Sacred Arbor: progress Glyndwr’s Gift of the Bow questline for Heavenly Shot.",
+            "Complete Gift of the Bow and A Trial of Archery to raise Taliesin’s affinity. Speak to him again in Sacred Arbor for Heavenly Shot.",
           ],
           [
             "Mage",
@@ -132,23 +149,23 @@ export const endgameWalkthroughSections: GuideSection[] = [
           ],
           [
             "Warrior",
-            "Vocation Frustration: bring Klaus the greatsword and archistaff from Trevo Mine.",
-            "Beren, after his questline and relocation toward Battahl: complete his quests and visit him for Arc of Might.",
+            "Hand the greatsword from Trevo Mine to Klaus in Vernworth during Vocation Frustration.",
+            "Complete Claw Them Into Shape and Beren’s Final Lesson. Speak to Beren at his childhood home south of Checkpoint Rest Town for Arc of Might.",
           ],
           [
             "Sorcerer",
-            "The same Vocation Frustration quest.",
+            "Hand the archistaff from Trevo Mine to Klaus during Vocation Frustration.",
             "Trysha teaches Meteoron after Spellbound; Myrddin in Checkpoint Rest Town teaches Maelstrom through The Sorcerer’s Appraisal.",
           ],
           [
             "Mystic Spearhand",
-            "Ask Sigurd about his fighting style after Readvent of Calamity; alternatively find him at Dragonsbreath Tower.",
-            "Sigurd at Dragonsbreath Tower/Harve: defeat the tower drake for Wild Furie.",
+            "Ask Sigurd about his fighting style immediately after the dragon battle in Melve. If you missed him, check Harve’s Coastal Hut or Dragonsbreath Tower.",
+            "Raise Sigurd’s affinity for Wild Furie. Help him fight at Dragonsbreath Tower, then check his hut in Harve if needed.",
           ],
           [
             "Trickster",
-            "Pay Luz at Reverent Shrine or progress through Flickering Shadows.",
-            "Luz at Reverent Shrine: reach Trickster rank 2 and find her real body in the ladder or upper area for Dragon’s Delusion.",
+            "Speak to Luz’s projection inside the Reverent Shrine in Battahl.",
+            "Climb the outside ladder and walk toward the front of the roof. Meet Luz in person for Theurgist’s Rite, which teaches Dragon’s Delusion.",
           ],
           [
             "Magick Archer",
@@ -165,28 +182,36 @@ export const endgameWalkthroughSections: GuideSection[] = [
       {
         type: "callout",
         tone: "info",
-        title: "A note on build patches",
-        body: "Skill slots, augments, and difficulty options have changed across updates. Use the priority lists as a framework rather than assuming an old four-slot screenshot describes your current version.",
+        title: "How to unlock a maister skill",
+        body: "Use the teaching item in your inventory, then equip the skill on the matching vocation at a guild. If a maister is holding back after a quest, try speaking again or raising their affinity. The Arisen and main pawn train and purchase ordinary skills and augments separately.",
       },
       {
         type: "links",
         title: "Build and vocation references",
         items: [
           {
-            label: "Game8 — Thief builds",
-            url: "https://game8.co/games/Dragons-Dogma-2/archives/Thief",
+            label: "Title Update 3.2 — six weapon slots, barrier charging and stamina",
+            url: "https://www.pushsquare.com/news/2026/09/colossal-game-changing-dragons-dogma-2-patch-3-2-out-now-on-ps5",
           },
           {
-            label: "Game8 — Mystic Spearhand builds",
-            url: "https://game8.co/games/Dragons-Dogma-2/archives/Mystic-Spearhand",
+            label: "AlcastHQ — Thief core skills and rank requirements",
+            url: "https://alcasthq.com/dragons-dogma-2-thief-vocation-class-guide/",
           },
           {
-            label: "GamerGuides — Support Mage",
-            url: "https://www.gamerguides.com/dragons-dogma-2/guide/vocations/mage/supportive-mage-build",
+            label: "The Game Crater — Mystic Spearhand ranks and costs",
+            url: "https://www.thegamecrater.com/dragons-dogma-2-full-mystic-spearhand-vocation-guide/",
           },
           {
-            label: "Game8 — Maister locations",
-            url: "https://game8.co/games/Dragons-Dogma-2/archives/447698",
+            label: "Dragon’s Dogma 2 Wiki — Anodyne and Mage skill list",
+            url: "https://wiki.eso-ui.com/index.php/Dragon%27s_Dogma_2%3AAnodyne",
+          },
+          {
+            label: "Augment ranks, costs and effects",
+            url: "https://dragonsdogma2.net/vocations/augments/",
+          },
+          {
+            label: "PowerPyx — maister locations and affinity",
+            url: "https://www.powerpyx.com/dragons-dogma-2-all-maisters-teachings-locations/",
           },
         ],
       },
@@ -204,15 +229,15 @@ export const endgameWalkthroughSections: GuideSection[] = [
       {
         type: "callout",
         tone: "warning",
-        title: "The two rules that prevent disaster",
-        body: "Do not attack the Sphinx before all ten riddles are complete. After the final riddle, attack promptly before she leaves, then use the Key of Sagacity on the large chest. Make a save before the finale and do not waste the Unmaking Arrow before combat is active.",
+        title: "Prepare the bow before answering the last riddle",
+        body: "To keep all ten rewards, wait until the final answer before attacking. Switch to Archer or Warfarer and equip a physical bow before you answer. Make an inn or interim save first. Firing the Unmaking Arrow triggers an autosave, even on a miss.",
       },
       {
         type: "prose",
         title: "Preparation",
         body: [
-          "Bring two portable Portcrystals if possible, several Ferrystones or the reusable travel item from your version, camping supplies, and a bow-capable Archer or Warfarer for the finale. Note where you collected your first Seeker’s Token for the Rumination riddle.",
-          "For Wisdom, recruit a pawn whose Moniker is SphinxParent, SphinxFather, or SphinxMother. Harve Village’s Riftstone of Fellowship is a convenient place to look. Check the Moniker field rather than assuming a similar display name works.",
+          "Mark where you collect the first Seeker’s Token of this playthrough. Bring a portable Portcrystal for each shrine or move one between them. Bring Ferrystones or use your Eternal Ferrystone on updated versions.",
+          "For Wisdom, try the Riftstone of Fellowship at Harve Village. The reliable choice is a Capcom pawn with the moniker SphinxParent, SphinxFather or SphinxMother.",
         ],
       },
       {
@@ -221,15 +246,15 @@ export const endgameWalkthroughSections: GuideSection[] = [
         items: [
           {
             title: "Mountain Shrine via the Ancient Battleground",
-            body: "Go north of Checkpoint Rest Town to the Ancient Battleground. Work through the rear or upper castle area into Worldsend Cavern, exit past the golem side, and follow the stairs or path to Mountain Shrine. This longer route connects naturally with Tolled to Rest.",
+            body: "Take the road northeast from Checkpoint Rest Town to the Ancient Battleground. Climb the castle ramparts and find Worldsend Cavern. Pass the golem, cross the Shrine Corridor and climb the long staircase to Mountain Shrine. Pair this trip with Tolled to Rest.",
           },
           {
             title: "Mountain Shrine via the Misty Marshes",
-            body: "Navigate toward the Abandoned Home in the Misty Marshes, continue north, climb toward Guerco Mountain Road, and follow the road, campsite, and pillar landmarks to the shrine. Place or activate a Portcrystal before starting.",
+            body: "From the west side of the Misty Marshes, follow the main road through Rock Wall Berme to the Ancient Battleground. Continue through Worldsend Cavern as above.",
           },
           {
             title: "Frontier Shrine after five riddles",
-            body: "From Checkpoint Rest Town, descend to the river beneath or near the main bridge and follow it west into the cavern. Climb the rubble on the right, continue past the fallen-log area and wooden bridge, pass the campsite and enemy encounters, and continue through the misty ruins to Frontier Shrine.",
+            body: "Follow the river west under the bridge at Checkpoint Rest Town. Follow the cavern and mountain path through the misty ruins to Frontier Shrine. Set down a portable Portcrystal here for the NPC riddles. After Reunion, the last four riddles arrive in random order.",
           },
         ],
       },
@@ -260,7 +285,7 @@ export const endgameWalkthroughSections: GuideSection[] = [
           ],
           [
             "Rumination",
-            "Return to where you collected your first Seeker’s Token, collect the Finder’s Token, and return within seven in-game days. Retrieve anything left at Mountain Shrine before the final turn-in.",
+            "Within seven in-game days, fetch the Finder’s Token from the location of your first Seeker’s Token this playthrough and hand it over. If you miss the deadline, you can continue the quest but lose this reward and a perfect run.",
             "Three Ferrystones",
           ],
           [
@@ -270,7 +295,7 @@ export const endgameWalkthroughSections: GuideSection[] = [
           ],
           [
             "Differentiation",
-            "Bring the shown twin. Dante is on Checkpoint Rest Town’s Vermund side; Vergil is on the Battahl side. Carry him and use a Ferrystone to return.",
+            "Screenshot the twin. Straight-haired Dante is on the Vermund side of Checkpoint Rest Town. Curly-haired Vergil is on the Battahl side. Carry the correct twin and use a Ferrystone to return.",
             "Whimsical Daydream",
           ],
           [
@@ -280,19 +305,19 @@ export const endgameWalkthroughSections: GuideSection[] = [
           ],
           [
             "Recollection",
-            "Place the correct number of statues fully on the central dais. The answer is the number of riddles already credited, including Reunion. Count opened reward chests as a cross-check.",
+            "Put one statue on the dais for each riddle already solved, including Reunion. Count unlocked reward chests at both shrines. The table below assumes you solved the first five.",
             "Unmaking Arrow",
           ],
           [
             "Contest",
-            "Equip the Ring of Derision and defeat the summoned opponent. Stagger or grab it and throw it from the arena or cliff for the easy solution. Unequip the ring afterward.",
+            "The Sphinx equips the Ring of Derision. Stagger the opponent, pick him up and throw him off the cliff. Remove the ring afterward to restore your damage.",
             "Ring of Ambition",
           ],
         ],
       },
       {
         type: "table",
-        title: "Recollection statue count",
+        title: "Recollection statue count if you solved every previous riddle",
         columns: ["When Recollection appears", "Statues on the dais"],
         rows: [
           ["Immediately after Reunion, before another Frontier riddle", "6"],
@@ -306,20 +331,20 @@ export const endgameWalkthroughSections: GuideSection[] = [
         id: "sphinx-finale-detailed",
         title: "Defeat the Sphinx and claim the Eternal Wakestone",
         start:
-          "Finish all ten riddles, then attack before she departs. Switch to Archer or Warfarer first.",
+          "Before the final answer, equip a physical bow as Archer or Warfarer. Finish the last riddle, then attack promptly before the Sphinx leaves.",
         timing:
-          "The arrow is consumed and its use is effectively committed by saving. A miss or premature shot can cost the easy kill.",
+          "Fire only when your shot is clear. The game autosaves on firing the Unmaking Arrow.",
         reward:
           "Key of Sagacity, which opens the large chest containing the one-use Eternal Wakestone, plus additional gold and drops.",
         steps: [
-          "Complete the final reward conversation and attack promptly to initiate the boss fight.",
-          "Weaken her until the arrow-ready phase. Guides describe the cue as the necklace glowing purple or roughly half health; do not fire before combat has properly started.",
-          "Fire the Unmaking Arrow during that phase. A conventional kill is possible by attacking the lion or bird body portions, but it is much slower.",
+          "Use normal attacks on the animal half of the Sphinx until combat starts and you see the boss health bar.",
+          "If Recollection was last, quickly collect the Unmaking Arrow from its chest once you have stopped her departure. If you already have the arrow, equip it now.",
+          "Shoot the animal flank or hind leg. You can fire once combat begins. For a conventional kill, tell pawns to wait and focus your attacks on the legs and rear. Hitting the human head or chest risks making her flee.",
           "Collect the Key of Sagacity and use it on the largest chest behind her to obtain the Eternal Wakestone.",
         ],
         tips: [
           "The Eternal Wakestone is one-use despite its name. It revives multiple NPCs in an area and is best saved for a mass-casualty event such as terminal Dragonsplague in a town.",
-          "Finish the entire quest before the A New Godsway turn-in. Guide descriptions of the exact cancellation point vary, so earlier is safer.",
+          "Finishing before the 15-crystal hand-in is a planning recommendation. The hand-in is not a confirmed Sphinx cutoff.",
         ],
       },
       {
@@ -327,20 +352,16 @@ export const endgameWalkthroughSections: GuideSection[] = [
         title: "Sphinx references",
         items: [
           {
-            label: "Rock Paper Shotgun — All Sphinx riddles",
-            url: "https://www.rockpapershotgun.com/dragons-dogma-2-sphinx-riddle-solutions",
+            label: "PowerPyx — Riddle order, prizes and Finder’s Token",
+            url: "https://www.powerpyx.com/dragons-dogma-2-all-sphinx-riddles-solutions/",
           },
           {
-            label: "Game8 — Sphinx locations and solutions",
-            url: "https://game8.co/games/Dragons-Dogma-2/archives/448793",
+            label: "GameSpot — Sphinx solutions and the Unmaking Arrow",
+            url: "https://www.gamespot.com/gallery/dragons-dogma-2-sphinx-riddles-solutions-puzzles-guide/2900-5188/",
           },
           {
-            label: "Game8 — Should you kill the Sphinx?",
-            url: "https://game8.co/games/Dragons-Dogma-2/archives/449768",
-          },
-          {
-            label: "VGC — Sphinx guide",
-            url: "https://www.videogameschronicle.com/guide/dragons-dogma-2-sphinx-location-riddles/",
+            label: "Push Square — Riddle recovery and fighting without the arrow",
+            url: "https://www.pushsquare.com/guides/dragons-dogma-2-all-sphinx-riddle-answers-locations-and-rewards",
           },
         ],
       },
@@ -364,28 +385,28 @@ export const endgameWalkthroughSections: GuideSection[] = [
         timing:
           "Treat the 15-Wyrmslife-Crystal turn-in as a conservative side-content deadline. Finish Sphinx, romances, maisters, and vocation unlocks first and make a save.",
         reward:
-          "After delivering the crystals and returning the next day: the Empowered Godsbane Blade.",
+          "After giving Ambrosius 15 Wyrmslife Crystals and returning the next day, receive the Empowered Godsbane Blade, 6,000 XP, 35,000 gold and a Wakestone.",
         steps: [
           "Speak to Ambrosius and learn that he requires 15 Wyrmslife Crystals.",
-          "Farm drake or lesser-dragon kills. RPS reports roughly 10–15 crystals per kill, with two kills commonly enough, although amounts vary.",
-          "Common targets include the drake northeast of the Nameless Village and the drake atop Dragonsbreath Tower in Wyrmsblood Forest.",
+          "Count the crystals you already have. If you need more, hunt dragons and loot their bodies. Check the total after each fight.",
+          "Try the dragon at Dragonsbreath Tower southwest of Bakbattahl, where Sigurd may help, or the drake at the Ancient Battleground northeast of Checkpoint Rest Town.",
           "A Thief can also use Pilfer or Plunder to steal crystals from drakes, especially while they are down.",
           "Deliver 15 crystals to Ambrosius, let a day pass, and return in the morning to receive the Empowered Godsbane Blade.",
         ],
         tips: [
-          "The Dragonforged at Bay Wayside Shrine spends Wyrmslife Crystals on travel items, arrows, and equipment. Reserve the 15 needed for the quest before shopping.",
+          "The Dragonforged at Bay Wayside Shrine sells an Unmaking Arrow for eight Wyrmslife Crystals. To buy it for the Gigantus fight and still complete this quest, set aside 23 crystals in total.",
           "Around level 30 with a healer and good equipment is a sensible starting point for drake hunting, not a hard requirement.",
         ],
       },
       {
         type: "table",
-        title: "Three thresholds, not one vague point of no return",
+        title: "Three late-game checkpoints",
         columns: ["Threshold", "What it means", "Safe action"],
         rows: [
           [
-            "15-WLC turn-in / A New Godsway completion",
-            "Conservative side-content deadline. The map may remain traversable, but quest availability can change.",
-            "Finish Sphinx, maisters, romances, vocation unlocks, and other important side quests first; make a save.",
+            "Before delivering 15 Wyrmslife Crystals",
+            "This is a suggested cleanup stop. Handing over the crystals and collecting the finished blade the next day are separate steps. The Phantom Oxcart can cancel when you complete A New Godsway.",
+            "Finish important side quests, stock up for the Talos fight and save before returning for the blade.",
           ],
           [
             "Upper Moonglint Tower",
@@ -408,14 +429,14 @@ export const endgameWalkthroughSections: GuideSection[] = [
         timing:
           "Use the upper Moonglint Tower objective as the last ordinary preparation threshold. Do not start Legacy with unresolved side content.",
         steps: [
-          "Prepare your weapon, armor, augments, healing supplies, and pawn composition before following the quest route.",
-          "Follow Phaesus through the Spellseal Door and proceed through the Guardian Gigantus sequence.",
-          "You can attack the construct’s glowing stakes for Wakestone Shards, but it can also become disabled without your intervention. Its combat objective is optional and does not prevent story advancement.",
+          "Prepare before approaching the Spellseal Door. For a quick stop, equip a bow as Archer and bring an Unmaking Arrow. The Dragonforged sells one for eight Wyrmslife Crystals.",
+          "Follow Phaesus through the door. If using the arrow, get a clear shot at Talos’s upper body as he approaches the bridge. He can continue walking for a while even after the stakes break.",
+          "Alternatively, break all the glowing stakes by climbing, shooting or using ballistae. Check fallen stakes for Wakestone Shards. The story can advance if you ignore him, but stopping him early protects structures and helps preserve When Wills Collide.",
           "Resolve Raghnall’s Clash and Conclusion on Moonglint Tower if its prerequisites are complete.",
           "Stop before the upper tower objective if you need to rest, resupply, or finish anything else. Proceeding triggers the transition into Legacy.",
         ],
         tips: [
-          "Avoid petrifying Talos with a Medusa Head during this quest if you care about When Wills Collide; a conditional warning associates that interaction with losing the quest.",
+          "If you want Talos to help later, stop him with his body intact. Aim for an early stop and avoid petrifying him.",
         ],
       },
       {
@@ -429,7 +450,7 @@ export const endgameWalkthroughSections: GuideSection[] = [
         reward:
           "Using the Empowered Godsbane Blade on yourself opens the Unmoored World route.",
         steps: [
-          "Defeat the impostor’s guards or complete the tower-top encounter.",
+          "Survive the encounter with the impostor and his guards until the summoning scene plays.",
           "When the Dragon appears, attack it to accept the battle. Refusing leads to the sacrifice or bad-ending branch, not the Unmoored World.",
           "During the flight on its back, crawl toward its underside and glowing heart rather than waiting to arrive at the normal battlefield.",
           "Open the inventory, select the Empowered Godsbane Blade, and choose Use on Self. This kills the Dragon and begins the Unmoored sequence.",
@@ -443,12 +464,12 @@ export const endgameWalkthroughSections: GuideSection[] = [
           {
             label: "Defeat the Dragon normally, then take the throne",
             result:
-              "Leads to the normal ending. You can still recover the secret route before taking the throne by speaking to the Pathfinder.",
+              "Remain seated through the credits for the normal ending. To pursue the secret ending afterward, choose Load from Last Save at the title screen. Starting New Game+ moves you to the next playthrough.",
           },
           {
             label: "Defeated the Dragon normally but want the secret route",
             result:
-              "Do not take the throne immediately. Find the glowing Pathfinder at the table to the side of the throne and speak to him twice. He returns you to the flight for the self-use sequence.",
+              "During the coronation, speak to the glowing Pathfinder beside the throne. Find him again in the crowd and speak to him a second time to replay the flight.",
           },
         ],
       },
@@ -457,20 +478,20 @@ export const endgameWalkthroughSections: GuideSection[] = [
         title: "Endgame references",
         items: [
           {
-            label: "Game8 — A New Godsway",
-            url: "https://game8.co/games/Dragons-Dogma-2/archives/A-New-Godsway",
+            label: "PowerPyx — A New Godsway",
+            url: "https://www.powerpyx.com/dragons-dogma-2-a-new-godsway-walkthrough/",
           },
           {
-            label: "RPS — Point-of-no-return overview",
-            url: "https://www.rpgsite.net/guide/15650-dragons-dogma-ii-point-no-return-guide",
+            label: "PowerPyx — The Guardian Gigantus",
+            url: "https://www.powerpyx.com/dragons-dogma-2-the-guardian-gigantus-walkthrough/",
           },
           {
-            label: "Game8 — Legacy",
-            url: "https://game8.co/games/Dragons-Dogma-2/archives/Legacy",
+            label: "PowerPyx — Legacy and replaying the flight",
+            url: "https://www.powerpyx.com/dragons-dogma-2-legacy-walkthrough/",
           },
           {
-            label: "Game8 — Endings",
-            url: "https://game8.co/games/Dragons-Dogma-2/archives/448658",
+            label: "XboxAchievements — The Phantom Oxcart cutoff",
+            url: "https://www.xboxachievements.com/game/dragons-dogma-2/achievement/are-we-there-yet.html",
           },
         ],
       },
@@ -488,15 +509,15 @@ export const endgameWalkthroughSections: GuideSection[] = [
       {
         type: "callout",
         tone: "warning",
-        title: "This is not a victory lap",
+        title: "Clear regional trials before spending rests",
         body: "Do not sleep unnecessarily. Bring Wakestones, Allheal Elixirs, and pawn-healing supplies. Clear red beacons as you go, and handle Talos promptly if you care about When Wills Collide. Oxcarts stop working, and death without revival can restart you from an earlier Unmoored checkpoint.",
       },
       {
         type: "prose",
         title: "How the destruction timer works",
         body: [
-          "The Unmoored World is primarily rest-driven, not a normal real-time countdown. Resting at an inn, house, or camp advances the destructive state. Guide descriptions of the exact limit vary—roughly four days, ten rest days, or a sleep/checkpoint limit—but the consistent advice is to minimize rests.",
-          "Clearing red beacons delays or prevents associated destruction, and restarting Talos can also arrest the process. Boss enemies can drop Ferrystones, and Rothais’s Seafloor Shrine sequence opens additional Portcrystal access. The final Seafloor Shrine beacon remains available even if you neglect evacuations, but doing so sacrifices content and rewards.",
+          "Resting in a bed advances the day and can let the red fog swallow regions with unresolved trials. Plan around rests, not minutes spent exploring. The first region lost and the limit on total rests are different milestones.",
+          "Clear the regional red beams and check the fallen Talos if available. With those threats resolved, finish the evacuations and explore before using the final red beacon at Seafloor Shrine. You still have a limited number of rests.",
         ],
       },
       {
@@ -504,28 +525,28 @@ export const endgameWalkthroughSections: GuideSection[] = [
         title: "Recommended opening and evacuation order",
         items: [
           {
-            title: "1. Recover your pawn and clear Bakbattahl",
-            body: "Enter the Unmoored World and go to the Forbidden Magick Research Lab to begin Dreams Apart and recover your Main Pawn. Then handle the Flamebearer Palace beacon for A Scholarly Pursuit and complete Civil Unrest.",
+            title: "1. Recover your pawn and open the evacuation hub",
+            body: "In Dreams Apart, climb the stairs above Ambrosius’s workshop at the Forbidden Magick Research Lab and speak to Phaesus. Visit Seafloor Shrine and speak to Rothais at the blue light for Halls of the First Dawn. Leave the final red beam alone.",
           },
           {
-            title: "2. Secure Sacred Arbor",
-            body: "Complete Wandering Roots. Prior completion of The Ailing Arborheart and the forge chain provides the easier Arborheart-cutting solution.",
+            title: "2. Clear the threats outside the shrine",
+            body: "Handle the red trials at Vernworth and Sacred Arbor and A Scholarly Pursuit in Bakbattahl. Check the Talos marker on Agamen Volcanic Island with your main pawn. Resolve any remaining island trials yourself.",
           },
           {
-            title: "3. Secure the Excavation Site",
-            body: "Complete Shepherd of the Pawns by helping Henrique, retrieving the Overseers’ Lodge Key, and returning the Diminished Godsway.",
+            title: "3. Evacuate Sacred Arbor and the Excavation Site",
+            body: "Complete Wandering Roots with the Arborheart cutting if you finished the elf questline. At the Excavation Site, defeat the golem and bring Henrique the Diminished Godsway for Shepherd of the Pawns.",
           },
           {
-            title: "4. Complete Vernworth",
-            body: "Start The Regentkin’s Resolve with Brant, then Sven. Bring Disa to Sven and resolve Allard’s oxcart situation.",
+            title: "4. Evacuate Bakbattahl and Vernworth",
+            body: "Speak to Menella and resolve the three conflicts in Civil Unrest. For The Regentkin’s Resolve, visit Brant and Sven, bring Disa to Sven and secure the oxcarts.",
           },
           {
             title: "5. Complete Volcanic Island Camp",
             body: "For The Importance of Aiding Ernesto, bring Gautstafr and Cliodhna back to camp, then persuade Lamond to assist.",
           },
           {
-            title: "6. Handle Talos and the final beacon",
-            body: "After the evacuation and beacon work, approach Talos’s resting place or speak to Ambrosius for When Wills Collide. Watch Talos fight the Purgener Dragon, then activate the new Seafloor Shrine beacon only when exploration is finished.",
+            title: "6. Return to Seafloor Shrine",
+            body: "Verify all five settlement evacuations and finish exploration and shopping. Use the Empowered Godsbane Blade at the final red beam only when you are ready to leave the Unmoored World.",
           },
         ],
       },
@@ -540,7 +561,7 @@ export const endgameWalkthroughSections: GuideSection[] = [
           ],
           [
             "A Scholarly Pursuit",
-            "At the red beacon outside Flamebearer Palace, respond with the Godsbane Blade. Protect and follow Phaesus, destroy the artifacts or statue, and avoid meteor markers. Rewards include 35 Wyrmslife Crystals.",
+            "Use the Godsbane Blade at the Flamebearer Palace red beacon. Follow Phaesus around the barrier to the dragon statue. Avoid impact zones and revive him if necessary. Guides report either 30 or 35 Wyrmslife Crystals.",
           ],
           [
             "Halls of the First Dawn",
@@ -548,7 +569,7 @@ export const endgameWalkthroughSections: GuideSection[] = [
           ],
           [
             "Civil Unrest",
-            "Speak to Manella near the oxcart area in Bakbattahl. Resolve the northern brawl, marketplace argument, and Vocation Guild duel, then report back. If Nadinia is available, speak to her in the palace to finish the evacuation.",
+            "Find Menella near the Bakbattahl oxcart area or palace. Resolve the brawl, market dispute and Vocation Guild duel. Return to Menella, then follow the objective to Nadinia at the palace.",
           ],
           [
             "The Regentkin’s Resolve",
@@ -560,7 +581,7 @@ export const endgameWalkthroughSections: GuideSection[] = [
           ],
           [
             "The Importance of Aiding Ernesto",
-            "Speak to Ernesto at Volcanic Island Camp, bring Gautstafr and Cliodhna back from the Windwalker’s Home area, then persuade Lamond to assist. Prior Newt Liqueur gifts can help.",
+            "Speak to Ernesto at Volcanic Island Camp. Escort Gautstafr and Cliodhna from Windwalker’s Home and ask Lamond to guard the couple, then report to Ernesto.",
           ],
           [
             "Shepherd of the Pawns",
@@ -568,7 +589,7 @@ export const endgameWalkthroughSections: GuideSection[] = [
           ],
           [
             "When Wills Collide",
-            "After evacuation and beacon work, speak to Ambrosius or approach Talos’s resting place north of Volcanic Island Camp. Watch Talos battle the Purgener Dragon.",
+            "After Dreams Apart, approach the Talos marker on Agamen Volcanic Island with your main pawn if the construct survived. Follow Phaesus. Talos can deal with island trials. Check the remaining red beams afterward.",
           ],
           [
             "Final beacon",
@@ -580,27 +601,35 @@ export const endgameWalkthroughSections: GuideSection[] = [
         type: "callout",
         tone: "info",
         title: "Order caveat",
-        body: "There is no mandatory settlement order. Some guides prioritize Bakbattahl because it is close and efficient; others flag Sacred Arbor and the Excavation Site as early-risk locations. The order above is a risk-aware synthesis, not a universal destruction script. Saving Nadinia and completing the elf questline beforehand makes their evacuations easier.",
+        body: "Settlement order is flexible. Trial completion protects regions from the fog. Evacuation is a separate objective. Prior completion of the Arborheart quests saves rests, and saving Nadinia makes the palace handoff easier.",
       },
       {
         type: "links",
         title: "Unmoored World references",
         items: [
           {
-            label: "Game8 — Unmoored World walkthrough",
-            url: "https://game8.co/games/Dragons-Dogma-2/archives/449759",
+            label: "PowerPyx — Dreams Apart",
+            url: "https://www.powerpyx.com/dragons-dogma-2-dreams-apart-walkthrough/",
           },
           {
-            label: "RPS — Halls of the First Dawn",
-            url: "https://www.rockpapershotgun.com/dragons-dogma-2-halls-of-the-first-dawn-quest-walkthrough",
+            label: "PowerPyx — When Wills Collide",
+            url: "https://www.powerpyx.com/dragons-dogma-2-when-wills-collide-walkthrough/",
           },
           {
-            label: "RPS — When Wills Collide",
-            url: "https://www.rockpapershotgun.com/dragons-dogma-2-when-wills-collide-quest-walkthrough",
+            label: "PowerPyx — Halls of the First Dawn",
+            url: "https://www.powerpyx.com/dragons-dogma-2-halls-of-the-first-dawn-walkthrough/",
           },
           {
-            label: "Game8 — Dreams Apart",
-            url: "https://game8.co/games/Dragons-Dogma-2/archives/Dreams-Apart",
+            label: "PowerPyx — A Scholarly Pursuit",
+            url: "https://www.powerpyx.com/dragons-dogma-2-a-scholarly-pursuit-walkthrough/",
+          },
+          {
+            label: "Neoseeker — A Scholarly Pursuit reward comparison",
+            url: "https://www.neoseeker.com/dragons-dogma-2/guides/A_Scholarly_Pursuit",
+          },
+          {
+            label: "PowerPyx — The Importance of Aiding Ernesto",
+            url: "https://www.powerpyx.com/dragons-dogma-2-the-importance-of-aiding-ernesto-walkthrough/",
           },
         ],
       },

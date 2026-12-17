@@ -2719,8 +2719,9 @@ import type { CardDuelAcquisition } from "../types";
 import { cardAcquisitions } from "./yugioh-card-acquisition";
 
 /**
- * Merge the two Challenge databases. A source is "verified" only when both
- * YGOPRODeck and Link Evolution Pro list it. API-only claims are omitted.
+ * The renderer shows one badge per card, so every displayed opponent must
+ * match the other dataset by name to earn that badge. A count or a partial
+ * name is insufficient. API-only claims are omitted.
  * Campaign entries remain single-source reports from YGOPRODeck's location
  * data and are labeled accordingly in the UI.
  */
@@ -2738,7 +2739,12 @@ export function getCardDuelAcquisition(
 
   if (independentChallenge && independentChallenge.length > 0) {
     result.challenge = independentChallenge.join("; ");
-    result.challengeVerified = Boolean(base.challenge);
+    const names = (base.challenge ?? "")
+      .split(/[;,]/)
+      .map((entry) => entry.replace(/\s*\(\d+\)$/, "").trim().toLowerCase());
+    result.challengeVerified = independentChallenge.every(
+      (opponent) => names.includes(opponent.trim().toLowerCase()),
+    );
   } else {
     delete result.challenge;
     result.challengeVerified = false;
