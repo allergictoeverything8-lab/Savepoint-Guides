@@ -28,6 +28,7 @@ import {
   getSectionItemIds,
   percentage,
 } from "../guide-utils";
+import { toolList } from "../tools/ToolsPage";
 import { useProgress } from "../progress";
 import { GameCover } from "../components/GameCover";
 import { GuideBlocks } from "../components/GuideBlocks";
@@ -199,14 +200,14 @@ export function GuidePage() {
                 onClick={() => {
                   if (
                     window.confirm(
-                      `Reset all checklist progress for ${game.title}?`,
+                      `Reset guide checkpoints for ${game.title}? Planner and inventory data will stay saved.`,
                     )
                   ) {
                     resetGame(game.id);
                   }
                 }}
               >
-                <RotateCcw size={15} /> Reset progress
+                <RotateCcw size={15} /> Reset guide checkpoints
               </button>
             )}
           </div>
@@ -281,7 +282,7 @@ export function GuidePage() {
           </div>
           <div className="guide-nav__footer">
             <span className="status-pulse" />
-            Progress saved in this browser
+            <Link to="/sync">Sync &amp; backup →</Link>
           </div>
         </aside>
 
@@ -292,6 +293,10 @@ export function GuidePage() {
             </p>
             <h2>{activeSection.title}</h2>
             <p>{activeSection.summary}</p>
+            <nav className="sp-tabs sp-shortcuts" aria-label="Game tools">
+              {toolList(game.id).map(({key,label,Icon})=>
+                <Link key={key} to={"/tools/"+game.id+"/"+key}><Icon size={14}/>{label}</Link>)}
+            </nav>
           </header>
 
           {(() => {

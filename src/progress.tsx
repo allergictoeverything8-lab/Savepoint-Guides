@@ -2,13 +2,11 @@ import {
   createContext,
   useCallback,
   useContext,
-  useEffect,
   useMemo,
-  useState,
   type ReactNode,
 } from "react";
 
-const STORAGE_KEY = "savepoint-progress-v1";
+import { useSavedState } from "./saved-state";
 
 type CompletionMap = Record<string, boolean>;
 
@@ -25,34 +23,8 @@ function itemKey(gameId: string, itemId: string): string {
   return `${gameId}:${itemId}`;
 }
 
-function readStoredProgress(): CompletionMap {
-  try {
-    const stored = window.localStorage.getItem(STORAGE_KEY);
-    if (!stored) return {};
-    const parsed: unknown = JSON.parse(stored);
-    if (!parsed || typeof parsed !== "object" || Array.isArray(parsed)) {
-      return {};
-    }
-    return Object.fromEntries(
-      Object.entries(parsed).filter((entry): entry is [string, boolean] => {
-        return typeof entry[1] === "boolean";
-      }),
-    );
-  } catch {
-    return {};
-  }
-}
-
 export function ProgressProvider({ children }: { children: ReactNode }) {
-  const [completed, setCompleted] = useState<CompletionMap>(readStoredProgress);
-
-  useEffect(() => {
-    try {
-      window.localStorage.setItem(STORAGE_KEY, JSON.stringify(completed));
-    } catch {
-      // The guide remains usable if storage is unavailable or full.
-    }
-  }, [completed]);
+  const [completed, setCompleted] = useSavedState<CompletionMap>("progress", {});
 
   const isItemComplete = useCallback(
     (gameId: string, itemId: string) => {
