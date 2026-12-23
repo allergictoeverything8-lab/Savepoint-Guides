@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
-import { useSearchParams } from "react-router-dom";
+import { currentTitle } from "../data/yugioh-deck-recipes";
+import { Link, useSearchParams } from "react-router-dom";
 import { BookOpen, Check, ChevronRight, Layers3, Minus, Plus, Search, TriangleAlert } from "lucide-react";
 import { useSavedState } from "../saved-state";
 import { packUnlocks } from "../data/yugioh-card-acquisition";
@@ -161,7 +162,7 @@ function LimitCheck({
 }) {
   const swaps = useMemo(() => suggestSwaps(state.target, state), [state]);
   const { sizes, sizeOK, limits } = plan;
-  const issue = !sizeOK || !!limits.violations.length;
+  const issue = !sizeOK || !!limits.violations.length || !!plan.misplaced.length;
   const manual = [...new Set([...plan.counts.keys()].map(limitGroup))].filter(
     (id) => state.overrides[id] !== undefined,
   ).length;
@@ -180,6 +181,9 @@ function LimitCheck({
       {!sizeOK && (
         <p className="cc-bad">Use 40–60 Main Deck cards and at most 15 each in the Extra and Side Decks.</p>
       )}
+      {plan.misplaced.map(({name, zone}) => (
+        <p className="cc-bad" key={zone + name}>{name} belongs in the {zone === "extra" ? "Main" : "Extra"} Deck.</p>
+      ))}
       {limits.violations.map((v) => (
         <p key={v.name} className="cc-violation">
           <strong>{v.members.join(" + ")}</strong>
@@ -192,8 +196,7 @@ function LimitCheck({
       )}
       <small>
         Link Evolution · March 2020 list
-        {manual > 0 ? ` · ${manual} manual override${manual > 1 ? "s" : ""}` : ""}. Checks deck size and
-        combined copies. Confirm card types and eligibility in your game.
+        {manual > 0 ? ` · ${manual} manual override${manual > 1 ? "s" : ""}` : ""}. Checks deck size, card types and combined copies. Manual limits can differ from multiplayer rules.
       </small>
       {swaps && (
         <div className="cc-recommend">
@@ -416,7 +419,7 @@ export default function Collection() {
   const [raw, save] = useSavedState("collection", initialCollection);
   const [params, setParams] = useSearchParams();
   useEffect(() => {
-    const linked = params.get("deck");
+    const linked = currentTitle(params.get("deck") ?? "");
     if (!linked || !recipes.has(linked)) return;
     save((previous) => ({ ...cleanCollection(previous), target: linked }));
     const next = new URLSearchParams(params);
@@ -528,6 +531,11 @@ export default function Collection() {
                 <option key={d}>{d}</option>
               ))}
             </select>
+            {recipes.has(state.target) && (
+              <Link className="sp-link" to={`/tools/yugioh-legacy-link-evolution/lab?${new URLSearchParams({ deck: state.target })}`}>
+                Test this build in Deck lab <ChevronRight size={15} />
+              </Link>
+            )}
             {!!plan.total && (
               <>
                 <div className="cc-flex">

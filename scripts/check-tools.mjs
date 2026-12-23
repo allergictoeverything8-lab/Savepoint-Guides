@@ -113,7 +113,7 @@ try {
       assert.ok(weapon.stage <= i && weapon.forVocations.includes(v));
       assert.equal(recommendedWeapon(v, i, replaceGear([], weapon), []), undefined);
     }
-  assert.equal(catalog.length, 10028);
+  assert.equal(catalog.length, 10027);
   let alternatives = 0;
   for (const [title, cards] of recipes) {
     const checked = summarize(cards, initialCollection);

@@ -21,7 +21,7 @@ export const ygoTipsSection: GuideSection = {
       items: [
         {
           title: "1. Install the update, then check the rule and card pool",
-          body: "Confirm Master Rule 5 and VRAINS before planning a collection. Under these rules, face-down Fusion, Synchro, and Xyz Monsters can use Main Monster Zones, while Link Monsters and face-up Pendulum Monsters still need an Extra Monster Zone or a linked zone.",
+          body: "In the 2020 update, Fusion, Synchro and Xyz Monsters summoned from the face-down Extra Deck can enter Main Monster Zones. Links and face-up Pendulums summoned from the Extra Deck still need an Extra Monster Zone or a linked Main Monster Zone.",
         },
         {
           title: "2. Make one User Deck the default; treat Story Decks as optional",
@@ -37,7 +37,7 @@ export const ygoTipsSection: GuideSection = {
         },
         {
           title: "5. Check the actual location before spending DP",
-          body: "Use the in-game shop and Challenge reward displays, then compare them with the Card Shop and Challenge references. Shay unexpectedly holding the Sky Striker core and Varis holding Impcantation Chalislime are reminders that a card’s home is not always obvious. Some hand traps are better treated as Challenge targets than shop purchases.",
+          body: "Compare the shop and challenge sources. Varis has Impcantation Chalislime. Leo/Luna has Ash Blossom and Ghost Ogre, which are also available through challenges.",
         },
         {
           title: "6. Clear normal and reverse appearances for Challenges",
@@ -185,204 +185,148 @@ export const ygoBuildsSection: GuideSection = {
   id: "ygo-builds",
   navLabel: "Deck builds",
   kicker: "Suggested decks",
-  title: "Three usable shells: Demise OTK, Blue-Eyes Chaos MAX, and Salamangreat",
+  title: "Demise, Blue-Eyes Chaos MAX and Salamangreat",
   summary:
-    "These are deliberately labeled shells, not verified full 40-card lists or exact copy counts. Acquire the named cores from the documented packs and Challenges, then fill the remaining slots with generic interaction and a legal, functional curve for your own Trunk.",
+    "Choose Demise to clear the field, Chaos MAX to punish low DEF or Salamangreat for first-turn control. Tools → Deck lab has the complete 40-card Main Decks, Extra Decks and opening tests.",
   icon: "sword",
   blocks: [
     {
-      type: "callout",
-      tone: "warning",
-      title: "Shell first, then verify your own deck editor",
-      body: "Do not treat any row below as an exact recipe. Keep the Main Deck legal and near 40 cards, include enough monsters and support to perform the intended summons, and add interaction before extra bosses. The game uses a fixed in-game banlist rather than a live TCG/OCG list, so confirm every card’s legality in your installation. Pack contents are random, and the references disagree on whether a normal pack has eight or ten cards; Grandpa Muto is 200 DP and normal packs are 400 DP.",
+      type: "links",
+      title: "Full deck lists",
+      items: [
+        {
+          label: "Browse the Deck Build Appendix",
+          url: "/game/yugioh-legacy-link-evolution/ygo-deck-appendix",
+        },
+      ],
     },
     {
       type: "callout",
       tone: "info",
-      title: "Check ranked restrictions",
-      body:
-        "The 2020 rules update changed summoning rules. Link Evolution still has a separate Forbidden & Limited list for ranked play. Check your deck in-game before farming an extra copy or taking a campaign deck online.",
+      title: "Use the 2020 ranked limits",
+      body: "Count copies across Main, Extra and Side Decks together. Gazelle and Salamangreat Circle are limited to one each. Lady Debug and Ash Blossom are capped at two each. Miragestallio is forbidden.",
     },
     {
       type: "table",
-      title: "1. Early Demise OTK — core / role",
-      columns: ["Slot", "Core / role"],
+      title: "1. Demise Armageddon OTK",
+      columns: ["Source", "Priority cards"],
       rows: [
-        [
-          "Ritual engine",
-          "Demise, King of Armageddon; Advanced Ritual Art; Contract with the Abyss; Manju of the Ten Thousand Hands; Impcantation Candoll or Talismandra. These find or perform the Ritual Summon and make the opening repeatable.",
-        ],
-        [
-          "Finishers",
-          "Doom Dozer or Blue-Eyes White Dragon as the large body, with Blue-Eyes Chaos Dragon or Great Maju Garzett as alternatives when they fit the Level curve.",
-        ],
-        [
-          "OTK pieces",
-          "Silver’s Cry loads Doom Dozer or Blue-Eyes into the Graveyard; Megamorph turns the large monster into lethal damage after a Life Point swing.",
-        ],
-        [
-          "Early flex",
-          "Giant Flea, Girochin Kuwagata, Sonic Bird, and other Normal monsters are transitional tribute or Ritual support, not a competitive core.",
-        ],
-        [
-          "Pack sources",
-          "Grandpa Muto for Megamorph; Mai for Doom Dozer and tribute bodies; Bakura for Great Maju Garzett; Joey for the Ritual/Impcantation engine; Kaiba for Blue-Eyes and Silver’s Cry; Yugi for Monster Reborn.",
-        ],
-        [
-          "Challenge sources",
-          "Bonz’s Armageddon Challenge can cover Ritual pieces. Kaiba’s Challenge, after all normal and reverse appearances, is the targeted Blue-Eyes/Silver’s Cry alternative to pack RNG.",
-        ],
+        ["Grandpa Muto", "3 Megamorph. While you are behind on LP, this doubles the equipped monster’s original ATK."],
+        ["Joey Wheeler", "3 Demise, King of Armageddon, 3 Advanced Ritual Art and 3 Manju of the Ten Thousand Hands. Joey also has Sonic Bird, Preparation of Rites, Candoll, Talismandra, Bookstone and Penciplume."],
+        ["Seto Kaiba", "3 Blue-Eyes White Dragon and 3 Silver’s Cry. Keep at least one White Dragon in Deck for Advanced Ritual Art."],
+        ["Varis", "3 Impcantation Chalislime and 1 Impcantation Inception complete the Ritual engine. Preparation of Rites can search Level 7 Chalislime. Demise is Level 8."],
+        ["Challenge alternatives", "Bonz’s Armageddon includes Demise, Manju and Advanced Ritual Art. Kaiba’s Wrath of the Dragon includes Blue-Eyes White Dragon and Silver’s Cry."],
       ],
     },
     {
       type: "steps",
-      title: "Demise OTK — assemble and pilot",
+      title: "Demise • Go second",
       items: [
         {
-          title: "Acquire the shell at the early breakpoints",
-          body: "Use the Fusion Structure Deck as a bridge. Clear The Heart of the Cards, The Ultimate Great Moth, PaniK Attack, A Duel of Tears, and Duel Identity for the relevant packs, then open only the packs that fill the current Ritual or finisher gap.",
+          title: "Find the missing half",
+          body: "Reveal Advanced Ritual Art for Candoll to bring Talismandra from Deck and search Demise. With Demise in hand, reveal it for Talismandra to bring Candoll and search the Ritual Spell. Manju can find either piece.",
         },
         {
-          title: "Build around the combo, not a boss pile",
-          body: "Aim for roughly 40 cards with the Ritual engine, a small finisher package, Megamorph/Silver’s Cry, and generic removal. Keep enough low-Level bodies to Ritual Summon and enough suitable targets for Silver’s Cry and Megamorph.",
+          title: "Clear the field before reviving Blue-Eyes",
+          body: "Use Advanced Ritual Art to send Blue-Eyes White Dragon from Deck to the GY and Ritual Summon Demise. With more than 2000 LP, pay 2000 to destroy all other cards. Hold your Equip Spell and revival until the wipe resolves. Silver’s Cry then revives the Dragon Normal Monster from your GY.",
         },
         {
-          title: "Pilot the opening",
-          body: "Find Demise and Advanced Ritual Art, Ritual Summon Demise, and use its effect to clear opposing cards. Put Doom Dozer or Blue-Eyes White Dragon into the Graveyard with Silver’s Cry, then equip a large monster with Megamorph while your Life Points are lower and attack for the OTK. If First of the Dragons is available, respect Raigeki and Dark Hole before committing.",
+          title: "Attack with Blue-Eyes first",
+          body: "From 8000 LP each, the payment puts you behind. Equip Megamorph to the revived Blue-Eyes and attack directly for 6000, then attack with Demise for 2400. Reversing the order can put you ahead and halve Blue-Eyes’ ATK. If the opponent gained LP, check whether 8400 is enough.",
         },
         {
-          title: "Upgrade with Impcantation Chalislime",
-          body: "Varis’s pack unlocks at VRAINS scenario 21, Anything to Win. Replace Sonic Bird with Impcantation Chalislime to support the Impcantation search plan, and trim other transitional Normal bodies only while the Ritual and Level requirements still work.",
-        },
-        {
-          title: "Stop when the deck has done its job",
-          body: "Retire Demise from primary duty once it has unlocked the campaign and the Chalislime or Kaiba upgrades no longer improve its win rate. Keep it as a fast farm tool if useful, but move to Chaos MAX or one coherent archetype rather than adding more unsearchable bosses.",
+          title: "If Megamorph is missing",
+          body: "With no face-up Impcantations, overlay both Level 8s for Number 97. Use it to summon Number 100 with Number 38 attached. Detach for at least 9000 ATK. After Number 97 resolves you cannot Special Summon again that turn, and only Number 100 can attack.",
         },
       ],
     },
     {
       type: "table",
-      title: "2. Blue-Eyes Chaos MAX midgame — core / role",
-      columns: ["Slot", "Core / role"],
+      title: "2. Blue-Eyes Chaos MAX",
+      columns: ["Source", "Priority cards"],
       rows: [
-        [
-          "Boss core",
-          "Blue-Eyes White Dragon and Blue-Eyes Chaos MAX Dragon. The Kaiba pack supplies the straightforward midgame transition and a direct attack plan against AI boards.",
-        ],
-        [
-          "Setup and pressure",
-          "Silver’s Cry helps put a large Blue-Eyes body where the deck can use it. Megamorph from Grandpa Muto and Doom Dozer from Mai remain optional carry-over pressure if they fit the build.",
-        ],
-        [
-          "Consistency",
-          "Use real search or draw support already owned, such as Pot of Duality or Pot of Desires, instead of adding more copies of monsters that cannot be Summoned.",
-        ],
-        [
-          "Interaction",
-          "Choose a compact package from Raigeki/Dark Hole, Mirror Force, Solemn cards from Alexis, Infinite Impermanence from Bastion, Book of Moon from Yuya, Called by the Grave from Declan, or Effect Veiler from Yusei.",
-        ],
-        [
-          "Pack and Challenge sources",
-          "Seto Kaiba’s pack unlocks at DM scenario 11, A Duel of Tears. Kaiba’s Duelist Challenge can target Blue-Eyes White Dragon and Silver’s Cry after every normal and reverse Kaiba appearance is complete.",
-        ],
+        ["Seto Kaiba", "3 Blue-Eyes Chaos MAX Dragon, 3 Blue-Eyes White Dragon, 3 The Melody of Awakening Dragon, 2 Chaos Form and 2 Blue-Eyes Alternative White Dragon."],
+        ["Joey and Varis", "Reuse Advanced Ritual Art, Manju and the Impcantations from Demise."],
+        ["Bakura", "3 Creature Swap. Keep a 0 DEF Impcantation in Defense Position to give to the opponent."],
+        ["Blue Angel and Declan", "2 Lightning Storm from Blue Angel and 2 Called by the Grave from Declan. Use Storm before establishing face-up cards."],
       ],
     },
     {
       type: "steps",
-      title: "Blue-Eyes Chaos MAX — assemble and pilot",
+      title: "Chaos MAX • Go second",
       items: [
         {
-          title: "Build from the Kaiba package",
-          body: "Open Kaiba’s pack for Blue-Eyes White Dragon, Silver’s Cry, Mirror Force, and the Chaos MAX path. Use Kaiba’s Challenge if the required Blue-Eyes pieces are not appearing. Keep a legal Level 8 curve rather than filling the deck with more bosses.",
+          title: "Keep a defender",
+          body: "A direct attack deals 4000. A hit on a 0 DEF monster in Defense Position deals 8000. Use Lightning Storm on the back row when that leaves a good battle target or a monster to swap.",
         },
         {
-          title: "Add consistency and interaction in small groups",
-          body: "Pick a few cards that solve actual problems: draw or recovery to find the boss, removal for established boards, and one or two negates or non-destruction answers. Do not combine every staple listed above at the expense of the Blue-Eyes plan.",
+          title: "Choose the Ritual Spell",
+          body: "Send White Dragon from Deck with Advanced Ritual Art. If Melody found both White Dragon and Chaos MAX, tribute White Dragon from hand for Chaos Form instead. Chaos Form can also banish White Dragon from the GY toward the exact Level requirement.",
         },
         {
-          title: "Pilot for direct pressure",
-          body: "Develop a Blue-Eyes body, clear or answer the opposing threat, and use Chaos MAX as the midgame attacker that forces the AI to respond. Keep removal for boosted or protected monsters instead of spending it on the first small body.",
+          title: "Trade an Impcantation",
+          body: "When both players control a monster, use Creature Swap and choose your Defense Position Impcantation. The opponent chooses what to give you. Attack the donated monster with Chaos MAX. Without a swap, aim for the lowest DEF available.",
         },
         {
-          title: "Choose it over Demise for a simpler midgame",
-          body: "Make the switch when you want less dependence on one Ritual opening, already own the Kaiba pieces, or need a stronger direct-pressure deck for later campaigns and Challenge farming. Demise remains useful for fast early clears and farming.",
-        },
-        {
-          title: "Stop upgrading when the shell is stable",
-          body: "Once the deck can find its boss, protect one key play, and clear its target encounters quickly, spend DP on a dedicated late-game engine instead of more Blue-Eyes support you do not need.",
+          title: "Plan the follow-up",
+          body: "A 1000 DEF target gives 6000 piercing damage, leaving 2000 to cover against an opponent who started at 8000. Chaos MAX resists opposing targeting and destruction effects. Save another Ritual line against non-targeting removal.",
         },
       ],
     },
     {
       type: "table",
-      title: "3. Salamangreat late game — core / role",
-      columns: ["Slot", "Core / role"],
+      title: "3. Salamangreat Balelynx Link Engine",
+      columns: ["Source", "Priority cards"],
       rows: [
-        [
-          "Verified Link core",
-          "Salamangreat Balelynx, Sunlight Wolf, Rage, and Almiraj from Soulburner’s pack. These named cards are the best-supported late-game choice in the reviewed route material.",
-        ],
-        [
-          "Main Deck material",
-          "Use the Salamangreat/Cyberse bodies and additional support actually present in your Soulburner pulls and Trunk. The reviewed references do not verify a complete Main Deck list, so check the real cards before committing.",
-        ],
-        [
-          "Link support",
-          "Linkuriboh and Knightmare Phoenix/Unicorn from Playmaker’s pack provide a documented Link-oriented support direction without requiring a second anime theme.",
-        ],
-        [
-          "Game plan",
-          "Use inexpensive Cyberse material to establish the Salamangreat Link chain, recycle or rebuild with Balelynx and Sunlight Wolf, and hold Rage as interaction rather than spending every card on the first board.",
-        ],
-        [
-          "Flex and interaction",
-          "Lightning Storm from Blue Angel plus owned copies of Book of Moon, Called by the Grave, Infinite Impermanence, Solemn cards, Effect Veiler, or hand-trap rewards. Add only what the curve and Extra Deck can support.",
-        ],
-        [
-          "Card sources",
-          "Soulburner’s pack unlocks at VRAINS scenario 13, Blue Gal’s Here!; Playmaker’s pack unlocks at scenario 1, My Name is Playmaker. Farm generic hand traps from Valon, Chojiro, Lulu, or Yuri instead of hoping for them in packs.",
-        ],
+        ["Soulburner", "1 Gazelle, 1 Circle, 3 Spinny, 3 Balelynx, 3 Sunlight Wolf, 2 Roar and 1 Rage. Also collect Fowl and Pyro Phoenix."],
+        ["Playmaker", "Foxy, Jack Jaguar, Falco, Meer, Sanctuary, Will of the Salamangreat and Heatleo. Lady Debug and Flame Bufferlo give the deck additional Normal Summons."],
+        ["Ai", "3 Cynet Mining and 1 Update Jammer. Mining sends a card from hand to find a Level 4 or lower Cyberse monster such as Gazelle."],
+        ["Other interaction", "2 Ash Blossom from Leo/Luna, 2 Effect Veiler from Yusei, 3 Called by the Grave from Declan and 2 Infinite Impermanence from Bastion."],
       ],
     },
     {
       type: "steps",
-      title: "Salamangreat — assemble and pilot",
+      title: "Salamangreat • Go first",
       items: [
         {
-          title: "Confirm the core before changing decks",
-          body: "Open Soulburner’s pack for Balelynx, Sunlight Wolf, Rage, and Almiraj, then inspect the actual Salamangreat/Cyberse bodies in your collection. If the Main Deck cannot feed the Links, finish the campaign with Chaos MAX or another stable deck while you gather the pieces.",
+          title: "Open Spinny and Gazelle",
+          body: "Normal Summon Spinny and use it for Balelynx. Search Sanctuary with Balelynx. Spinny going to the GY lets you Special Summon Gazelle from hand. Use Gazelle to send Salamangreat Roar from Deck to the GY.",
         },
         {
-          title: "Assemble a legal shell",
-          body: "Build near 40 cards around the verified Link core, enough Cyberse material to Summon it, Rage, and a small generic interaction package. Fill empty slots with useful spells, traps, and bodies from your Trunk rather than inventing a fixed list or adding unrelated Extra Deck mechanics.",
+          title: "Recover Roar",
+          body: "Link Balelynx and Gazelle into Sunlight Wolf. Activate Sanctuary and use the first Wolf alone to Link Summon a second Wolf. Use the second Wolf to return Roar to hand and set it for the opponent’s turn.",
         },
         {
-          title: "Pilot the Link turn",
-          body: "Start with the least committal Link body, use Balelynx for resource recovery, and bring out Sunlight Wolf when its follow-up or protection matters. Keep Rage or another interruption for the opponent’s key turn instead of treating every card as combo material.",
+          title: "If you start with only Gazelle",
+          body: "Normal Summon Gazelle and send Spinny. Make Balelynx, search Sanctuary and revive Spinny. Link Balelynx and Spinny into Wolf. This produces Wolf but still needs a trap in hand for immediate interruption.",
         },
         {
-          title: "Use flex slots to solve local problems",
-          body: "Add Lightning Storm or owned generic interaction for established boards, and use Playmaker’s Link support only when it improves the same plan. Against Windy or Ai, prioritize a protected fast win and respect Extra Monster Zone and Link-arrow positioning.",
+          title: "Protect the board",
+          body: "Banish Balelynx from the GY to prevent destruction of your Salamangreat cards once that turn. Roar needs a Salamangreat Link on the field to negate an activation. Rage can target a Wolf made with another Wolf and destroy up to two opposing cards.",
         },
         {
-          title: "Stop building at a stable core",
-          body: "Stop when the deck has enough Cyberse material, its verified Links, Rage, and interaction to win quickly and rebuild once. Further Salamangreat pulls are collection goals; they are not required before The Gore DP farm or remaining Challenge cleanup.",
+          title: "Recover Gazelle",
+          body: "With Jack Jaguar in the GY, shuffle another Salamangreat monster from the GY into the Deck to summon Jaguar to Wolf’s arrow. Recover Gazelle with Wolf. You cannot summon or set another monster with the recovered name for the rest of the turn.",
         },
       ],
     },
     {
       type: "callout",
       tone: "tip",
-      title: "Keep the shell honest",
-      body: "A build is usable when it has a summon plan, enough material, interaction, and a real win condition—not when every slot is filled with an anime boss. If a named core is not in your collection, keep the current deck and spend DP only after checking the actual shop or Challenge pool.",
+      title: "Read the opening tests alongside the play",
+      body: "A hand can start the engine and still lack a finisher. For example, Demise and Advanced Ritual Art give you access to the field wipe. Reaching 8400 damage takes additional cards.",
     },
     {
       type: "links",
       title: "Deck-building references",
       items: [
         {
-          label: "Open the full 40-card Deck Build Appendix",
-          url: "/game/yugioh-legacy-link-evolution/ygo-deck-appendix",
+          label: "Konami — multiplayer list effective March 24, 2020",
+          url: "https://www.konami.com/yugioh/lotd_le/jp/ja/cardlist/?list=limited",
+        },
+        {
+          label: "Link Evolution Pro — updated card shop",
+          url: "https://www.linkevolutionpro.com/updated-card-shop-guide",
         },
         {
           label: "Link Evolution Pro — ranked Forbidden & Limited list",

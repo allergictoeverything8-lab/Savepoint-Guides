@@ -126,20 +126,20 @@ const ygoItineraryBlock: Extract<GuideBlock, { type: "itinerary" }> = {
     {
       story: "Duel Monsters 1–3: The Duelist Kingdom → The Ultimate Great Moth",
       summary:
-        "Begin with the Fusion Structure Deck and the two cheapest early collection stops. This is the first short “take a break” point for Megamorph and Ritual tribute support.",
+        "Start with the Fusion Structure Deck. Unlock Grandpa Muto for Megamorph, then save most of your DP for Joey and Kaiba.",
       objectives: [
         "Clear scenario 1, The Duelist Kingdom. Use the Fusion Structure Deck as a bridge, and keep the main deck close to 40 cards so the early engine draws consistently.",
         "Clear scenario 2, The Heart of the Cards. This unlocks Grandpa Muto’s 200-DP pack.",
         "Open Grandpa Muto’s pack for Megamorph and generic removal such as Raigeki or Dark Hole before spending DP on later themes.",
         "Clear scenario 3, The Ultimate Great Moth. This unlocks Mai Valentine’s pack.",
-        "Use Mai’s pack to find Doom Dozer and transitional tribute bodies such as Giant Flea or Girochin Kuwagata.",
-        "Return to the campaign with a deck that can Tribute Summon or begin a Ritual plan. Do not buy every early pack evenly.",
+        "Mai offers Upstart Goblin and Torrential Tribute. Neither is required to assemble the Demise combo.",
+        "Keep playing the campaign while saving DP for the Ritual cards.",
       ],
       detour: {
         title: "Take a break — build the first OTK foundation",
         when: "Immediately after scenario 3, before continuing to The Harpie Lady. The two required scenarios are already clear, so both packs can be opened now.",
-        why: "Megamorph creates the early one-turn-kill finisher, while Mai supplies bodies and interaction that make the next duels faster.",
-        returnWhen: "You have Megamorph, a useful Doom Dozer or other large finisher, and enough low-Level monsters to support Ritual or Tribute plays. Leave unrelated rares for later.",
+        why: "Megamorph doubles Blue-Eyes White Dragon’s original ATK when your LP are lower. Demise can create that LP difference with its field wipe.",
+        returnWhen: "You have Megamorph or enough DP reserved to start collecting Ritual pieces. Mai’s pack is optional here.",
       },
       sideQuests: [
         makePackCard({
@@ -147,7 +147,7 @@ const ygoItineraryBlock: Extract<GuideBlock, { type: "itinerary" }> = {
           hub: "Duel Monsters",
           scenarioNumber: 2,
           scenarioTitle: "The Heart of the Cards",
-          priority: "Megamorph, with one Raigeki, Dark Hole, or a single Exodia piece only if they fit your current plan",
+          priority: "Megamorph for Demise, plus Raigeki or Dark Hole if your current deck needs a board wipe",
           deckUse: "Megamorph turns a large monster into a one-turn finisher after a Life Point swing, while Raigeki and Dark Hole answer established boards.",
           grandpa: true,
         }),
@@ -156,8 +156,8 @@ const ygoItineraryBlock: Extract<GuideBlock, { type: "itinerary" }> = {
           hub: "Duel Monsters",
           scenarioNumber: 3,
           scenarioTitle: "The Ultimate Great Moth",
-          priority: "Doom Dozer, Giant Flea, Girochin Kuwagata, and useful generic interaction such as one Upstart Goblin, Cosmic Cyclone, or Torrential Tribute",
-          deckUse: "Doom Dozer is a finisher that can be loaded into the Graveyard by Silver’s Cry later, while the smaller monsters provide Tribute or Ritual material and the spells answer backrows.",
+          priority: "Upstart Goblin and Torrential Tribute for compatible builds",
+          deckUse: "Upstart Goblin draws one card and gives the opponent 1000 LP. At 9000 LP, the basic 8400-damage Demise attack falls short. Torrential Tribute clears monsters but can also cost you your own field.",
         }),
       ],
       power:
@@ -170,17 +170,17 @@ const ygoItineraryBlock: Extract<GuideBlock, { type: "itinerary" }> = {
       objectives: [
         "Clear scenario 4, The Harpie Lady, without spending resources on optional theme cards that do not improve the current deck.",
         "Clear scenario 5, Attack from the Deep, to unlock Bakura’s pack.",
-        "Open Bakura’s pack for Great Maju Garzett. Pot of Greed is Forbidden in online play; use Macro Cosmos or Pot of Duality only when their restrictions fit the build.",
+        "Bakura’s pack supplies Creature Swap for Blue-Eyes Chaos MAX. Skip this purchase for now if you are building Demise.",
         "Clear scenario 6, The Dinosaur Duelist, and scenario 7, Evil Spirit of the Ring.",
         "Clear scenario 8, PaniK Attack, to unlock Joey Wheeler’s pack.",
-        "Prioritize Advanced Ritual Art, Demise, Contract with the Abyss, Manju of the Ten Thousand Hands, and Impcantation Candoll or Talismandra from Joey’s pack.",
+        "Spend first on Joey’s Advanced Ritual Art, Demise, King of Armageddon, Manju of the Ten Thousand Hands, Impcantation Candoll and Impcantation Talismandra.",
         "Begin recording normal and reverse appearances for characters whose Challenges you want later. Do not assume one story clear is enough.",
       ],
       detour: {
         title: "Take a break — assemble the Ritual engine",
         when: "After PaniK Attack, once Bakura and Joey are both unlocked and before entering Arena of Lost Souls.",
         why: "The Ritual cards are the first real deck-consistency breakpoint and make both story clears and future farming substantially faster.",
-        returnWhen: "Your deck can find or draw its Ritual pieces often enough to Summon Demise. If it cannot, adjust the Level and monster count rather than adding more unsearchable bosses.",
+        returnWhen: "You can find the Ritual Monster and Spell. Continue to Kaiba for the Level 8 Normal Monster and revival spell used in Demise Armageddon OTK.",
       },
       sideQuests: [
         makePackCard({
@@ -188,16 +188,16 @@ const ygoItineraryBlock: Extract<GuideBlock, { type: "itinerary" }> = {
           hub: "Duel Monsters",
           scenarioNumber: 5,
           scenarioTitle: "Attack from the Deep",
-          priority: "Great Maju Garzett, with Macro Cosmos or Pot of Duality only for a compatible build",
-          deckUse: "Great Maju Garzett supplies a large body for the early OTK, and Macro Cosmos offers a build-around option rather than a universal staple. Pot of Greed is Forbidden in online play.",
+          priority: "Creature Swap for Blue-Eyes Chaos MAX",
+          deckUse: "If both sides control a monster, give the opponent a 0 DEF Impcantation in Defense Position. Attack it with Chaos MAX for 8000 double piercing damage.",
         }),
         makePackCard({
           name: "Joey Wheeler pack",
           hub: "Duel Monsters",
           scenarioNumber: 8,
           scenarioTitle: "PaniK Attack",
-          priority: "Advanced Ritual Art, Demise, King of Armageddon, Contract with the Abyss, Manju of the Ten Thousand Hands, and Impcantation Candoll or Talismandra",
-          deckUse: "These cards locate or perform the Ritual Summon, destroy cards through Demise, and give the deck a repeatable opening instead of relying on random large monsters.",
+          priority: "Advanced Ritual Art, Demise, King of Armageddon, Manju of the Ten Thousand Hands, Preparation of Rites and the Impcantation support",
+          deckUse: "Manju searches either Ritual piece. Special Summon Candoll from Deck to search a Ritual Spell or Talismandra from Deck for a Ritual Monster. Preparation of Rites can search Level 7 Chalislime once you have unlocked Varis.",
         }),
       ],
       power:
@@ -206,19 +206,19 @@ const ygoItineraryBlock: Extract<GuideBlock, { type: "itinerary" }> = {
     {
       story: "Duel Monsters 9–16: Arena of Lost Souls → The Match of the Millennium",
       summary:
-        "Finish the Demise shell, establish the Blue-Eyes alternative, and take the Challenge break after Pegasus.",
+        "Collect the Blue-Eyes cards for Demise and Chaos MAX. Check available Duelist Challenges after Pegasus.",
       objectives: [
         "Clear scenario 9, Arena of Lost Souls. Use First of the Dragons against Bonz if available, while respecting Raigeki and Dark Hole.",
         "Clear scenario 10, The Face Off, and scenario 11, A Duel of Tears. The latter unlocks Seto Kaiba’s pack.",
-        "Open Kaiba’s pack for Blue-Eyes White Dragon, Silver’s Cry, and Mirror Force. Blue-Eyes Chaos MAX Dragon is the straightforward midgame alternative.",
+        "Open Kaiba’s pack for Blue-Eyes White Dragon and Silver’s Cry. For Chaos MAX, also look for Blue-Eyes Chaos MAX Dragon, Chaos Form and The Melody of Awakening Dragon.",
         "Clear scenario 12, Champion vs. Creator, and scenario 13, Duel Identity. Duel Identity unlocks the Yugi pack.",
-        "Buy the one allowed Monster Reborn and Mystical Space Typhoon from Yugi’s pack before investing in an unsupported Dark Magician theme.",
+        "Yugi’s pack supplies Monster Reborn and Mystical Space Typhoon. Monster Reborn is limited to one copy across a ranked deck.",
         "Clear scenario 14, Keith’s Machinations, scenario 15, Best Friends, Best Duelists, and scenario 16, The Match of the Millennium.",
         "Against Pegasus, remove Relinquished with Book of Moon or another non-destruction answer when possible. Clear backrows before committing the whole combo.",
-        "Complete the Demise sequence: Summon it with Advanced Ritual Art, load Doom Dozer or Blue-Eyes with Silver’s Cry, and use Megamorph for lethal damage.",
+        "Go second. Send Blue-Eyes White Dragon from Deck with Advanced Ritual Art for Demise. Pay 2000 LP to destroy all other cards, revive Blue-Eyes with Silver’s Cry and equip it with Megamorph. While behind on LP, hit with Blue-Eyes first for 6000, then Demise for 2400.",
       ],
       detour: {
-        title: "Take a break — turn the shell into a one-turn win",
+        title: "Take a break — practice the Demise finish",
         when: "Open each pack at its scenario breakpoint, then take the full optional break after Pegasus in scenario 16. This is also the point to finish the available Bonz, Kaiba, and Pegasus appearances.",
         why: "A repeatable OTK shortens every later campaign encounter and every targeted card farm. The Challenges can cover pack RNG for Ritual and Blue-Eyes pieces.",
         returnWhen: "The Demise or Blue-Eyes plan wins quickly and consistently. Do not keep buying packs for unrelated boss monsters.",
@@ -229,23 +229,23 @@ const ygoItineraryBlock: Extract<GuideBlock, { type: "itinerary" }> = {
           hub: "Duel Monsters",
           scenarioNumber: 11,
           scenarioTitle: "A Duel of Tears",
-          priority: "Blue-Eyes White Dragon, Silver’s Cry, Mirror Force, and the Blue-Eyes Chaos MAX Dragon upgrade path",
-          deckUse: "Silver’s Cry loads a large finisher for the Megamorph OTK, Mirror Force protects the combo, and Chaos MAX gives the deck a direct midgame attacker.",
+          priority: "Blue-Eyes White Dragon and Silver’s Cry for Demise. Chaos MAX Dragon, Chaos Form and The Melody of Awakening Dragon for the piercing build.",
+          deckUse: "Silver’s Cry revives a Dragon Normal Monster from the GY after Demise clears the field. For Chaos MAX, Melody can find the Ritual Monster and a White Dragon to tribute with Chaos Form.",
         }),
         makePackCard({
           name: "Yugi pack",
           hub: "Duel Monsters",
           scenarioNumber: 13,
           scenarioTitle: "Duel Identity",
-          priority: "Monster Reborn and Mystical Space Typhoon, followed by Dark Magician support only for a committed thematic build",
-          deckUse: "Monster Reborn restores a key Ritual or boss monster, while Mystical Space Typhoon removes backrow before a combo or Battle Phase.",
+          priority: "Monster Reborn and Mystical Space Typhoon",
+          deckUse: "Monster Reborn can restore Blue-Eyes White Dragon. Mystical Space Typhoon can remove a dangerous set card before you commit to a combo.",
         }),
         makeChallengeCard({
           name: "Bonz",
           hub: "Duel Monsters",
           normalAppearances: "DM scenario 9, Arena of Lost Souls.",
           reverseAppearances: "The reverse appearance of Arena of Lost Souls.",
-          target: "Ritual support for the Demise plan, with the exact displayed pool checked before farming.",
+          target: "Demise, Manju of the Ten Thousand Hands and Advanced Ritual Art in the Armageddon challenge",
           deckUse: "Additional Ritual pieces improve the opening and reduce dependence on Joey pack RNG.",
           stop: "the Ritual deck has the copies it needs or another Challenge offers a better return.",
           tactic: "Use the Fusion Structure Deck or the new Ritual build and end the duel before a long attrition game develops.",
@@ -256,7 +256,7 @@ const ygoItineraryBlock: Extract<GuideBlock, { type: "itinerary" }> = {
           normalAppearances: "DM scenarios 2, 10, 12, 24, 25, and 28.",
           reverseAppearances: "Every corresponding Kaiba reverse appearance shown in the Reverse Duel menu.",
           target: "Blue-Eyes White Dragon and Silver’s Cry are the documented high-value targets.",
-          deckUse: "Blue-Eyes supplies a large finisher and Silver’s Cry enables the Megamorph one-turn kill.",
+          deckUse: "Use the revived Blue-Eyes as Megamorph’s target. Get Blue-Eyes Chaos MAX Dragon from Kaiba’s shop pack.",
           stop: "the Blue-Eyes plan has its required copies or pack opening becomes the faster route.",
         }),
         makeChallengeCard({
@@ -271,7 +271,7 @@ const ygoItineraryBlock: Extract<GuideBlock, { type: "itinerary" }> = {
         }),
       ],
       power:
-        "This is the main early power detour. Demise is the fast unlock tool, while Blue-Eyes Chaos MAX is the simpler alternative for players who prefer Kaiba’s plan.",
+        "In Tools → Deck lab, compare Demise Armageddon OTK with Blue-Eyes Chaos MAX. Both can go second and use Advanced Ritual Art. Demise wants a clear field, while Chaos MAX wants a low-DEF target.",
     },
     {
       story: "Duel Monsters 17–32: The Mystery Duelist → The Final Duel",
@@ -728,7 +728,7 @@ const ygoItineraryBlock: Extract<GuideBlock, { type: "itinerary" }> = {
           normalAppearances: "ARC-V scenario 16, A Concerted Effort.",
           reverseAppearances: "The reverse appearance of A Concerted Effort.",
           target: "Ash Blossom & Joyous Spring.",
-          deckUse: "Ash Blossom is high-value generic hand-trap interruption and is worth targeting before blind pack spending.",
+          deckUse: "The Leo/Luna pack also has Ash Blossom. Stop at two copies for ranked play.",
           stop: "you own the desired Ash Blossom copies or another Challenge supplies a higher-priority staple.",
         }),
       ],
@@ -752,7 +752,7 @@ const ygoItineraryBlock: Extract<GuideBlock, { type: "itinerary" }> = {
       detour: {
         title: "Take a break — farm the ARC-V staple Challenges",
         when: "Open Yuya’s pack after scenario 21. Take the full staple break after That’s a Wrap!, with Chojiro and Lulu handled earlier when their appearances are complete.",
-        why: "Ash Blossom, Ghost Ogre, Fur Hire, and Burning Abyss cards are documented targeted Challenge rewards and are more efficient than hoping for them in random packs.",
+        why: "Choose between the challenge drops and shop packs based on what remains in your Trunk. Leo/Luna supplies both Ash Blossom and Ghost Ogre.",
         returnWhen: "Your missing staples and desired theme pieces are covered. Stop when the next Challenge reward offers less than the next story unlock.",
       },
       sideQuests: [
@@ -808,7 +808,7 @@ const ygoItineraryBlock: Extract<GuideBlock, { type: "itinerary" }> = {
         "Clear scenario 9, A Bridge Too Far, scenario 10, Gore at War, scenario 11, Link to the Future, and scenario 12, The Bounty Hunter.",
         "Clear scenario 13, Blue Gal’s Here!, to unlock Soulburner’s pack.",
         "Clear scenario 14, Tuning Rokkets, which adds Windy’s first listed normal appearance.",
-        "Prioritize Linkuriboh and Knightmare support, Trickstar or Altergeist pieces, generic interaction, and a coherent Salamangreat, Sky Striker, Trickstar, Crusadia, or compact Link/Xyz plan.",
+        "For the Salamangreat Balelynx Link Engine recipe, combine Playmaker’s Cyberse cards with Soulburner’s Link Monsters and traps. Ai’s pack later supplies Cynet Mining.",
         "Remember that the Shay pack, unlocked in ARC-V, unexpectedly contains the verified Sky Striker core.",
       ],
       detour: {
@@ -823,8 +823,8 @@ const ygoItineraryBlock: Extract<GuideBlock, { type: "itinerary" }> = {
           hub: "VRAINS",
           scenarioNumber: 1,
           scenarioTitle: "My Name is Playmaker",
-          priority: "Linkuriboh, Knightmare Phoenix, Knightmare Unicorn, Trickstar Lycoris, Light Stage, and useful Crusadia or Altergeist support",
-          deckUse: "Linkuriboh and the Knightmare cards make Link Summoning functional, while Trickstar, Crusadia, and Altergeist provide coherent directions instead of an unsupported Link pile.",
+          priority: "Salamangreat Sanctuary, Foxy, Jack Jaguar, Will of the Salamangreat, Lady Debug and Flame Bufferlo. Linkuriboh and the Knightmares serve other decks.",
+          deckUse: "Lady Debug finds Gazelle. Balelynx needs a Level 4 or lower Cyberse and can search Sanctuary. Use Jack Jaguar from the GY to put a monster under Sunlight Wolf’s arrow and recover a FIRE monster.",
         }),
         makePackCard({
           name: "Blue Angel pack",
@@ -839,8 +839,8 @@ const ygoItineraryBlock: Extract<GuideBlock, { type: "itinerary" }> = {
           hub: "VRAINS",
           scenarioNumber: 13,
           scenarioTitle: "Blue Gal’s Here!",
-          priority: "Salamangreat Balelynx, Sunlight Wolf, Rage, and Almiraj",
-          deckUse: "These cards give a Salamangreat deck its named Link core and improve the current User Deck’s ability to rebuild and win quickly.",
+          priority: "Salamangreat Gazelle, Circle, Spinny, Balelynx, Sunlight Wolf, Roar and Rage",
+          deckUse: "One Gazelle and one Circle reach their ranked caps. Normal Summon Spinny, link into Balelynx, summon Gazelle from hand and send Roar. Use Balelynx and Gazelle for Sunlight Wolf. With Sanctuary active, use Wolf alone to summon a second Wolf and recover Roar.",
         }),
       ],
       power:
@@ -872,16 +872,16 @@ const ygoItineraryBlock: Extract<GuideBlock, { type: "itinerary" }> = {
           hub: "VRAINS",
           scenarioNumber: 21,
           scenarioTitle: "Anything to Win",
-          priority: "Impcantation Chalislime and any other card that directly improves the current Ritual or generic build",
-          deckUse: "Chalislime improves Demise consistency by supporting the Impcantation search plan and reduces the need to draw the Ritual cards naturally.",
+          priority: "Impcantation Chalislime and Impcantation Inception",
+          deckUse: "Chalislime can summon Candoll or Talismandra from Deck to find your missing Ritual piece. Preparation of Rites from Joey can search Chalislime.",
         }),
         makePackCard({
           name: "Ai pack",
           hub: "VRAINS",
           scenarioNumber: 25,
           scenarioTitle: "Ai’s Conundrum",
-          priority: "Only cards that fill a specific current-deck gap; no universal Ai chase card is verified in the reviewed route references",
-          deckUse: "Ai completes the VRAINS pack set for collection. Buy only the pulls that replace a weaker card instead of opening blindly for an unverified target.",
+          priority: "Cynet Mining and Update Jammer for the Salamangreat recipe",
+          deckUse: "Cynet Mining sends a card from hand to find a Level 4 or lower Cyberse such as Gazelle. Use Update Jammer as Link Material to give the new Link Monster a second attack that turn.",
         }),
         makeChallengeCard({
           name: "Windy",
@@ -1342,7 +1342,7 @@ export const yuGiOhIntegratedSections: GuideSection[] = [
       [
         "Grandpa Muto pack",
         "Clear The Heart of the Cards",
-        "Megamorph and the early Ritual support",
+        "Megamorph for Blue-Eyes after Demise clears the field",
       ],
       [
         "Joey Wheeler pack",
@@ -1352,7 +1352,7 @@ export const yuGiOhIntegratedSections: GuideSection[] = [
       [
         "Seto Kaiba pack",
         "Clear A Duel of Tears",
-        "Blue-Eyes White Dragon, Silver’s Cry, Mirror Force, and the Chaos MAX route",
+        "Blue-Eyes White Dragon and Silver’s Cry, plus Chaos MAX, Chaos Form and Melody",
       ],
       [
         "Yugi pack",
@@ -1517,7 +1517,7 @@ export const yuGiOhIntegratedSections: GuideSection[] = [
       [
         "Playmaker pack",
         "Clear My Name is Playmaker",
-        "Linkuriboh, Knightmare, Trickstar, Crusadia, and Altergeist support",
+        "Lady Debug, Flame Bufferlo, Foxy, Sanctuary, Jack Jaguar and generic Links",
       ],
       [
         "Blue Angel pack",
@@ -1527,12 +1527,12 @@ export const yuGiOhIntegratedSections: GuideSection[] = [
       [
         "Soulburner pack",
         "Clear Blue Gal’s Here!",
-        "Salamangreat Balelynx, Sunlight Wolf, Rage, and Almiraj",
+        "Salamangreat Balelynx, Sunlight Wolf, Gazelle, Spinny, Circle, Roar and Rage",
       ],
       [
         "Varis and Ai packs",
         "Clear Anything to Win and Ai’s Conundrum",
-        "Impcantation Chalislime and the final VRAINS pack set",
+        "Varis for Chalislime and Inception. Ai for Cynet Mining and Update Jammer.",
       ],
       [
         "The Gore Duelist Challenge",

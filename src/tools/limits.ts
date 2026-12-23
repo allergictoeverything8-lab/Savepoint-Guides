@@ -6,6 +6,8 @@ type Overrides = Readonly<Record<string, Limit>>;
 type Violation = { name: string; count: number; limit: Limit; members: string[] };
 
 export const limitSources = [
+  { label: "Konami · Multiplayer limits", url: "https://www.konami.com/yugioh/lotd_le/jp/ja/cardlist/?list=limited" },
+  { label: "Konami · In-game cards", url: "https://www.konami.com/yugioh/lotd_le/jp/ja/cardlist/?list=exist" },
   { label: "Link Evolution Pro · Ranked list, March 2020", url: "https://www.linkevolutionpro.com/forbidden-limited-list" },
   { label: "Link Evolution Pro · Card shop", url: "https://www.linkevolutionpro.com/updated-card-shop-guide" },
   { label: "Konami · Harpie Lady name rule", url: "https://www.db.yugioh-card.com/yugiohdb/card_search.action?cid=5239&ope=2&request_locale=en" },
@@ -14,10 +16,41 @@ export const limitSources = [
 ];
 
 // Ignore typography in imports. Rai-Mei (monster) and Raimei (spell) are distinct.
-export function cardKey(name: string) {
+function normalized(name: string) {
   const key = name.normalize("NFKD").trim().toLowerCase();
   if (/^rai\s*\p{Dash_Punctuation}\s*mei$/u.test(key)) return "rai-mei";
   return key.replace(/[^\p{L}\p{N}]/gu, "");
+}
+
+// Retain earlier spelling variants when reading saved collections and pasted lists.
+const previousNames = new Map(Object.entries({
+  "fistoftheunrivaledtenyi": "fistsoftheunrivaledtenyi",
+  "earthboundrevival": "earthboundimmortalrevival",
+  "tyrantdynofusion": "tyrantdinofusion",
+  "fiendishengineω": "fiendishengineomega",
+  "crystalcounter": "countergem",
+  "armitylethechaosphantom": "armitylethechaosphantasm",
+  "meteorbdragon": "meteorblackdragon",
+  "starvingvenomylethaldosedragon": "starvingvenemylethaldosedragon",
+  "evilheroadjustedgold": "evilheroadustedgold",
+  "lunalightyellownarten": "lunalightyellowmarten",
+  "worldchaliceguardagonalmarduke": "worldchaliceguardragonalmarduke",
+  "reptillianeechidna": "reptilianneechidna",
+  "bskulldragon": "blackskulldragon",
+  "pendulumhault": "pendulumhalt",
+  "falchionβ": "falchionbeta",
+  "redeyesbdragon": "redeyesblackdragon",
+  "reptillianelamia": "reptiliannelamia",
+  "damagevaccineωmax": "damagevaccineomegamax",
+  "magistryalchemist": "magisteryalchemist",
+  "cloudianaerosal": "cloudianaerosol",
+  "roaroftheearthbound": "roaroftheearthboundimmortal",
+  "aidlerebon": "aidlereborn",
+  "maleficredeyesbdragon": "maleficredeyesblackdragon"
+}));
+export function cardKey(name: string): string {
+  const key = normalized(name);
+  return previousNames.get(key) ?? key;
 }
 
 const gameNames = new Set(Array.from(rankedShop.keys(), cardKey));

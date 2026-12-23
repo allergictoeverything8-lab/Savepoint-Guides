@@ -19,7 +19,7 @@ const yuGiOhGuideBase: Guide = {
       kicker: "Version, rules & first deck",
       title: "Start Link Evolution with a deck that can actually clear the campaign",
       summary:
-        "Use one strong User Deck rather than six incomplete anime decks. The fastest documented early route is the Fusion Structure Deck into Demise, King of Armageddon, then Blue-Eyes Chaos MAX or an archetype you enjoy.",
+        "Use the Fusion Structure Deck while you collect the core of Demise Armageddon OTK. Blue-Eyes Chaos MAX shares several Ritual cards with Demise and offers a second way to finish a duel.",
       icon: "compass",
       blocks: [
         {
@@ -46,19 +46,19 @@ const yuGiOhGuideBase: Guide = {
             },
             {
               title: "Build Demise, King of Armageddon",
-              body: "Use Advanced Ritual Art to Ritual Summon Demise, destroy cards with its effect, put Doom Dozer or Blue-Eyes White Dragon in the Graveyard with Silver’s Cry, and equip a large monster with Megamorph for an OTK. The published early shell is imperfect but effective.",
+              body: "Going second, use Advanced Ritual Art to send Blue-Eyes White Dragon from Deck to the GY and Ritual Summon Demise. Pay 2000 LP to destroy all other cards on the field, then use Silver’s Cry to revive Blue-Eyes. Equip Megamorph while behind on LP and attack with Blue-Eyes first for 6000, then Demise for 2400.",
             },
             {
-              title: "Acquire the shell by DM scenario 11",
-              body: "Grandpa Muto supplies Megamorph; Mai supplies Doom Dozer, Giant Flea, and Girochin Kuwagata; Bakura supplies Great Maju Garzett; Joey supplies Advanced Ritual Art and the Impcantation/Manju pieces; Kaiba supplies Blue-Eyes and Silver’s Cry.",
+              title: "Collect the core by unlocking Kaiba’s pack",
+              body: "Look for Megamorph in Grandpa Muto’s pack. Joey Wheeler supplies Demise, Advanced Ritual Art, Manju, Candoll and Talismandra. Seto Kaiba supplies Blue-Eyes White Dragon and Silver’s Cry.",
             },
             {
-              title: "Upgrade consistency, not just boss monsters",
-              body: "Replace Sonic Bird with Impcantation Chalislime when available from the Varis pack. Add generic interaction instead of more unsearchable bosses. Preserve a workable Level spread for Demise and your Level 8 summons.",
+              title: "Finish the ranked recipe in VRAINS",
+              body: "Varis supplies Impcantation Chalislime and Impcantation Inception. Preparation of Rites from Joey can search Level 7 Chalislime. Demise is Level 8, so use Manju or Talismandra to search it.",
             },
             {
               title: "Transition or specialize",
-              body: "Blue-Eyes Chaos MAX Dragon from the Kaiba pack is a straightforward midgame alternative. Otherwise, stop investing in Demise once it has unlocked the campaign and build an archetype you actually enjoy.",
+              body: "For Blue-Eyes Chaos MAX, get Chaos Form and The Melody of Awakening Dragon from Kaiba and Creature Swap from Bakura. Give the opponent a 0 DEF Impcantation in Defense Position and attack it with Chaos MAX to deal 8000 double piercing damage.",
             },
           ],
         },
@@ -69,19 +69,19 @@ const yuGiOhGuideBase: Guide = {
           rows: [
             [
               "Ritual engine",
-              "Demise, King of Armageddon; Advanced Ritual Art; Contract with the Abyss; Manju of the Ten Thousand Hands; Impcantation Candoll/Talismandra",
+              "Demise, King of Armageddon and Advanced Ritual Art. Manju can find either piece. Candoll and Talismandra search when Special Summoned from the Deck.",
             ],
             [
               "Finishers",
-              "Doom Dozer; Blue-Eyes White Dragon; Blue-Eyes Chaos Dragon; Great Maju Garzett",
+              "Keep a Blue-Eyes White Dragon in the Deck as Level 8 Normal Monster material for Advanced Ritual Art.",
             ],
             [
               "OTK pieces",
-              "Silver’s Cry to load the Graveyard; Megamorph to turn a large monster into lethal damage",
+              "Silver’s Cry revives the Dragon Normal Monster from your GY after the wipe. Megamorph doubles its original ATK while your LP are lower.",
             ],
             [
-              "Early filler / tribute support",
-              "Giant Flea, Girochin Kuwagata, Sonic Bird, and other Normal monsters. These are transitional cards, not a competitive shell.",
+              "Complete deck lists",
+              "In Tools → Deck lab, select Demise Armageddon OTK or Blue-Eyes Chaos MAX for full counts, opening routes and turn order.",
             ],
           ],
         },
@@ -108,11 +108,11 @@ const yuGiOhGuideBase: Guide = {
             ],
             [
               "Master Rule 5",
-              "Face-down Fusion, Synchro, and Xyz Monsters can use Main Monster Zones. Link Monsters and face-up Pendulum Monsters still need an Extra Monster Zone or linked zone.",
+              "Fusion, Synchro and Xyz Monsters coming from the face-down Extra Deck can use Main Monster Zones. Links and face-up Pendulums coming from the Extra Deck need an Extra Monster Zone or a Main Monster Zone a Link Monster points to.",
             ],
             [
               "Banlist",
-              "A fixed game-specific list, not a live TCG/OCG list. Use the in-game legality indicator for your installation.",
+              "Use Link Evolution’s March 2020 ranked list. Apply each copy cap across the Main, Extra and Side Decks combined.",
             ],
           ],
         },
@@ -205,7 +205,7 @@ const yuGiOhGuideBase: Guide = {
             "One of the campaign’s better-known difficulty spikes. Use a User Deck if the Story Deck is stalling your progress.",
           steps: [
             "Expect Relinquished to be the central problem. Do not commit your entire board before checking how it will be absorbed.",
-            "Use Harpie’s Feather Duster or other backrow removal before starting a long combo.",
+            "Use Mystical Space Typhoon on a dangerous set card before committing to the combo.",
             "With a User Deck, Book of Moon is a clean answer to Relinquished because it does not rely on destruction.",
             "If using the Story Deck, follow the intended Magician of Black Chaos/Relinquished line rather than trying to play it like a generic beatdown deck.",
           ],
@@ -660,7 +660,7 @@ const yuGiOhGuideBase: Guide = {
           type: "prose",
           title: "Deck route",
           body: [
-            "The Playmaker pack includes Linkuriboh, Knightmare Phoenix/Unicorn, Trickstar Lycoris and Light Stage, Crusadia cards, and Altergeist support. Blue Angel adds Trickstar Divaridis, Marincess, Magicians’ Souls, Lightning Storm, and Pot of Extravagance. Soulburner adds Salamangreat cards. The Shay pack unexpectedly contains the Sky Striker core.",
+            "For Salamangreat, get Sanctuary, Foxy, Jack Jaguar, Lady Debug and Flame Bufferlo from Playmaker. Get Gazelle, Spinny, Circle, Balelynx, Sunlight Wolf, Roar and Rage from Soulburner. Ai supplies Cynet Mining and Update Jammer. Blue Angel supplies Lightning Storm, Marincess cards and Magicians’ Souls.",
           ],
         },
         {
@@ -845,11 +845,11 @@ const yuGiOhGuideBase: Guide = {
             },
             {
               title: "Farm Bonz and Kaiba early",
-              body: "Bonz’s Armageddon challenge can supply Ritual cards. Seto Kaiba’s challenge can supply Blue-Eyes White Dragon and Silver’s Cry. These are practical early targets for the Demise/Blue-Eyes routes.",
+              body: "Bonz’s Armageddon challenge includes Demise, Manju and Advanced Ritual Art. Kaiba’s Wrath of the Dragon includes Blue-Eyes White Dragon and Silver’s Cry. For Chaos MAX Dragon, use Kaiba’s pack.",
             },
             {
               title: "Check Challenge rewards before buying packs",
-              body: "Ghost Ogre & Snow Rabbit and Ash Blossom & Joyous Spring are notable Challenge-farm targets without a verified shop entry in the cited database. Lulu and Yuri are also documented Fur Hire/Challenge targets.",
+              body: "The Leo/Luna pack contains both Ghost Ogre & Snow Rabbit and Ash Blossom & Joyous Spring. For ranked play, stop at two copies of Ash Blossom.",
             },
             {
               title: "Choose winning or surrendering based on the goal",
@@ -863,8 +863,10 @@ const yuGiOhGuideBase: Guide = {
           columns: ["Card", "Shop / farm target"],
           rows: [
             ["Raigeki, Dark Hole", "Grandpa Muto pack"],
-            ["Upstart Goblin, Harpie’s Feather Duster, Torrential Tribute", "Mai Valentine pack"],
-            ["Pot of Greed, Macro Cosmos", "Bakura / Bastion packs"],
+            ["Upstart Goblin (1), Torrential Tribute", "Mai Valentine pack"],
+            ["Creature Swap", "Bakura pack"],
+            ["Macro Cosmos (1)", "Bastion Misawa pack"],
+            ["Cosmic Cyclone", "Quinton pack"],
             ["Mirror Force", "Seto Kaiba pack"],
             ["Monster Reborn, Mystical Space Typhoon", "Yugi pack"],
             ["Solemn Judgment, Warning, Strike, Forbidden Chalice/Lance", "Alexis Rhodes pack"],
@@ -873,10 +875,11 @@ const yuGiOhGuideBase: Guide = {
             ["Book of Moon", "Yuya pack or farm from Ishizu and others"],
             ["Pot of Desires", "Yuma Tsukumo pack"],
             ["Called by the Grave", "Declan Akaba pack"],
-            ["Ghost Ogre & Snow Rabbit", "Valon, Lulu, or Yuri Duelist Challenges"],
-            ["Ash Blossom & Joyous Spring", "Chojiro Tokumatsu, Lulu, or Yuri Duelist Challenges"],
-            ["Impcantation Chalislime", "Varis pack"],
-            ["Blue-Eyes Chaos MAX Dragon", "Seto Kaiba pack"],
+            ["Ghost Ogre & Snow Rabbit", "Leo/Luna pack or Valon’s challenge"],
+            ["Ash Blossom & Joyous Spring (2)", "Leo/Luna pack or Chojiro, Lulu or Yuri challenges"],
+            ["Impcantation Chalislime, Impcantation Inception", "Varis pack"],
+            ["Cynet Mining, Update Jammer", "Ai pack"],
+            ["Blue-Eyes Chaos MAX Dragon, Chaos Form, The Melody of Awakening Dragon", "Seto Kaiba pack"],
           ],
         },
         {
@@ -949,7 +952,7 @@ const yuGiOhGuideBase: Guide = {
             {
               question: "Can I use modern cards in old campaigns?",
               answer:
-                "Yes. The campaign does not require era-appropriate cards. Era builds are self-imposed thematic challenges, not enforced rules.",
+                "A User Deck can include any card available in the patched game, subject to the rules of the chosen mode. The anime era does not impose an additional cutoff.",
             },
             {
               question: "Does PvE ignore the normal banlist?",

@@ -1,0 +1,96 @@
+{
+  "shark": {
+    "character": "Shark",
+    "challenge": "Mermail or the Abyss",
+    "sources": [
+      "https://gamefaqs.gamespot.com/switch/257445-yu-gi-oh-legacy-of-the-duelist-link-evolution/faqs/79842",
+      "https://yugipedia.com/wiki/Reginald_Kastle_(Legacy_of_the_Duelist)#Challenge_Deck"
+    ],
+    "main": {
+      "Atlantean Dragoons": 1,
+      "Atlantean Heavy Infantry": 3,
+      "Atlantean Marksman": 3,
+      "Mermail Abyssgunde": 1,
+      "Mermail Abysshilde": 3,
+      "Mermail Abyssleed": 1,
+      "Mermail Abysslinde": 3,
+      "Mermail Abyssmegalo": 3,
+      "Mermail Abysspike": 3,
+      "Mermail Abyssteus": 3,
+      "Mermail Abyssturge": 1,
+      "Moulinglacia the Elemental Lord": 1,
+      "Tidal, Dragon Ruler of Waterfalls": 1,
+      "Book of Moon": 1,
+      "Mystical Space Typhoon": 1,
+      "Raigeki": 1,
+      "Soul Charge": 1,
+      "Abyss-sphere": 3,
+      "Abyss-squall": 3,
+      "Call of the Haunted": 3
+    },
+    "extra": {
+      "Bahamut Shark": 1,
+      "Mecha Phantom Beast Dracossack": 2,
+      "Mermail Abyssgaios": 3,
+      "Mermail Abysstrite": 3,
+      "Number 11: Big Eye": 1,
+      "Number 17: Leviathan Dragon": 3,
+      "Shark Caesar": 2
+    }
+  },
+  "varis": {
+    "character": "Varis (first avatar)",
+    "challenge": "Burning Mirrors",
+    "sources": ["https://yugipedia.com/wiki/Varis_(Legacy_of_the_Duelist)#Challenge_Deck"],
+    "main": {
+      "Cracking": 3,
+      "Dark Hole": 3,
+      "Fissure": 1,
+      "Wave-Motion Cannon": 3,
+      "Blazing Mirror Force": 3,
+      "Coffin Seller": 3,
+      "Drowning Mirror Force": 3,
+      "Magic Cylinder": 3,
+      "Mirror Force": 3,
+      "Quaking Mirror Force": 3,
+      "Ring of Destruction": 3,
+      "Storming Mirror Force": 3,
+      "Torrential Tribute": 3,
+      "Trap Hole": 3
+    },
+    "extra": {}
+  },
+  "playmaker": {
+    "character": "Playmaker",
+    "challenge": "Link Light",
+    "sources": [
+      "https://yugipedia.com/wiki/Playmaker_(Legacy_of_the_Duelist)",
+      "https://gamefaqs.gamespot.com/switch/257445-yu-gi-oh-legacy-of-the-duelist-link-evolution/faqs/79842"
+    ],
+    "main": {
+      "Happy Lover": 3,
+      "Mystical Capture Chain": 3,
+      "Mystical Shine Ball": 3,
+      "Draconnet": 2,
+      "Herald of Green Light": 3,
+      "Herald of Purple Light": 3,
+      "Link Infra-Flier": 3,
+      "The Agent of Creation - Venus": 3,
+      "Herald of Orange Light": 3,
+      "Axe of Despair": 1,
+      "Dark Factory of Mass Production": 3,
+      "Mystical Space Typhoon": 1,
+      "Transmodify": 3,
+      "Tri-Wight": 3,
+      "Backup Soldier": 2,
+      "Torrential Tribute": 1
+    },
+    "extra": {
+      "Decode Talker": 3,
+      "Gaia Saber, the Lightning Shadow": 3,
+      "Honeybot": 3,
+      "Link Spider": 3,
+      "Proxy Dragon": 3
+    }
+  }
+}

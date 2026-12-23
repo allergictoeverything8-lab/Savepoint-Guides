@@ -1,0 +1,105 @@
+.duel-log {
+  container: duellog / inline-size;
+  border-top: 1px solid var(--line);
+  padding-top: 16px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  font-variant-numeric: tabular-nums;
+}
+.duel-log > small, .duel-log .dl-last small {
+  display: block;
+  color: var(--text-soft);
+  font: 400 13px/1.5 var(--sans);
+}
+.duel-log > small { margin-top: 8px; }
+.duel-log > small[role] { color: var(--warning); }
+.duel-log .dl-controls, .duel-log .dl-grids {
+  display: grid;
+  gap: 8px;
+  margin-top: 10px;
+}
+.duel-log .dl-order, .duel-log .dl-outcome {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  gap: 6px;
+}
+.duel-log .dl-controls button {
+  background: var(--panel-raised);
+  border: 1px solid #444d41;
+  border-radius: 9px;
+  font: 600 14px/1.35 var(--sans);
+  color: var(--text);
+  padding: 7px;
+  min-height: 44px;
+}
+.duel-log .dl-order {
+  background: var(--bg);
+  border-radius: 10px;
+  padding: 3px;
+  gap: 3px;
+}
+.duel-log .dl-controls .dl-order button {
+  background: none;
+  border: 0;
+  color: var(--text-soft);
+}
+.duel-log .dl-order button[aria-pressed="true"] {
+  background: var(--game-soft);
+  color: var(--game-accent);
+}
+.duel-log .dl-outcome button:first-child { color: var(--accent); }
+.duel-log .dl-outcome button:nth-child(2) { color: var(--danger); }
+.duel-log button:not(:disabled):hover { background-color: var(--panel-hover); }
+.duel-log .dl-last {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  min-height: 44px;
+}
+.duel-log .dl-last button {
+  min-height: 44px;
+  min-width: 68px;
+  background: none;
+  border: 0;
+  display: inline-flex;
+  gap: 5px;
+  align-items: center;
+  color: var(--game-accent);
+}
+.duel-log .dl-grids { gap: 16px; align-items: start; margin: 5px 0 12px; }
+.duel-log .dl-stats {
+  border-collapse: collapse;
+  width: 100%;
+  color: var(--text-soft);
+  font: 400 14px/1.4 var(--sans);
+  font-variant-numeric: tabular-nums;
+}
+.duel-log .dl-stats caption {
+  color: var(--text);
+  font-size: 14px;
+  font-weight: 600;
+  text-align: left;
+  padding-bottom: 5px;
+}
+.duel-log .dl-stats caption span { font-weight: 400; color: var(--text-soft); }
+.duel-log .dl-stats :is(th, td) {
+  text-align: right;
+  padding: 7px 2px;
+  border-bottom: 1px solid var(--line);
+  font-weight: 400;
+}
+.duel-log .dl-stats th:first-child { text-align: left; }
+.duel-log .dl-stats thead th { font-size: 12px; }
+.duel-log .dl-stats td b { color: var(--game-accent); }
+.duel-log .dl-stats tbody tr:last-child :is(th, td) { color: var(--text); border-bottom: 0; }
+@container duellog (min-width: 455px) {
+  .duel-log .dl-controls { grid-template-columns: 2fr 3fr; gap: 16px; }
+}
+@container duellog (min-width: 665px) {
+  .duel-log .dl-grids:has(table + table) { grid-template-columns: 1fr 1fr; gap: 26px; }
+}
+@container duellog (max-width: 310px) {
+  .duel-log .dl-stats { font-size: 13px; }
+}
