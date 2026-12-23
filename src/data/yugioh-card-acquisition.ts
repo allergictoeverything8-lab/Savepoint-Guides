@@ -1,3 +1,5 @@
+import { rankedShop } from "../tools/limits-pool";
+import { cardKey } from "../tools/limits";
 import type { CardAcquisition } from "../types";
 
 export const packUnlocks: Record<string, string> = {
@@ -6193,7 +6195,7 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "pack": "Jack Atlas Booster Pack",
     "packUnlock": "Second Round Showdown"
   },
-  "Red-Eyes B. Dragon": {
+  "Red-Eyes Black Dragon": {
     "pack": "Joey Wheeler Booster Pack",
     "packUnlock": "PaniK Attack",
     "campaign": "Fighting for a Friend"
@@ -8477,6 +8479,12 @@ export const cardAcquisitions: Record<string, CardAcquisition> = {
     "packUnlock": "Attack from the Deep"
   }
 };
+
+// Give each new recipe card its verified pack, retaining earlier duel evidence.
+const acquisitionByKey = new Map(Object.keys(cardAcquisitions).map(name => [cardKey(name), cardAcquisitions[name]]));
+for (const [name, pack] of rankedShop) {
+  cardAcquisitions[name] ??= acquisitionByKey.get(cardKey(name)) ?? { pack, packUnlock: packUnlocks[pack] };
+}
 
 export function getCardAcquisition(card: string): CardAcquisition | undefined {
   return cardAcquisitions[card];

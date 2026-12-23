@@ -1,9 +1,9 @@
 import { cardAcquisitions, packUnlocks } from "../data/yugioh-card-acquisition";
-import { deckRecipes } from "../data/yugioh-deck-recipes";
+import { currentTitle, deckRecipes } from "../data/yugioh-deck-recipes";
 import { getCardDuelAcquisition } from "../data/yugioh-duel-sources";
 import type { CardDuelAcquisition } from "../types";
 import { cardKey, checkDeckLimits, limitGroup } from "./limits";
-import { rankedShop } from "./limits-pool";
+import { rankedShop, cardTypes } from "./limits-pool";
 
 export const areas = ["main", "extra", "side"] as const;
 export type Zone = (typeof areas)[number];
@@ -41,7 +41,7 @@ export function sourceFor(name: string): CardDuelAcquisition | undefined {
 // Unify spelling variants for ownership only. Cards that share a name under
 // deck-building rules still have independent inventories and pack sources.
 const index = new Map<string, string>();
-for (const name of [...Object.keys(cardAcquisitions), ...rankedShop.keys()]) {
+for (const name of rankedShop.keys()) {
   const key = keyOf(name);
   if (!index.has(key)) index.set(key, name);
 }
@@ -79,7 +79,7 @@ export function cleanCollection(raw: unknown): CollectionState {
     }
   if (isRecord(raw.overrides))
     for (const [group, max] of Object.entries(raw.overrides)) {
-      if (safeName(group) && validCount(max)) overrides[group] = max;
+      if (safeName(group) && validCount(max)) overrides[limitGroup(group)] = max;
     }
   const packs = Array.isArray(raw.packs) ? [...new Set(raw.packs.filter((p) => allPacks.includes(p)))] : [];
   const custom: ListCard[] = [];
@@ -97,11 +97,8 @@ export function cleanCollection(raw: unknown): CollectionState {
         continue;
       custom.push({ name: indexedName(row.name) ?? row.name, count: row.count, zone: row.zone as Zone });
     }
-  const target =
-    typeof raw.target === "string" &&
-    (recipes.has(raw.target) || (raw.target === customName && custom.length))
-      ? raw.target
-      : "";
+  const title = typeof raw.target === "string" ? currentTitle(raw.target) : "";
+  const target = recipes.has(title) || (title === customName && custom.length) ? title : "";
   return { target, counts, packs, custom, overrides };
 }
 
@@ -215,7 +212,11 @@ export function summarize(cards: ListCard[], state: CollectionState) {
     );
   const total = sizes.main + sizes.extra + sizes.side;
   const sizeOK = sizes.main >= 40 && sizes.main <= 60 && sizes.extra <= 15 && sizes.side <= 15;
-  return { sizes, sizeOK, total, owned, counts, needed, priorities, limits, conflicts };
+  const misplaced = cards.filter(({name, zone}) => {
+    const kind = cardTypes.get(indexedName(name) ?? name);
+    return kind && zone !== "side" && (kind === "extra") !== (zone === "extra");
+  });
+  return { sizes, sizeOK, misplaced, total, owned, counts, needed, priorities, limits, conflicts };
 }
 
 // Optional edits to built-in lists only. Use flexible Main Deck cards and never

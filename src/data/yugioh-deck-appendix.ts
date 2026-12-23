@@ -1,187 +1,22 @@
 import type { DeckBuild, GuideBlock, GuideSection } from "../types";
-import { deckBuildsA } from "./yugioh-deck-data-a";
-import { deckBuildsB } from "./yugioh-deck-data-b";
-import { deckBuildsC } from "./yugioh-deck-data-c";
-import { canonicalCardName, cardNameAliases } from "./yugioh-card-aliases";
 import { getCardDuelAcquisition } from "./yugioh-duel-sources";
-import { packUnlocks, cardAcquisitions } from "./yugioh-card-acquisition";
-import { getDeckRecipe } from "./yugioh-deck-recipes";
+import { packUnlocks } from "./yugioh-card-acquisition";
+import { builds, getDeckRecipe } from "./yugioh-deck-recipes";
+import { rankedShop } from "../tools/limits-pool";
 
-/**
- * The user already owns these decks, so the appendix does not waste space
- * repeating them. The rest of the roster is deduplicated across the three
- * research files before it is grouped by era.
- */
-const ownedDeckNotes = [
-  "ABC Union",
-  "Vampires with Doomking Balerdroch and Zombie World support",
-  "Blue-Eyes Chaos MAX",
-  "Gravekeeper’s",
-];
-
-const seenArchetypes = new Set<string>();
-const unavailableArchetypes = new Set(["Sacred Beast"]);
-const isOwnedDeck = (deck: DeckBuild) =>
-  /gravekeeper|vampire|\babc\b/i.test(`${deck.archetype} ${deck.name}`);
-
-/**
- * Legacy edits made against the tabletop list. They affect the displayed
- * build notes and are not a validation of the separate recipe data.
- */
-const bannedReplacements: Array<[string, string]> = [
-  ["Pot of Greed", "Pot of Duality"],
-  ["Harpie's Feather Duster", "Cosmic Cyclone"],
-  ["Harpie’s Feather Duster", "Cosmic Cyclone"],
-  ["Dimension Fusion", "Monster Reborn"],
-  ["Soul Charge", "Monster Reborn"],
-  ["Substitoad", "Ronintoadin"],
-  ["Fishborg Blaster", "Dupe Frog"],
-  ["Dandylion", "Rose Lover"],
-  ["Glow-Up Bulb", "Spore"],
-  ["Mind Master", "Psychic Tracker"],
-  ["Number 16: Shock Master", "Number 101: Silent Honor ARK"],
-  ["Wind-Up Carrier Zenmaity", "Wind-Up Factory"],
-  ["Performapal Skullcrobat Joker", "Performapal Salutiger"],
-  ["Performapal Monkeyboard", "Performapal Guitartle"],
-  ["Astrograph Sorcerer", "Stargazer Magician"],
-  ["Heavymetalfoes Electrumite", "Mithrilium"],
-  ["The Phantom Knights of Rusty Bardiche", "The Phantom Knights of Break Sword"],
-  ["Sky Striker Mobilize - Engage!", "Sky Striker Maneuver - Afterburners!"],
-  ["Guardragon Agarpain", "Guardragon Andragon"],
-  ["Thunder Dragon Colossus", "Thunder Dragon Titan"],
-  ["Orcust Harp Horror", "Orcust Knightmare"],
-  ["Skullcrobat Joker", "Salutiger"],
-  ["Monkeyboard", "Guitartle"],
-  ["Electrumite", "Mithrilium"],
-  ["Shock Master", "Silent Honor ARK"],
-  ["Rusty Bardiche", "Break Sword"],
-  ["Engage", "Afterburners"],
-  ["Agarpain", "Andragon"],
-  ["Colossus", "Titan"],
-  ["Harp Horror", "Knightmare"],
-];
-
-function escapeRegExp(value: string): string {
-  return value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-}
-
-const canonicalCardNames = Object.keys(cardAcquisitions);
-
-const textCorrections: Record<string, string> = {
-  "Spell Power": "Spell Power Grasp",
-  "Amazoness Fighting": "Amazoness Fighting Spirit",
-  Wight: "Wightprince",
-  "Elemental HERO Shining": "Elemental HERO Shining Flare Wingman",
-  "Ultimate Crystal": "Ultimate Crystal Magic",
-  "Core Transport": "Core Transport Unit",
-  "Rose Dragon": "Red Rose Dragon",
-  "X-Saber Gardestrike": "XX-Saber Gardestrike",
-  Mithrilium: "Metalfoes Mithrilium",
-};
-
-function canonicalizeText(text: string): string {
-  let result = text;
-  for (const [alias, canonical] of Object.entries(cardNameAliases)) {
-    if (alias === canonical) continue;
-    if (
-      canonicalCardNames.some(
-        (name) => name !== alias && name.includes(alias),
-      )
-    ) {
-      continue;
-    }
-    const pattern = new RegExp(
-      `(^|[^A-Za-z0-9])${escapeRegExp(alias)}([^A-Za-z0-9]|$)`,
-      "g",
-    );
-    result = result.replace(
-      pattern,
-      (_match, prefix: string, suffix: string) =>
-        `${prefix}${canonical}${suffix}`,
-    );
-  }
-  const protectedNames = new Map<string, string>();
-  let tokenIndex = 0;
-  for (const fullName of new Set(Object.values(textCorrections))) {
-    const pattern = new RegExp(escapeRegExp(fullName), "g");
-    result = result.replace(pattern, (match) => {
-      const token = `\uE000${tokenIndex++}\uE001`;
-      protectedNames.set(token, match);
-      return token;
-    });
-  }
-
-  for (const [shorthand, fullName] of Object.entries(textCorrections)) {
-    const pattern = new RegExp(
-      `(^|[^A-Za-z0-9])${escapeRegExp(shorthand)}([^A-Za-z0-9]|$)`,
-      "g",
-    );
-    result = result.replace(
-      pattern,
-      (_match, prefix: string, suffix: string) =>
-        `${prefix}${fullName}${suffix}`,
-    );
-  }
-
-  for (const [token, fullName] of protectedNames) {
-    result = result.split(token).join(fullName);
-  }
-  return result;
-}
-
-function sanitizeDeck(deck: DeckBuild): DeckBuild {
-  const substitutions = new Set<string>();
-  const replace = (text: string) => {
-    let result = text;
-    for (const [banned, legal] of bannedReplacements) {
-      if (!result.includes(banned)) continue;
-      substitutions.add(`${banned} → ${legal}`);
-      result = result.split(banned).join(legal);
-    }
-    return result;
-  };
-
-  const core = Array.from(
-    new Set(deck.core.map((card) => canonicalCardName(replace(card)))),
-  );
-  const flex = Array.from(
-    new Set(deck.flex.map((card) => canonicalCardName(replace(card)))),
-  ).filter((card) => !core.includes(card));
-
-  return {
-    ...deck,
-    name: canonicalizeText(replace(deck.name)),
-    power: deck.archetype === "Sky Striker" ? "strong" : deck.power,
-    summary: canonicalizeText(replace(deck.summary)),
-    core,
-    flex,
-    plan: deck.plan.map((step) => canonicalizeText(replace(step))),
-    source: canonicalizeText(replace(deck.source)),
-    legalityNote:
-      substitutions.size > 0
-        ? `Earlier edits based on the tabletop list included ${Array.from(substitutions).join(", ")}. Check the in-game limits before ranked play.`
-        : undefined,
-  };
-}
-
-export const ygoDeckBuilds: DeckBuild[] = [
-  ...deckBuildsA,
-  ...deckBuildsB,
-  ...deckBuildsC,
-]
-  .map(sanitizeDeck)
-  .filter((deck) => {
-    const key = deck.archetype.toLowerCase();
-    if (
-      seenArchetypes.has(key) ||
-      isOwnedDeck(deck) ||
-      unavailableArchetypes.has(deck.archetype)
-    ) {
-      return false;
-    }
-    seenArchetypes.add(key);
-    return true;
-  });
+export const ygoDeckBuilds: DeckBuild[] = builds.map(
+  ({ name, archetype, style, era, difficulty, power, routes, main, plan, prefer }) => {
+    const core = [...new Set(routes.flat())];
+    const packs = new Set(core.map(card => rankedShop.get(card)?.replace(" Booster Pack", "")));
+    return {
+      name, archetype, style, era, difficulty, power, core,
+      flex: Object.keys(main).filter(card => !core.includes(card)),
+      summary: `Go ${prefer.toLowerCase()} · ${routes.length} opening patterns. See Deck lab for odds and matchup tests.`,
+      plan,
+      source: "Opening cards · " + [...packs].join(" / "),
+    };
+  },
+);
 
 const eraOrder = [
   "Duel Monsters",
@@ -219,7 +54,7 @@ const deckBlocks: GuideBlock[] = eraOrder
     type: "deck" as const,
     id: `ygo-deck-appendix-${eraSlug(era)}`,
     title: `${era} deck builds`,
-    summary: `${builds.length} archetype shells. Each entry lists the core engine, flex slots, how the deck wins, and where to start looking for its cards in Link Evolution.`,
+    summary: `${builds.length} ranked builds. Each includes a primary line, a backup plan and card locations.`,
     builds,
   }));
 
@@ -273,35 +108,35 @@ export const ygoDeckAppendixSection: GuideSection = {
   navLabel: "Deck appendix",
   kicker: `${ygoDeckBuilds.length} suggested 40-card recipes`,
   title: "Deck Build Appendix: anime archetypes and meta engines",
-  summary: `Explore ${ygoDeckBuilds.length} draft builds with 40-card Main Decks, suggested Extra Decks and reported card locations. The power ratings are opinions. Some combos, card locations and copy limits still need in-game testing.`,
+  summary: `Explore ${ygoDeckBuilds.length} 40-card builds with matchup tests in Deck lab. Each uses the updated 2020 multiplayer pool and copy limits. Power labels and turn preferences are editorial judgments.`,
   icon: "sword",
   blocks: [
     {
       type: "callout",
-      tone: "warning",
-      title: "Check the game’s Forbidden & Limited list before spending DP",
-      body:
-        "Link Evolution uses its own list for ranked play. Earlier drafts used the April 2020 tabletop TCG list, which can give different answers. None of these builds has been certified for ranked play. In the deck editor, check each card across the Main, Extra and Side Decks combined. Allow zero copies of Forbidden cards, one of Limited cards, two of Semi-Limited cards and three otherwise.",
-    },
-    {
-      type: "callout",
       tone: "info",
-      title: "Deck coverage",
-      body: `Decks outside this appendix include ${ownedDeckNotes.join(
-        ", ",
-      )}. The labels describe suggested power levels. Matchups, your available cards and the game’s limits affect each deck’s performance.`,
+      title: "March 2020 multiplayer rules",
+      body:
+        "The list checks include Main and Extra Deck card types, shared names and combined copy limits. No Side Decks are assumed. Under the updated rules, Fusion, Synchro and Xyz Monsters can go straight to Main Monster Zones. A Link Summon or a Pendulum Summon from the face-up Extra Deck still needs an Extra Monster Zone or a linked zone.",
     },
     {
       type: "callout",
       tone: "info",
       title: "How to check a card location",
       body:
-        "Start with the location beside the individual card. A deck’s theme notes cover only a starting pack. Check the exact card name and the Link Evolution edition in the sources below before grinding a specific opponent.",
+        "Start with the location beside the individual card. The pack summary covers the listed opening cards. Check the exact card name and the Link Evolution edition in the sources below before grinding a specific opponent.",
     },
     {
       type: "links",
       title: "Find the cards and verify your version",
       items: [
+        {
+          label: "Konami · Multiplayer list effective March 24, 2020",
+          url: "https://www.konami.com/yugioh/lotd_le/jp/ja/cardlist/?list=limited",
+        },
+        {
+          label: "Konami · April 2020 summoning rules",
+          url: "https://www.yugioh-card.com/japan/howto/masterrule2020/",
+        },
         {
           label: "Link Evolution Pro — ranked Forbidden & Limited list",
           url: "https://www.linkevolutionpro.com/forbidden-limited-list",

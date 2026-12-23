@@ -587,6 +587,13 @@ function DeckBlock({
                   <h5>Main Deck · {recipe.main.reduce((sum, card) => sum + card.count, 0)} cards</h5>
                   <Link
                     className="button button--quiet"
+                    aria-label={`Test ${deck.name} in Deck lab`}
+                    to={`/tools/yugioh-legacy-link-evolution/lab?${new URLSearchParams({ deck: deck.name })}`}
+                  >
+                    Deck lab <ArrowRight size={14} />
+                  </Link>
+                  <Link
+                    className="button button--quiet"
                     aria-label={`Open ${deck.name} in Collection`}
                     to={`/tools/yugioh-legacy-link-evolution/collection?${new URLSearchParams({ deck: deck.name })}`}
                   >

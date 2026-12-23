@@ -4,6 +4,7 @@ import {
   BookOpen,
   Database as Data,
   Layers,
+  FlaskConical,
   ListChecks,
   Map,
   Route,
@@ -20,6 +21,7 @@ import Planner from "./Planner";
 
 const Leonida = lazy(() => import("./Leonida"));
 const Atlas = lazy(() => import("./Atlas"));
+const DeckLab = lazy(() => import("./DeckLab"));
 const Collection = lazy(() => import("./Collection"));
 const Equipment = lazy(() => import("./Equipment"));
 const Database = lazy(() => import("./Database"));
@@ -34,7 +36,10 @@ export function toolList(id: string) {
       : []),
     ...(id === dd || id === gta ? [{ key: "map", label: "Map", title: "Route map", Icon: Map }] : []),
     ...(id === ygo
-      ? [{ key: "collection", label: "Collection", title: "Card collection", Icon: Layers }]
+      ? [
+          { key: "collection", label: "Collection", title: "Card collection", Icon: Layers },
+          { key: "lab", label: "Deck lab", title: "Deck lab", Icon: FlaskConical },
+        ]
       : []),
   ];
 }
@@ -98,7 +103,7 @@ export default function ToolsPage() {
       </nav>
       <div className="sp-title">
         <h1>{selected.title}</h1>
-        {tool !== "collection" && (
+        {tool !== "collection" && tool !== "lab" && (
           <label className="sp-picker">
             Story progress
             <select value={index} onChange={(e) => patch({ stage: Number(e.target.value) })}>
@@ -134,6 +139,8 @@ export default function ToolsPage() {
           <Atlas stage={index} gameId={id} />
         ) : tool === "database" ? (
           <Database key={id} gameId={id} stage={index} dlc={profile.dlc} />
+        ) : tool === "lab" ? (
+          <DeckLab />
         ) : tool === "collection" ? (
           <Collection />
         ) : (

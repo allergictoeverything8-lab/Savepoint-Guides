@@ -11,14 +11,14 @@ const vite = await createServer({
 const load = (path) => vite.ssrLoadModule("/src/" + path + ".ts");
 try {
   const { getCardLimit, checkDeckLimits, limitGroup, cardKey } = await load("tools/limits");
-  const { rankedShop } = await load("tools/limits-pool");
+  const { rankedShop, cardTypes } = await load("tools/limits-pool");
   const { rankedCaps } = await load("tools/limits-data");
   const { cardAcquisitions, packUnlocks } = await load("data/yugioh-card-acquisition");
   const { deckRecipes } = await load("data/yugioh-deck-recipes");
 
   const byKey = new Map();
   const caps = [0, 0, 0, 0];
-  assert.equal(rankedShop.size, 10028);
+  assert.equal(rankedShop.size, 10027);
   assert.equal(rankedCaps.size, 228);
   for (const [name, pack] of rankedShop) {
     const key = cardKey(name);
@@ -29,7 +29,7 @@ try {
     assert.ok(Number.isInteger(cap), "Unknown ranked limit " + name);
     caps[cap]++;
   }
-  assert.deepEqual(caps, [107, 103, 18, 9800]);
+  assert.deepEqual(caps, [107, 103, 18, 9799]);
   for (const [name, source] of Object.entries(cardAcquisitions)) {
     assert.equal(byKey.get(cardKey(name)), source.pack, "Pack conflict for " + name);
   }
@@ -68,17 +68,19 @@ try {
   assert.equal(getCardLimit("Umi", Object.create(overrides)), 3);
   assert.equal(checkDeckLimits([card("Pacifis, the Phantasm City")], overrides).violations.length, 1);
 
-  let conflicts = 0;
-  let affected = 0;
+  assert.equal(getCardLimit("Spirit Elimination"), null);
+  assert.equal(getCardLimit("Red-Eyes Dark Dragoon"), null);
+  assert.equal(getCardLimit("Accesscode Talker"), null);
+  assert.equal(cardTypes.size, rankedShop.size);
   for (const [title, recipe] of Object.entries(deckRecipes)) {
     const result = checkDeckLimits([...recipe.main, ...recipe.extra]);
     assert.deepEqual(result.unknown, [], title);
-    if (result.violations.length) affected++;
-    conflicts += result.violations.length;
+    assert.deepEqual(result.violations, [], title);
+    for (const c of recipe.main) assert.notEqual(cardTypes.get(c.name), "extra", title + " / " + c.name);
+    for (const c of recipe.extra) assert.equal(cardTypes.get(c.name), "extra", title + " / " + c.name);
   }
-  // Offline builds can exceed ranked limits. Allow fixes while catching regressions.
-  assert.ok(affected <= 11 && conflicts <= 17, "New ranked conflicts in the recipes");
-  console.log(`Checked ${rankedShop.size} Link Evolution cards and ${rankedCaps.size} restrictions. ${affected} recipes need ${conflicts} ranked card-count changes.`);
+  console.log(`Checked ${rankedShop.size} Link Evolution cards and ${rankedCaps.size} restrictions. All ${Object.keys(deckRecipes).length} recipes pass ranked limits.`);
+  await (await import("./check-openings.mjs")).checkOpenings(load);
 } finally {
   await vite.close();
 }
